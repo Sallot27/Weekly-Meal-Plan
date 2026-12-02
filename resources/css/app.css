@@ -1,0 +1,57 @@
+@import 'tailwindcss';
+@import '@fontsource/ibm-plex-sans-arabic/400.css';
+@import '@fontsource/ibm-plex-sans-arabic/500.css';
+@import '@fontsource/ibm-plex-sans-arabic/600.css';
+@import '@fontsource/ibm-plex-sans-arabic/700.css';
+
+@source '../views/**/*.blade.php';
+@source '../js/**/*.js';
+
+@theme {
+    --font-sans: 'IBM Plex Sans Arabic', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji';
+    --color-brand-50: #f0f9eb;
+    --color-brand-100: #dcf1cf;
+    --color-brand-200: #bce3a3;
+    --color-brand-300: #93cf6d;
+    --color-brand-400: #6fb944;
+    --color-brand-500: #529e2a;
+    --color-brand-600: #3f7f1f;
+    --color-brand-700: #33631c;
+    --color-brand-800: #2b4f1b;
+    --color-brand-900: #18300d;
+    --color-sand-50: #fbf8f3;
+    --color-sand-100: #f4eee3;
+}
+
+[x-cloak] { display: none !important; }
+
+html { -webkit-tap-highlight-color: transparent; }
+body { @apply bg-sand-50 text-stone-800 antialiased; }
+
+@utility btn { @apply inline-flex items-center justify-center gap-2 rounded-2xl px-5 py-3 font-semibold transition active:scale-[.98] disabled:opacity-50 disabled:pointer-events-none; }
+@utility btn-primary { @apply btn bg-brand-500 text-white shadow-lg shadow-brand-500/25 hover:bg-brand-600; }
+@utility btn-dark { @apply btn bg-brand-900 text-white hover:bg-brand-800; }
+@utility btn-ghost { @apply btn bg-white text-stone-700 ring-1 ring-stone-200 hover:bg-stone-50; }
+@utility card { @apply rounded-3xl bg-white ring-1 ring-stone-200/70 shadow-sm; }
+@utility tile { @apply rounded-2xl bg-white ring-1 ring-stone-200 transition hover:ring-brand-300 cursor-pointer select-none; }
+@utility tile-on { @apply ring-2 ring-brand-500 bg-brand-50; }
+@utility chip { @apply inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-sm ring-1 ring-stone-200 bg-white transition select-none cursor-pointer; }
+@utility chip-on { @apply bg-brand-900 text-white ring-brand-900; }
+@utility label-xs { @apply text-[11px] font-semibold tracking-wide text-stone-400; }
+@utility input { @apply w-full rounded-2xl border-0 bg-white px-4 py-3 ring-1 ring-stone-200 focus:ring-2 focus:ring-brand-500 outline-none; }
+@utility check { @apply grid size-6 place-items-center rounded-lg ring-1 ring-stone-300 bg-white text-white text-sm transition; }
+@utility check-on { @apply bg-brand-500 ring-brand-500; }
+
+@keyframes orbit { from { transform: rotate(0deg) } to { transform: rotate(360deg) } }
+@keyframes counter { from { transform: rotate(0deg) } to { transform: rotate(-360deg) } }
+.orbit { animation: orbit 14s linear infinite; }
+.orbit > * { animation: counter 14s linear infinite; }
+@keyframes floaty { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-8px) } }
+.floaty { animation: floaty 4s ease-in-out infinite; }
+@keyframes pop { 0% { transform: scale(.6); opacity: 0 } 100% { transform: scale(1); opacity: 1 } }
+.pop { animation: pop .35s ease-out both; }
+
+@media print {
+    nav, .no-print { display: none !important; }
+    body { background: white; }
+}
