@@ -99,7 +99,7 @@
                         <span x-show="prefs.store === s.slug" class="absolute left-2 top-2 grid size-5 place-items-center rounded-full bg-brand-500 text-xs text-white">✓</span>
                         <div class="mx-auto grid size-14 place-items-center rounded-2xl text-xl font-bold text-white" :style="`background:${s.color}`" x-text="s.initials"></div>
                         <div class="mt-2 font-semibold" x-text="s.name_ar"></div>
-                        <div class="text-[11px]" :class="s.price_factor < 0.98 ? 'text-brand-600' : (s.price_factor > 1.05 ? 'text-orange-600' : 'text-stone-500')" x-text="s.price_factor < 0.98 ? '💰 اقتصادي' : (s.price_factor > 1.05 ? '✨ ممتاز' : '⚖️ متوسط')"></div>
+                        <div class="text-[11px]" :class="s.type === 'baqala' ? 'text-stone-500' : s.price_factor < 0.98 ? 'text-brand-600' : (s.price_factor > 1.05 ? 'text-orange-600' : 'text-stone-500')" x-text="s.type === 'baqala' ? '🏪 قريب منك' : (s.price_factor < 0.98 ? '💰 اقتصادي' : (s.price_factor > 1.05 ? '✨ ممتاز' : '⚖️ متوسط'))"></div>
                     </button>
                 </template>
             </div>
