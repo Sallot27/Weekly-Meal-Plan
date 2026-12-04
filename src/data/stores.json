@@ -22,7 +22,8 @@
             "jazan",
             "taif",
             "ahsa",
-            "najran"
+            "najran",
+            "yanbu"
         ]
     },
     {
@@ -48,7 +49,8 @@
             "jazan",
             "taif",
             "ahsa",
-            "najran"
+            "najran",
+            "yanbu"
         ]
     },
     {
@@ -71,7 +73,8 @@
             "tabuk",
             "abha",
             "taif",
-            "ahsa"
+            "ahsa",
+            "yanbu"
         ]
     },
     {
@@ -95,7 +98,8 @@
             "tabuk",
             "abha",
             "jazan",
-            "ahsa"
+            "ahsa",
+            "yanbu"
         ]
     },
     {
@@ -133,7 +137,8 @@
             "dammam",
             "khobar",
             "abha",
-            "taif"
+            "taif",
+            "yanbu"
         ]
     },
     {
@@ -185,7 +190,8 @@
             "madinah",
             "taif",
             "tabuk",
-            "jazan"
+            "jazan",
+            "yanbu"
         ]
     },
     {
@@ -260,12 +266,13 @@
             "taif",
             "ahsa",
             "najran",
-            "jubail"
+            "jubail",
+            "yanbu"
         ]
     },
     {
         "slug": "minimarket",
-        "name_ar": "ميني ماركت \/ تموينات",
+        "name_ar": "ميني ماركت / تموينات",
         "name_en": "Mini Market",
         "type": "baqala",
         "color": "#64748b",
@@ -288,7 +295,8 @@
             "taif",
             "ahsa",
             "najran",
-            "jubail"
+            "jubail",
+            "yanbu"
         ]
     }
 ]
