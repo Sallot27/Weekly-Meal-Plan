@@ -1,0 +1,1517 @@
+{
+    "categories": [
+        {
+            "slug": "meat",
+            "name": "اللحوم والدواجن",
+            "emoji": "🥩",
+            "section": "fridge",
+            "sort": 0
+        },
+        {
+            "slug": "seafood",
+            "name": "الأسماك والمأكولات البحرية",
+            "emoji": "🐟",
+            "section": "fridge",
+            "sort": 1
+        },
+        {
+            "slug": "dairy",
+            "name": "الألبان والبيض",
+            "emoji": "🥛",
+            "section": "fridge",
+            "sort": 2
+        },
+        {
+            "slug": "produce",
+            "name": "الخضار",
+            "emoji": "🥬",
+            "section": "fresh",
+            "sort": 3
+        },
+        {
+            "slug": "fruits",
+            "name": "الفواكه والتمور",
+            "emoji": "🍌",
+            "section": "fresh",
+            "sort": 4
+        },
+        {
+            "slug": "bakery",
+            "name": "المخبوزات",
+            "emoji": "🍞",
+            "section": "pantry",
+            "sort": 5
+        },
+        {
+            "slug": "grains",
+            "name": "الأرز والحبوب والمعكرونة",
+            "emoji": "🍚",
+            "section": "pantry",
+            "sort": 6
+        },
+        {
+            "slug": "canned",
+            "name": "المعلبات",
+            "emoji": "🥫",
+            "section": "pantry",
+            "sort": 7
+        },
+        {
+            "slug": "oils",
+            "name": "الزيوت والصلصات",
+            "emoji": "🫒",
+            "section": "pantry",
+            "sort": 8
+        },
+        {
+            "slug": "spices",
+            "name": "البهارات والتوابل",
+            "emoji": "🧂",
+            "section": "pantry",
+            "sort": 9
+        },
+        {
+            "slug": "frozen",
+            "name": "المجمدات",
+            "emoji": "🧊",
+            "section": "freezer",
+            "sort": 10
+        },
+        {
+            "slug": "nuts",
+            "name": "المكسرات والحلويات",
+            "emoji": "🥜",
+            "section": "pantry",
+            "sort": 11
+        }
+    ],
+    "products": [
+        {
+            "key": "chicken_whole",
+            "name": "دجاج كامل طازج",
+            "cat": "meat",
+            "unit": "g",
+            "pack": 1000,
+            "label": "حبة ~1 كجم",
+            "price": 19.5,
+            "emoji": "🐔",
+            "tags": [
+                "poultry"
+            ],
+            "allergens": [],
+            "staple": false
+        },
+        {
+            "key": "chicken_breast",
+            "name": "صدور دجاج طازجة",
+            "cat": "meat",
+            "unit": "g",
+            "pack": 1000,
+            "label": "عبوة 1 كجم",
+            "price": 33,
+            "emoji": "🍗",
+            "tags": [
+                "poultry"
+            ],
+            "allergens": [],
+            "staple": false
+        },
+        {
+            "key": "chicken_thigh",
+            "name": "أفخاذ دجاج بدون عظم",
+            "cat": "meat",
+            "unit": "g",
+            "pack": 1000,
+            "label": "عبوة 1 كجم",
+            "price": 29,
+            "emoji": "🍗",
+            "tags": [
+                "poultry"
+            ],
+            "allergens": [],
+            "staple": false
+        },
+        {
+            "key": "minced_beef",
+            "name": "لحم بقري مفروم",
+            "cat": "meat",
+            "unit": "g",
+            "pack": 500,
+            "label": "عبوة 500 غ",
+            "price": 27,
+            "emoji": "🥩",
+            "tags": [
+                "meat"
+            ],
+            "allergens": [],
+            "staple": false
+        },
+        {
+            "key": "beef_cubes",
+            "name": "لحم بقري مكعبات",
+            "cat": "meat",
+            "unit": "g",
+            "pack": 1000,
+            "label": "عبوة 1 كجم",
+            "price": 52,
+            "emoji": "🥩",
+            "tags": [
+                "meat"
+            ],
+            "allergens": [],
+            "staple": false
+        },
+        {
+            "key": "lamb_meat",
+            "name": "لحم غنم نعيمي بالعظم",
+            "cat": "meat",
+            "unit": "g",
+            "pack": 1000,
+            "label": "1 كجم",
+            "price": 74,
+            "emoji": "🍖",
+            "tags": [
+                "meat"
+            ],
+            "allergens": [],
+            "staple": false
+        },
+        {
+            "key": "liver",
+            "name": "كبدة غنم طازجة",
+            "cat": "meat",
+            "unit": "g",
+            "pack": 500,
+            "label": "عبوة 500 غ",
+            "price": 22,
+            "emoji": "🫀",
+            "tags": [
+                "meat",
+                "liver"
+            ],
+            "allergens": [],
+            "staple": false
+        },
+        {
+            "key": "fish_fillet",
+            "name": "فيليه سمك بلطي",
+            "cat": "seafood",
+            "unit": "g",
+            "pack": 1000,
+            "label": "عبوة 1 كجم",
+            "price": 32,
+            "emoji": "🐟",
+            "tags": [
+                "fish"
+            ],
+            "allergens": [
+                "fish"
+            ],
+            "staple": false
+        },
+        {
+            "key": "shrimp",
+            "name": "روبيان متوسط مقشّر",
+            "cat": "seafood",
+            "unit": "g",
+            "pack": 1000,
+            "label": "عبوة 1 كجم",
+            "price": 58,
+            "emoji": "🦐",
+            "tags": [
+                "seafood"
+            ],
+            "allergens": [
+                "shellfish"
+            ],
+            "staple": false
+        },
+        {
+            "key": "tuna_can",
+            "name": "تونة قطع بالماء",
+            "cat": "canned",
+            "unit": "g",
+            "pack": 160,
+            "label": "علبة 160 غ",
+            "price": 6.75,
+            "emoji": "🥫",
+            "tags": [
+                "fish"
+            ],
+            "allergens": [
+                "fish"
+            ],
+            "staple": false
+        },
+        {
+            "key": "eggs",
+            "name": "بيض طازج",
+            "cat": "dairy",
+            "unit": "pcs",
+            "pack": 30,
+            "label": "طبق 30 حبة",
+            "price": 22,
+            "emoji": "🥚",
+            "tags": [
+                "egg"
+            ],
+            "allergens": [
+                "eggs"
+            ],
+            "staple": false
+        },
+        {
+            "key": "milk",
+            "name": "حليب طازج كامل الدسم",
+            "cat": "dairy",
+            "unit": "ml",
+            "pack": 2000,
+            "label": "عبوة 2 لتر",
+            "price": 11.5,
+            "emoji": "🥛",
+            "tags": [
+                "dairy"
+            ],
+            "allergens": [
+                "dairy"
+            ],
+            "staple": false
+        },
+        {
+            "key": "laban",
+            "name": "لبن طازج",
+            "cat": "dairy",
+            "unit": "ml",
+            "pack": 1750,
+            "label": "عبوة 1.75 لتر",
+            "price": 9.5,
+            "emoji": "🥛",
+            "tags": [
+                "dairy"
+            ],
+            "allergens": [
+                "dairy"
+            ],
+            "staple": false
+        },
+        {
+            "key": "yogurt",
+            "name": "زبادي طبيعي",
+            "cat": "dairy",
+            "unit": "g",
+            "pack": 1000,
+            "label": "علبة 1 كجم",
+            "price": 9,
+            "emoji": "🥣",
+            "tags": [
+                "dairy"
+            ],
+            "allergens": [
+                "dairy"
+            ],
+            "staple": false
+        },
+        {
+            "key": "labneh",
+            "name": "لبنة",
+            "cat": "dairy",
+            "unit": "g",
+            "pack": 400,
+            "label": "علبة 400 غ",
+            "price": 11,
+            "emoji": "🫙",
+            "tags": [
+                "dairy"
+            ],
+            "allergens": [
+                "dairy"
+            ],
+            "staple": false
+        },
+        {
+            "key": "cheese_white",
+            "name": "جبنة بيضاء (فيتا)",
+            "cat": "dairy",
+            "unit": "g",
+            "pack": 500,
+            "label": "علبة 500 غ",
+            "price": 16,
+            "emoji": "🧀",
+            "tags": [
+                "dairy"
+            ],
+            "allergens": [
+                "dairy"
+            ],
+            "staple": false
+        },
+        {
+            "key": "cheese_cheddar",
+            "name": "جبنة شيدر مبشورة",
+            "cat": "dairy",
+            "unit": "g",
+            "pack": 400,
+            "label": "كيس 400 غ",
+            "price": 18,
+            "emoji": "🧀",
+            "tags": [
+                "dairy"
+            ],
+            "allergens": [
+                "dairy"
+            ],
+            "staple": false
+        },
+        {
+            "key": "mozzarella",
+            "name": "جبنة موزاريلا",
+            "cat": "dairy",
+            "unit": "g",
+            "pack": 400,
+            "label": "كيس 400 غ",
+            "price": 19,
+            "emoji": "🧀",
+            "tags": [
+                "dairy"
+            ],
+            "allergens": [
+                "dairy"
+            ],
+            "staple": false
+        },
+        {
+            "key": "cream_cheese",
+            "name": "جبنة كريمية قابلة للدهن",
+            "cat": "dairy",
+            "unit": "g",
+            "pack": 500,
+            "label": "برطمان 500 غ",
+            "price": 17,
+            "emoji": "🧀",
+            "tags": [
+                "dairy"
+            ],
+            "allergens": [
+                "dairy"
+            ],
+            "staple": false
+        },
+        {
+            "key": "halloumi",
+            "name": "جبنة حلوم",
+            "cat": "dairy",
+            "unit": "g",
+            "pack": 225,
+            "label": "قطعة 225 غ",
+            "price": 13,
+            "emoji": "🧀",
+            "tags": [
+                "dairy"
+            ],
+            "allergens": [
+                "dairy"
+            ],
+            "staple": false
+        },
+        {
+            "key": "butter",
+            "name": "زبدة غير مملحة",
+            "cat": "dairy",
+            "unit": "g",
+            "pack": 200,
+            "label": "قالب 200 غ",
+            "price": 11,
+            "emoji": "🧈",
+            "tags": [
+                "dairy"
+            ],
+            "allergens": [
+                "dairy"
+            ],
+            "staple": false
+        },
+        {
+            "key": "cooking_cream",
+            "name": "كريمة طبخ",
+            "cat": "dairy",
+            "unit": "ml",
+            "pack": 500,
+            "label": "عبوة 500 مل",
+            "price": 10.5,
+            "emoji": "🥛",
+            "tags": [
+                "dairy"
+            ],
+            "allergens": [
+                "dairy"
+            ],
+            "staple": false
+        },
+        {
+            "key": "ghee",
+            "name": "سمن بقري",
+            "cat": "dairy",
+            "unit": "g",
+            "pack": 400,
+            "label": "علبة 400 غ",
+            "price": 19,
+            "emoji": "🫙",
+            "tags": [
+                "dairy"
+            ],
+            "allergens": [
+                "dairy"
+            ],
+            "staple": true
+        },
+        {
+            "key": "tomato",
+            "name": "طماطم",
+            "cat": "produce",
+            "unit": "g",
+            "pack": 1000,
+            "label": "1 كجم",
+            "price": 5,
+            "emoji": "🍅",
+            "tags": [],
+            "allergens": [],
+            "staple": false
+        },
+        {
+            "key": "onion",
+            "name": "بصل",
+            "cat": "produce",
+            "unit": "g",
+            "pack": 1000,
+            "label": "1 كجم",
+            "price": 3.75,
+            "emoji": "🧅",
+            "tags": [],
+            "allergens": [],
+            "staple": false
+        },
+        {
+            "key": "potato",
+            "name": "بطاطس",
+            "cat": "produce",
+            "unit": "g",
+            "pack": 1000,
+            "label": "1 كجم",
+            "price": 4.75,
+            "emoji": "🥔",
+            "tags": [],
+            "allergens": [],
+            "staple": false
+        },
+        {
+            "key": "garlic",
+            "name": "ثوم",
+            "cat": "produce",
+            "unit": "g",
+            "pack": 250,
+            "label": "كيس 250 غ",
+            "price": 5,
+            "emoji": "🧄",
+            "tags": [],
+            "allergens": [],
+            "staple": true
+        },
+        {
+            "key": "cucumber",
+            "name": "خيار",
+            "cat": "produce",
+            "unit": "g",
+            "pack": 1000,
+            "label": "1 كجم",
+            "price": 6,
+            "emoji": "🥒",
+            "tags": [],
+            "allergens": [],
+            "staple": false
+        },
+        {
+            "key": "carrot",
+            "name": "جزر",
+            "cat": "produce",
+            "unit": "g",
+            "pack": 1000,
+            "label": "1 كجم",
+            "price": 4.5,
+            "emoji": "🥕",
+            "tags": [],
+            "allergens": [],
+            "staple": false
+        },
+        {
+            "key": "bell_pepper",
+            "name": "فلفل رومي ملوّن",
+            "cat": "produce",
+            "unit": "g",
+            "pack": 500,
+            "label": "عبوة 500 غ",
+            "price": 9,
+            "emoji": "🫑",
+            "tags": [],
+            "allergens": [],
+            "staple": false
+        },
+        {
+            "key": "green_chili",
+            "name": "فلفل أخضر حار",
+            "cat": "produce",
+            "unit": "g",
+            "pack": 250,
+            "label": "عبوة 250 غ",
+            "price": 3,
+            "emoji": "🌶️",
+            "tags": [
+                "spicy"
+            ],
+            "allergens": [],
+            "staple": false
+        },
+        {
+            "key": "lettuce",
+            "name": "خس",
+            "cat": "produce",
+            "unit": "pcs",
+            "pack": 1,
+            "label": "حبة",
+            "price": 4,
+            "emoji": "🥬",
+            "tags": [],
+            "allergens": [],
+            "staple": false
+        },
+        {
+            "key": "spinach",
+            "name": "سبانخ طازجة",
+            "cat": "produce",
+            "unit": "g",
+            "pack": 400,
+            "label": "ربطة 400 غ",
+            "price": 6,
+            "emoji": "🥬",
+            "tags": [],
+            "allergens": [],
+            "staple": false
+        },
+        {
+            "key": "eggplant",
+            "name": "باذنجان",
+            "cat": "produce",
+            "unit": "g",
+            "pack": 1000,
+            "label": "1 كجم",
+            "price": 6,
+            "emoji": "🍆",
+            "tags": [],
+            "allergens": [],
+            "staple": false
+        },
+        {
+            "key": "zucchini",
+            "name": "كوسا",
+            "cat": "produce",
+            "unit": "g",
+            "pack": 1000,
+            "label": "1 كجم",
+            "price": 7,
+            "emoji": "🥒",
+            "tags": [],
+            "allergens": [],
+            "staple": false
+        },
+        {
+            "key": "mushrooms",
+            "name": "فطر طازج",
+            "cat": "produce",
+            "unit": "g",
+            "pack": 250,
+            "label": "علبة 250 غ",
+            "price": 7,
+            "emoji": "🍄",
+            "tags": [],
+            "allergens": [],
+            "staple": false
+        },
+        {
+            "key": "broccoli",
+            "name": "بروكلي",
+            "cat": "produce",
+            "unit": "g",
+            "pack": 500,
+            "label": "رأس ~500 غ",
+            "price": 9,
+            "emoji": "🥦",
+            "tags": [],
+            "allergens": [],
+            "staple": false
+        },
+        {
+            "key": "avocado",
+            "name": "أفوكادو",
+            "cat": "produce",
+            "unit": "g",
+            "pack": 1000,
+            "label": "1 كجم",
+            "price": 15,
+            "emoji": "🥑",
+            "tags": [],
+            "allergens": [],
+            "staple": false
+        },
+        {
+            "key": "parsley",
+            "name": "بقدونس",
+            "cat": "produce",
+            "unit": "pcs",
+            "pack": 1,
+            "label": "ربطة",
+            "price": 1.5,
+            "emoji": "🌿",
+            "tags": [],
+            "allergens": [],
+            "staple": false
+        },
+        {
+            "key": "coriander",
+            "name": "كزبرة",
+            "cat": "produce",
+            "unit": "pcs",
+            "pack": 1,
+            "label": "ربطة",
+            "price": 1.5,
+            "emoji": "🌿",
+            "tags": [],
+            "allergens": [],
+            "staple": false
+        },
+        {
+            "key": "mint",
+            "name": "نعناع",
+            "cat": "produce",
+            "unit": "pcs",
+            "pack": 1,
+            "label": "ربطة",
+            "price": 1.5,
+            "emoji": "🌿",
+            "tags": [],
+            "allergens": [],
+            "staple": false
+        },
+        {
+            "key": "green_onion",
+            "name": "بصل أخضر",
+            "cat": "produce",
+            "unit": "pcs",
+            "pack": 1,
+            "label": "ربطة",
+            "price": 2,
+            "emoji": "🌱",
+            "tags": [],
+            "allergens": [],
+            "staple": false
+        },
+        {
+            "key": "lemon",
+            "name": "ليمون",
+            "cat": "produce",
+            "unit": "g",
+            "pack": 1000,
+            "label": "1 كجم",
+            "price": 8,
+            "emoji": "🍋",
+            "tags": [],
+            "allergens": [],
+            "staple": false
+        },
+        {
+            "key": "banana",
+            "name": "موز",
+            "cat": "fruits",
+            "unit": "g",
+            "pack": 1000,
+            "label": "1 كجم",
+            "price": 6.5,
+            "emoji": "🍌",
+            "tags": [],
+            "allergens": [],
+            "staple": false
+        },
+        {
+            "key": "apple",
+            "name": "تفاح أحمر",
+            "cat": "fruits",
+            "unit": "g",
+            "pack": 1000,
+            "label": "1 كجم",
+            "price": 8,
+            "emoji": "🍎",
+            "tags": [],
+            "allergens": [],
+            "staple": false
+        },
+        {
+            "key": "orange",
+            "name": "برتقال",
+            "cat": "fruits",
+            "unit": "g",
+            "pack": 1000,
+            "label": "1 كجم",
+            "price": 6,
+            "emoji": "🍊",
+            "tags": [],
+            "allergens": [],
+            "staple": false
+        },
+        {
+            "key": "strawberry",
+            "name": "فراولة",
+            "cat": "fruits",
+            "unit": "g",
+            "pack": 250,
+            "label": "علبة 250 غ",
+            "price": 9,
+            "emoji": "🍓",
+            "tags": [],
+            "allergens": [],
+            "staple": false
+        },
+        {
+            "key": "dates",
+            "name": "تمر سكري",
+            "cat": "fruits",
+            "unit": "g",
+            "pack": 1000,
+            "label": "علبة 1 كجم",
+            "price": 25,
+            "emoji": "🌴",
+            "tags": [],
+            "allergens": [],
+            "staple": true
+        },
+        {
+            "key": "arabic_bread",
+            "name": "خبز عربي",
+            "cat": "bakery",
+            "unit": "pcs",
+            "pack": 5,
+            "label": "كيس 5 أرغفة",
+            "price": 2,
+            "emoji": "🫓",
+            "tags": [],
+            "allergens": [
+                "gluten"
+            ],
+            "staple": false
+        },
+        {
+            "key": "tamees",
+            "name": "خبز تميس",
+            "cat": "bakery",
+            "unit": "pcs",
+            "pack": 1,
+            "label": "رغيف",
+            "price": 1,
+            "emoji": "🫓",
+            "tags": [],
+            "allergens": [
+                "gluten"
+            ],
+            "staple": false
+        },
+        {
+            "key": "toast",
+            "name": "خبز توست أبيض",
+            "cat": "bakery",
+            "unit": "pcs",
+            "pack": 20,
+            "label": "كيس 20 شريحة",
+            "price": 6.5,
+            "emoji": "🍞",
+            "tags": [],
+            "allergens": [
+                "gluten"
+            ],
+            "staple": false
+        },
+        {
+            "key": "burger_bun",
+            "name": "خبز برجر بالسمسم",
+            "cat": "bakery",
+            "unit": "pcs",
+            "pack": 6,
+            "label": "كيس 6 حبات",
+            "price": 7,
+            "emoji": "🍔",
+            "tags": [],
+            "allergens": [
+                "gluten",
+                "sesame"
+            ],
+            "staple": false
+        },
+        {
+            "key": "tortilla",
+            "name": "خبز تورتيلا",
+            "cat": "bakery",
+            "unit": "pcs",
+            "pack": 10,
+            "label": "كيس 10 حبات",
+            "price": 10,
+            "emoji": "🌯",
+            "tags": [],
+            "allergens": [
+                "gluten"
+            ],
+            "staple": false
+        },
+        {
+            "key": "samosa_sheets",
+            "name": "رقائق سمبوسة",
+            "cat": "bakery",
+            "unit": "g",
+            "pack": 500,
+            "label": "عبوة 500 غ",
+            "price": 8,
+            "emoji": "🥟",
+            "tags": [],
+            "allergens": [
+                "gluten"
+            ],
+            "staple": false
+        },
+        {
+            "key": "rice_basmati",
+            "name": "أرز بسمتي سيلا",
+            "cat": "grains",
+            "unit": "g",
+            "pack": 5000,
+            "label": "كيس 5 كجم",
+            "price": 52,
+            "emoji": "🍚",
+            "tags": [],
+            "allergens": [],
+            "staple": true
+        },
+        {
+            "key": "rice_short",
+            "name": "أرز مصري حبة قصيرة",
+            "cat": "grains",
+            "unit": "g",
+            "pack": 2000,
+            "label": "كيس 2 كجم",
+            "price": 13,
+            "emoji": "🍚",
+            "tags": [],
+            "allergens": [],
+            "staple": false
+        },
+        {
+            "key": "pasta",
+            "name": "معكرونة قلم",
+            "cat": "grains",
+            "unit": "g",
+            "pack": 500,
+            "label": "كيس 500 غ",
+            "price": 4.5,
+            "emoji": "🍝",
+            "tags": [],
+            "allergens": [
+                "gluten"
+            ],
+            "staple": false
+        },
+        {
+            "key": "spaghetti",
+            "name": "سباغيتي",
+            "cat": "grains",
+            "unit": "g",
+            "pack": 500,
+            "label": "كيس 500 غ",
+            "price": 4.5,
+            "emoji": "🍝",
+            "tags": [],
+            "allergens": [
+                "gluten"
+            ],
+            "staple": false
+        },
+        {
+            "key": "oats",
+            "name": "شوفان",
+            "cat": "grains",
+            "unit": "g",
+            "pack": 500,
+            "label": "علبة 500 غ",
+            "price": 10,
+            "emoji": "🥣",
+            "tags": [],
+            "allergens": [
+                "gluten"
+            ],
+            "staple": false
+        },
+        {
+            "key": "lentils",
+            "name": "عدس أحمر مجروش",
+            "cat": "grains",
+            "unit": "g",
+            "pack": 1000,
+            "label": "كيس 1 كجم",
+            "price": 9,
+            "emoji": "🫘",
+            "tags": [],
+            "allergens": [],
+            "staple": false
+        },
+        {
+            "key": "jareesh",
+            "name": "جريش",
+            "cat": "grains",
+            "unit": "g",
+            "pack": 1000,
+            "label": "كيس 1 كجم",
+            "price": 9,
+            "emoji": "🌾",
+            "tags": [],
+            "allergens": [
+                "gluten"
+            ],
+            "staple": false
+        },
+        {
+            "key": "bulgur",
+            "name": "برغل خشن",
+            "cat": "grains",
+            "unit": "g",
+            "pack": 1000,
+            "label": "كيس 1 كجم",
+            "price": 7,
+            "emoji": "🌾",
+            "tags": [],
+            "allergens": [
+                "gluten"
+            ],
+            "staple": false
+        },
+        {
+            "key": "flour",
+            "name": "دقيق أبيض متعدد الاستخدام",
+            "cat": "grains",
+            "unit": "g",
+            "pack": 1000,
+            "label": "كيس 1 كجم",
+            "price": 5.5,
+            "emoji": "🌾",
+            "tags": [],
+            "allergens": [
+                "gluten"
+            ],
+            "staple": true
+        },
+        {
+            "key": "vermicelli",
+            "name": "شعيرية",
+            "cat": "grains",
+            "unit": "g",
+            "pack": 400,
+            "label": "كيس 400 غ",
+            "price": 3.5,
+            "emoji": "🍜",
+            "tags": [],
+            "allergens": [
+                "gluten"
+            ],
+            "staple": false
+        },
+        {
+            "key": "fava_beans",
+            "name": "فول مدمس",
+            "cat": "canned",
+            "unit": "g",
+            "pack": 400,
+            "label": "علبة 400 غ",
+            "price": 3.5,
+            "emoji": "🥫",
+            "tags": [],
+            "allergens": [],
+            "staple": false
+        },
+        {
+            "key": "chickpeas_can",
+            "name": "حمص حب مسلوق",
+            "cat": "canned",
+            "unit": "g",
+            "pack": 400,
+            "label": "علبة 400 غ",
+            "price": 3.5,
+            "emoji": "🥫",
+            "tags": [],
+            "allergens": [],
+            "staple": false
+        },
+        {
+            "key": "white_beans",
+            "name": "فاصوليا بيضاء بصلصة الطماطم",
+            "cat": "canned",
+            "unit": "g",
+            "pack": 400,
+            "label": "علبة 400 غ",
+            "price": 4,
+            "emoji": "🥫",
+            "tags": [],
+            "allergens": [],
+            "staple": false
+        },
+        {
+            "key": "tomato_paste",
+            "name": "معجون طماطم",
+            "cat": "canned",
+            "unit": "g",
+            "pack": 135,
+            "label": "علبة 135 غ",
+            "price": 1.75,
+            "emoji": "🥫",
+            "tags": [],
+            "allergens": [],
+            "staple": true
+        },
+        {
+            "key": "canned_tomato",
+            "name": "طماطم مقشرة مقطعة",
+            "cat": "canned",
+            "unit": "g",
+            "pack": 400,
+            "label": "علبة 400 غ",
+            "price": 4,
+            "emoji": "🥫",
+            "tags": [],
+            "allergens": [],
+            "staple": false
+        },
+        {
+            "key": "corn_can",
+            "name": "ذرة حلوة",
+            "cat": "canned",
+            "unit": "g",
+            "pack": 340,
+            "label": "علبة 340 غ",
+            "price": 4.5,
+            "emoji": "🌽",
+            "tags": [],
+            "allergens": [],
+            "staple": false
+        },
+        {
+            "key": "veg_oil",
+            "name": "زيت دوار الشمس",
+            "cat": "oils",
+            "unit": "ml",
+            "pack": 1500,
+            "label": "عبوة 1.5 لتر",
+            "price": 16,
+            "emoji": "🛢️",
+            "tags": [],
+            "allergens": [],
+            "staple": true
+        },
+        {
+            "key": "olive_oil",
+            "name": "زيت زيتون بكر",
+            "cat": "oils",
+            "unit": "ml",
+            "pack": 500,
+            "label": "عبوة 500 مل",
+            "price": 22,
+            "emoji": "🫒",
+            "tags": [],
+            "allergens": [],
+            "staple": true
+        },
+        {
+            "key": "tahini",
+            "name": "طحينة",
+            "cat": "oils",
+            "unit": "g",
+            "pack": 400,
+            "label": "برطمان 400 غ",
+            "price": 12,
+            "emoji": "🫙",
+            "tags": [],
+            "allergens": [
+                "sesame"
+            ],
+            "staple": false
+        },
+        {
+            "key": "soy_sauce",
+            "name": "صلصة الصويا",
+            "cat": "oils",
+            "unit": "ml",
+            "pack": 250,
+            "label": "زجاجة 250 مل",
+            "price": 8,
+            "emoji": "🍶",
+            "tags": [],
+            "allergens": [
+                "soy",
+                "gluten"
+            ],
+            "staple": false
+        },
+        {
+            "key": "ketchup",
+            "name": "كاتشب",
+            "cat": "oils",
+            "unit": "g",
+            "pack": 500,
+            "label": "عبوة 500 غ",
+            "price": 7.5,
+            "emoji": "🍅",
+            "tags": [],
+            "allergens": [],
+            "staple": false
+        },
+        {
+            "key": "mayo",
+            "name": "مايونيز",
+            "cat": "oils",
+            "unit": "g",
+            "pack": 400,
+            "label": "برطمان 400 غ",
+            "price": 11,
+            "emoji": "🫙",
+            "tags": [],
+            "allergens": [
+                "eggs"
+            ],
+            "staple": false
+        },
+        {
+            "key": "hot_sauce",
+            "name": "صلصة حارة",
+            "cat": "oils",
+            "unit": "ml",
+            "pack": 200,
+            "label": "زجاجة 200 مل",
+            "price": 6,
+            "emoji": "🌶️",
+            "tags": [
+                "spicy"
+            ],
+            "allergens": [],
+            "staple": false
+        },
+        {
+            "key": "honey",
+            "name": "عسل طبيعي",
+            "cat": "oils",
+            "unit": "g",
+            "pack": 500,
+            "label": "برطمان 500 غ",
+            "price": 32,
+            "emoji": "🍯",
+            "tags": [
+                "honey"
+            ],
+            "allergens": [],
+            "staple": false
+        },
+        {
+            "key": "sugar",
+            "name": "سكر أبيض",
+            "cat": "oils",
+            "unit": "g",
+            "pack": 2000,
+            "label": "كيس 2 كجم",
+            "price": 9,
+            "emoji": "🍬",
+            "tags": [],
+            "allergens": [],
+            "staple": true
+        },
+        {
+            "key": "salt",
+            "name": "ملح طعام",
+            "cat": "spices",
+            "unit": "g",
+            "pack": 700,
+            "label": "علبة 700 غ",
+            "price": 2,
+            "emoji": "🧂",
+            "tags": [],
+            "allergens": [],
+            "staple": true
+        },
+        {
+            "key": "stock_cubes",
+            "name": "مكعبات مرق دجاج",
+            "cat": "oils",
+            "unit": "pcs",
+            "pack": 24,
+            "label": "علبة 24 مكعب",
+            "price": 9,
+            "emoji": "🧊",
+            "tags": [],
+            "allergens": [],
+            "staple": true
+        },
+        {
+            "key": "yeast",
+            "name": "خميرة فورية",
+            "cat": "oils",
+            "unit": "pcs",
+            "pack": 3,
+            "label": "3 أكياس",
+            "price": 4.5,
+            "emoji": "🧫",
+            "tags": [],
+            "allergens": [],
+            "staple": false
+        },
+        {
+            "key": "kabsa_spice",
+            "name": "بهارات كبسة",
+            "cat": "spices",
+            "unit": "g",
+            "pack": 100,
+            "label": "علبة 100 غ",
+            "price": 7,
+            "emoji": "🌶️",
+            "tags": [],
+            "allergens": [],
+            "staple": true
+        },
+        {
+            "key": "cumin",
+            "name": "كمون مطحون",
+            "cat": "spices",
+            "unit": "g",
+            "pack": 100,
+            "label": "علبة 100 غ",
+            "price": 5,
+            "emoji": "🧂",
+            "tags": [],
+            "allergens": [],
+            "staple": true
+        },
+        {
+            "key": "black_pepper",
+            "name": "فلفل أسود مطحون",
+            "cat": "spices",
+            "unit": "g",
+            "pack": 100,
+            "label": "علبة 100 غ",
+            "price": 6,
+            "emoji": "🧂",
+            "tags": [],
+            "allergens": [],
+            "staple": true
+        },
+        {
+            "key": "turmeric",
+            "name": "كركم",
+            "cat": "spices",
+            "unit": "g",
+            "pack": 100,
+            "label": "علبة 100 غ",
+            "price": 4,
+            "emoji": "🧂",
+            "tags": [],
+            "allergens": [],
+            "staple": true
+        },
+        {
+            "key": "cardamom",
+            "name": "هيل حب",
+            "cat": "spices",
+            "unit": "g",
+            "pack": 50,
+            "label": "كيس 50 غ",
+            "price": 12,
+            "emoji": "🌿",
+            "tags": [],
+            "allergens": [],
+            "staple": true
+        },
+        {
+            "key": "dried_lemon",
+            "name": "لومي أسود",
+            "cat": "spices",
+            "unit": "g",
+            "pack": 100,
+            "label": "كيس 100 غ",
+            "price": 5,
+            "emoji": "🍋",
+            "tags": [],
+            "allergens": [],
+            "staple": true
+        },
+        {
+            "key": "paprika",
+            "name": "بابريكا",
+            "cat": "spices",
+            "unit": "g",
+            "pack": 100,
+            "label": "علبة 100 غ",
+            "price": 5,
+            "emoji": "🌶️",
+            "tags": [],
+            "allergens": [],
+            "staple": true
+        },
+        {
+            "key": "mixed_spice",
+            "name": "بهارات مشكلة",
+            "cat": "spices",
+            "unit": "g",
+            "pack": 100,
+            "label": "علبة 100 غ",
+            "price": 5,
+            "emoji": "🧂",
+            "tags": [],
+            "allergens": [],
+            "staple": true
+        },
+        {
+            "key": "zaatar",
+            "name": "زعتر بالسمسم",
+            "cat": "spices",
+            "unit": "g",
+            "pack": 250,
+            "label": "كيس 250 غ",
+            "price": 10,
+            "emoji": "🌿",
+            "tags": [],
+            "allergens": [
+                "sesame"
+            ],
+            "staple": false
+        },
+        {
+            "key": "chili_flakes",
+            "name": "شطة مجروشة",
+            "cat": "spices",
+            "unit": "g",
+            "pack": 100,
+            "label": "علبة 100 غ",
+            "price": 5,
+            "emoji": "🌶️",
+            "tags": [
+                "spicy"
+            ],
+            "allergens": [],
+            "staple": true
+        },
+        {
+            "key": "frozen_veg",
+            "name": "خضار مشكلة مجمدة",
+            "cat": "frozen",
+            "unit": "g",
+            "pack": 900,
+            "label": "كيس 900 غ",
+            "price": 11,
+            "emoji": "🥕",
+            "tags": [],
+            "allergens": [],
+            "staple": false
+        },
+        {
+            "key": "frozen_okra",
+            "name": "بامية زيرو مجمدة",
+            "cat": "frozen",
+            "unit": "g",
+            "pack": 400,
+            "label": "كيس 400 غ",
+            "price": 7,
+            "emoji": "🌿",
+            "tags": [],
+            "allergens": [],
+            "staple": false
+        },
+        {
+            "key": "frozen_molokhia",
+            "name": "ملوخية مفرومة مجمدة",
+            "cat": "frozen",
+            "unit": "g",
+            "pack": 400,
+            "label": "كيس 400 غ",
+            "price": 6,
+            "emoji": "🍃",
+            "tags": [],
+            "allergens": [],
+            "staple": false
+        },
+        {
+            "key": "frozen_peas",
+            "name": "بازلاء خضراء مجمدة",
+            "cat": "frozen",
+            "unit": "g",
+            "pack": 400,
+            "label": "كيس 400 غ",
+            "price": 5,
+            "emoji": "🫛",
+            "tags": [],
+            "allergens": [],
+            "staple": false
+        },
+        {
+            "key": "frozen_fries",
+            "name": "بطاطس مقلية مجمدة",
+            "cat": "frozen",
+            "unit": "g",
+            "pack": 1000,
+            "label": "كيس 1 كجم",
+            "price": 11,
+            "emoji": "🍟",
+            "tags": [],
+            "allergens": [],
+            "staple": false
+        },
+        {
+            "key": "almonds",
+            "name": "لوز شرائح",
+            "cat": "nuts",
+            "unit": "g",
+            "pack": 200,
+            "label": "كيس 200 غ",
+            "price": 14,
+            "emoji": "🌰",
+            "tags": [],
+            "allergens": [
+                "tree_nuts"
+            ],
+            "staple": false
+        },
+        {
+            "key": "raisins",
+            "name": "زبيب",
+            "cat": "nuts",
+            "unit": "g",
+            "pack": 200,
+            "label": "كيس 200 غ",
+            "price": 6,
+            "emoji": "🍇",
+            "tags": [],
+            "allergens": [],
+            "staple": false
+        },
+        {
+            "key": "peanut_butter",
+            "name": "زبدة الفول السوداني",
+            "cat": "nuts",
+            "unit": "g",
+            "pack": 340,
+            "label": "برطمان 340 غ",
+            "price": 14,
+            "emoji": "🥜",
+            "tags": [],
+            "allergens": [
+                "peanuts"
+            ],
+            "staple": false
+        }
+    ]
+}

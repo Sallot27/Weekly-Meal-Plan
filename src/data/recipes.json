@@ -1,0 +1,7424 @@
+[
+    {
+        "slug": "foul-medames",
+        "name": "فول مدمس بالطحينة والليمون",
+        "desc": "فطور الجمعة المعتاد: فول حار بالطحينة والكمون مع خبز تميس.",
+        "meals": [
+            "breakfast",
+            "dinner"
+        ],
+        "prep": 5,
+        "cook": 10,
+        "base": 4,
+        "kcal": 420,
+        "protein": 18,
+        "carbs": 55,
+        "fat": 15,
+        "emoji": "🫘",
+        "color": "#fde68a",
+        "cuisine": "سعودي",
+        "vibes": [
+            "quick",
+            "traditional",
+            "one_pan",
+            "family"
+        ],
+        "appliances": [
+            "stove"
+        ],
+        "allergens": [
+            "sesame",
+            "gluten"
+        ],
+        "diets": [
+            "none",
+            "vegetarian",
+            "vegan",
+            "healthy",
+            "weight_loss",
+            "heart",
+            "diabetes"
+        ],
+        "tags": [],
+        "sodium": 1609,
+        "satfat": 2.3,
+        "sugar": 1,
+        "ing": [
+            [
+                "fava_beans",
+                800
+            ],
+            [
+                "tahini",
+                30
+            ],
+            [
+                "lemon",
+                60
+            ],
+            [
+                "garlic",
+                10
+            ],
+            [
+                "cumin",
+                3
+            ],
+            [
+                "olive_oil",
+                30
+            ],
+            [
+                "tomato",
+                150
+            ],
+            [
+                "tamees",
+                4
+            ],
+            [
+                "salt",
+                3
+            ]
+        ],
+        "steps": [
+            {
+                "section": "prep",
+                "text": "اهرس الثوم مع رشة ملح، وقطّع الطماطم مكعبات صغيرة.",
+                "timer": null,
+                "keys": [
+                    "garlic",
+                    "tomato"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "سخّن الفول مع ربع كوب ماء على نار متوسطة حتى يغلي.",
+                "timer": 5,
+                "keys": [
+                    "fava_beans"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "اهرس الفول قليلًا وأضف الثوم والكمون وعصير الليمون والطحينة وقلّب.",
+                "timer": 2,
+                "keys": [
+                    "cumin",
+                    "lemon",
+                    "tahini"
+                ]
+            },
+            {
+                "section": "serve",
+                "text": "قدّمه في صحن وزيّنه بالطماطم وزيت الزيتون مع خبز التميس.",
+                "timer": null,
+                "keys": [
+                    "olive_oil",
+                    "tamees"
+                ]
+            }
+        ]
+    },
+    {
+        "slug": "shakshuka",
+        "name": "شكشوكة بالفلفل الرومي",
+        "desc": "بيض مطهو في صلصة طماطم متبّلة — قدر واحد وفطور مشبع.",
+        "meals": [
+            "breakfast",
+            "dinner"
+        ],
+        "prep": 5,
+        "cook": 15,
+        "base": 4,
+        "kcal": 380,
+        "protein": 18,
+        "carbs": 35,
+        "fat": 18,
+        "emoji": "🍳",
+        "color": "#fecaca",
+        "cuisine": "عربي",
+        "vibes": [
+            "quick",
+            "one_pan",
+            "family"
+        ],
+        "appliances": [
+            "stove"
+        ],
+        "allergens": [
+            "eggs",
+            "gluten"
+        ],
+        "diets": [
+            "none",
+            "vegetarian",
+            "healthy",
+            "weight_loss",
+            "low_sodium",
+            "diabetes"
+        ],
+        "tags": [
+            "egg"
+        ],
+        "sodium": 851,
+        "satfat": 4.7,
+        "sugar": 1.3,
+        "ing": [
+            [
+                "eggs",
+                8
+            ],
+            [
+                "tomato",
+                600
+            ],
+            [
+                "onion",
+                150
+            ],
+            [
+                "bell_pepper",
+                150
+            ],
+            [
+                "garlic",
+                10
+            ],
+            [
+                "cumin",
+                3
+            ],
+            [
+                "paprika",
+                3
+            ],
+            [
+                "olive_oil",
+                30
+            ],
+            [
+                "salt",
+                3
+            ],
+            [
+                "arabic_bread",
+                5
+            ]
+        ],
+        "steps": [
+            {
+                "section": "prep",
+                "text": "قطّع البصل والفلفل الرومي شرائح، وابشر الطماطم أو قطّعها ناعمًا.",
+                "timer": null,
+                "keys": [
+                    "onion",
+                    "bell_pepper",
+                    "tomato"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "شوّح البصل والفلفل في زيت الزيتون حتى يذبل.",
+                "timer": 4,
+                "keys": [
+                    "onion",
+                    "bell_pepper",
+                    "olive_oil"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "أضف الثوم والطماطم والبهارات والملح واتركها تتسبك.",
+                "timer": 6,
+                "keys": [
+                    "garlic",
+                    "tomato",
+                    "cumin",
+                    "paprika"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "اعمل فجوات واكسر البيض فيها، غطِّ المقلاة حتى ينضج البيض.",
+                "timer": 5,
+                "keys": [
+                    "eggs"
+                ]
+            },
+            {
+                "section": "serve",
+                "text": "قدّمها ساخنة مع الخبز العربي.",
+                "timer": null,
+                "keys": [
+                    "arabic_bread"
+                ]
+            }
+        ]
+    },
+    {
+        "slug": "eggs-tomato",
+        "name": "بيض بالطماطم والفلفل الحار",
+        "desc": "الطبق السعودي الأشهر على سفرة الفطور، مع تميس حار.",
+        "meals": [
+            "breakfast",
+            "dinner"
+        ],
+        "prep": 5,
+        "cook": 10,
+        "base": 4,
+        "kcal": 400,
+        "protein": 17,
+        "carbs": 45,
+        "fat": 17,
+        "emoji": "🍅",
+        "color": "#fed7aa",
+        "cuisine": "سعودي",
+        "vibes": [
+            "quick",
+            "one_pan",
+            "traditional"
+        ],
+        "appliances": [
+            "stove"
+        ],
+        "allergens": [
+            "eggs",
+            "gluten"
+        ],
+        "diets": [
+            "none",
+            "vegetarian",
+            "healthy",
+            "weight_loss",
+            "diabetes"
+        ],
+        "tags": [
+            "egg",
+            "spicy"
+        ],
+        "sodium": 957,
+        "satfat": 4.3,
+        "sugar": 1,
+        "ing": [
+            [
+                "eggs",
+                8
+            ],
+            [
+                "tomato",
+                400
+            ],
+            [
+                "onion",
+                100
+            ],
+            [
+                "green_chili",
+                30
+            ],
+            [
+                "veg_oil",
+                20
+            ],
+            [
+                "salt",
+                3
+            ],
+            [
+                "black_pepper",
+                2
+            ],
+            [
+                "tamees",
+                4
+            ]
+        ],
+        "steps": [
+            {
+                "section": "prep",
+                "text": "قطّع البصل والطماطم والفلفل الحار ناعمًا.",
+                "timer": null,
+                "keys": [
+                    "onion",
+                    "tomato",
+                    "green_chili"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "حمّر البصل في الزيت ثم أضف الفلفل والطماطم حتى تذبل.",
+                "timer": 5,
+                "keys": [
+                    "veg_oil",
+                    "onion",
+                    "green_chili",
+                    "tomato"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "أضف البيض المخفوق مع الملح والفلفل وقلّب بهدوء حتى ينضج.",
+                "timer": 3,
+                "keys": [
+                    "eggs",
+                    "salt",
+                    "black_pepper"
+                ]
+            },
+            {
+                "section": "serve",
+                "text": "قدّمه مع خبز التميس الساخن.",
+                "timer": null,
+                "keys": [
+                    "tamees"
+                ]
+            }
+        ]
+    },
+    {
+        "slug": "labneh-zaatar",
+        "name": "صحن لبنة وزعتر مع الخضار",
+        "desc": "بدون طبخ: لبنة بزيت الزيتون، زعتر، خيار وطماطم ونعناع.",
+        "meals": [
+            "breakfast",
+            "dinner"
+        ],
+        "prep": 8,
+        "cook": 0,
+        "base": 4,
+        "kcal": 420,
+        "protein": 14,
+        "carbs": 45,
+        "fat": 21,
+        "emoji": "🫙",
+        "color": "#dcfce7",
+        "cuisine": "شامي",
+        "vibes": [
+            "quick",
+            "light"
+        ],
+        "appliances": [],
+        "allergens": [
+            "dairy",
+            "sesame",
+            "gluten"
+        ],
+        "diets": [
+            "none",
+            "mediterranean",
+            "vegetarian",
+            "healthy",
+            "weight_loss",
+            "diabetes"
+        ],
+        "tags": [
+            "dairy"
+        ],
+        "sodium": 1085,
+        "satfat": 6.5,
+        "sugar": 1.3,
+        "ing": [
+            [
+                "labneh",
+                300
+            ],
+            [
+                "zaatar",
+                40
+            ],
+            [
+                "olive_oil",
+                40
+            ],
+            [
+                "cucumber",
+                300
+            ],
+            [
+                "tomato",
+                300
+            ],
+            [
+                "mint",
+                1
+            ],
+            [
+                "arabic_bread",
+                5
+            ]
+        ],
+        "steps": [
+            {
+                "section": "prep",
+                "text": "افرد اللبنة في صحن واعمل فيها دوائر بظهر الملعقة.",
+                "timer": null,
+                "keys": [
+                    "labneh"
+                ]
+            },
+            {
+                "section": "prep",
+                "text": "قطّع الخيار والطماطم أصابع، واغسل النعناع.",
+                "timer": null,
+                "keys": [
+                    "cucumber",
+                    "tomato",
+                    "mint"
+                ]
+            },
+            {
+                "section": "serve",
+                "text": "اسكب زيت الزيتون على اللبنة وقدّم الزعتر بجانبها مع الخبز.",
+                "timer": null,
+                "keys": [
+                    "olive_oil",
+                    "zaatar",
+                    "arabic_bread"
+                ]
+            }
+        ]
+    },
+    {
+        "slug": "oats-banana",
+        "name": "شوفان بالحليب والموز والعسل",
+        "desc": "فطور دافئ ومشبع للأطفال قبل المدرسة.",
+        "meals": [
+            "breakfast"
+        ],
+        "prep": 2,
+        "cook": 7,
+        "base": 4,
+        "kcal": 330,
+        "protein": 12,
+        "carbs": 55,
+        "fat": 8,
+        "emoji": "🥣",
+        "color": "#fef3c7",
+        "cuisine": "عالمي",
+        "vibes": [
+            "quick",
+            "light",
+            "family"
+        ],
+        "appliances": [
+            "stove"
+        ],
+        "allergens": [
+            "gluten",
+            "dairy"
+        ],
+        "diets": [
+            "none",
+            "healthy",
+            "vegetarian",
+            "weight_loss",
+            "low_sodium",
+            "heart"
+        ],
+        "tags": [
+            "dairy",
+            "honey"
+        ],
+        "sodium": 145,
+        "satfat": 5.2,
+        "sugar": 8.2,
+        "ing": [
+            [
+                "oats",
+                240
+            ],
+            [
+                "milk",
+                1000
+            ],
+            [
+                "banana",
+                400
+            ],
+            [
+                "honey",
+                40
+            ]
+        ],
+        "steps": [
+            {
+                "section": "cook",
+                "text": "اغلِ الحليب ثم أضف الشوفان وحرّك على نار هادئة.",
+                "timer": 5,
+                "keys": [
+                    "milk",
+                    "oats"
+                ]
+            },
+            {
+                "section": "prep",
+                "text": "قطّع الموز شرائح.",
+                "timer": null,
+                "keys": [
+                    "banana"
+                ]
+            },
+            {
+                "section": "serve",
+                "text": "وزّع الشوفان في الأطباق وزيّنه بالموز والعسل.",
+                "timer": null,
+                "keys": [
+                    "banana",
+                    "honey"
+                ]
+            }
+        ]
+    },
+    {
+        "slug": "spinach-cheese-omelette",
+        "name": "عجة السبانخ والجبنة البيضاء",
+        "desc": "غنية بالبروتين وقليلة الكربوهيدرات — مناسبة للكيتو.",
+        "meals": [
+            "breakfast",
+            "dinner"
+        ],
+        "prep": 5,
+        "cook": 8,
+        "base": 4,
+        "kcal": 300,
+        "protein": 22,
+        "carbs": 6,
+        "fat": 21,
+        "emoji": "🥚",
+        "color": "#d9f99d",
+        "cuisine": "عالمي",
+        "vibes": [
+            "quick",
+            "one_pan",
+            "light"
+        ],
+        "appliances": [
+            "stove"
+        ],
+        "allergens": [
+            "eggs",
+            "dairy"
+        ],
+        "diets": [
+            "none",
+            "vegetarian",
+            "keto",
+            "healthy",
+            "weight_loss",
+            "low_sodium",
+            "diabetes"
+        ],
+        "tags": [
+            "egg",
+            "dairy"
+        ],
+        "sodium": 567,
+        "satfat": 11.4,
+        "sugar": 0,
+        "ing": [
+            [
+                "eggs",
+                8
+            ],
+            [
+                "spinach",
+                200
+            ],
+            [
+                "cheese_white",
+                150
+            ],
+            [
+                "butter",
+                20
+            ],
+            [
+                "onion",
+                80
+            ],
+            [
+                "black_pepper",
+                2
+            ]
+        ],
+        "steps": [
+            {
+                "section": "prep",
+                "text": "اخفق البيض مع الفلفل الأسود، وفتّت الجبنة البيضاء.",
+                "timer": null,
+                "keys": [
+                    "eggs",
+                    "cheese_white"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "شوّح البصل في الزبدة ثم أضف السبانخ حتى تذبل.",
+                "timer": 3,
+                "keys": [
+                    "butter",
+                    "onion",
+                    "spinach"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "اسكب البيض وانثر الجبنة، وغطِّ المقلاة على نار هادئة.",
+                "timer": 5,
+                "keys": [
+                    "eggs",
+                    "cheese_white"
+                ]
+            },
+            {
+                "section": "serve",
+                "text": "قطّعها مثلثات وقدّمها ساخنة.",
+                "timer": null,
+                "keys": []
+            }
+        ]
+    },
+    {
+        "slug": "balaleet",
+        "name": "بلاليط بالهيل والبيض",
+        "desc": "شعيرية حلوة بالهيل يعلوها البيض — فطور خليجي أصيل.",
+        "meals": [
+            "breakfast"
+        ],
+        "prep": 5,
+        "cook": 15,
+        "base": 4,
+        "kcal": 450,
+        "protein": 13,
+        "carbs": 70,
+        "fat": 13,
+        "emoji": "🍜",
+        "color": "#fde68a",
+        "cuisine": "خليجي",
+        "vibes": [
+            "traditional",
+            "family"
+        ],
+        "appliances": [
+            "stove"
+        ],
+        "allergens": [
+            "gluten",
+            "eggs",
+            "dairy"
+        ],
+        "diets": [
+            "none",
+            "vegetarian",
+            "healthy",
+            "weight_loss",
+            "low_sodium"
+        ],
+        "tags": [
+            "egg",
+            "dairy"
+        ],
+        "sodium": 116,
+        "satfat": 6.4,
+        "sugar": 20,
+        "ing": [
+            [
+                "vermicelli",
+                400
+            ],
+            [
+                "sugar",
+                80
+            ],
+            [
+                "cardamom",
+                3
+            ],
+            [
+                "eggs",
+                6
+            ],
+            [
+                "butter",
+                30
+            ]
+        ],
+        "steps": [
+            {
+                "section": "cook",
+                "text": "حمّص الشعيرية في نصف الزبدة حتى يصبح لونها ذهبيًا.",
+                "timer": 3,
+                "keys": [
+                    "vermicelli",
+                    "butter"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "أضف ماءً يغطيها مع الهيل المطحون واتركها حتى تتشرب الماء.",
+                "timer": 8,
+                "keys": [
+                    "cardamom"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "أضف السكر وقلّب جيدًا.",
+                "timer": 1,
+                "keys": [
+                    "sugar"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "اقلِ البيض كعجة رقيقة في باقي الزبدة.",
+                "timer": 3,
+                "keys": [
+                    "eggs"
+                ]
+            },
+            {
+                "section": "serve",
+                "text": "ضع الشعيرية في صحن وغطّها بالبيض.",
+                "timer": null,
+                "keys": []
+            }
+        ]
+    },
+    {
+        "slug": "manakish",
+        "name": "مناقيش زعتر وجبنة",
+        "desc": "عجينة سهلة تتخمر ساعة، نصفها زعتر ونصفها جبنة.",
+        "meals": [
+            "breakfast",
+            "dinner"
+        ],
+        "prep": 80,
+        "cook": 12,
+        "base": 4,
+        "kcal": 520,
+        "protein": 16,
+        "carbs": 62,
+        "fat": 23,
+        "emoji": "🫓",
+        "color": "#fef08a",
+        "cuisine": "شامي",
+        "vibes": [
+            "family",
+            "batch"
+        ],
+        "appliances": [
+            "oven"
+        ],
+        "allergens": [
+            "gluten",
+            "sesame",
+            "dairy"
+        ],
+        "diets": [
+            "none",
+            "vegetarian",
+            "weight_loss"
+        ],
+        "tags": [
+            "dairy"
+        ],
+        "sodium": 1039,
+        "satfat": 9.8,
+        "sugar": 2.5,
+        "ing": [
+            [
+                "flour",
+                500
+            ],
+            [
+                "yeast",
+                1
+            ],
+            [
+                "sugar",
+                10
+            ],
+            [
+                "salt",
+                5
+            ],
+            [
+                "olive_oil",
+                80
+            ],
+            [
+                "zaatar",
+                60
+            ],
+            [
+                "mozzarella",
+                200
+            ]
+        ],
+        "steps": [
+            {
+                "section": "prep",
+                "text": "اعجن الدقيق مع الخميرة والسكر والملح وربع كوب زيت وماء دافئ حتى تتماسك.",
+                "timer": 10,
+                "keys": [
+                    "flour",
+                    "yeast",
+                    "sugar",
+                    "salt"
+                ]
+            },
+            {
+                "section": "prep",
+                "text": "غطِّ العجينة واتركها تتخمر.",
+                "timer": 60,
+                "keys": []
+            },
+            {
+                "section": "prep",
+                "text": "اخلط الزعتر مع باقي زيت الزيتون.",
+                "timer": null,
+                "keys": [
+                    "zaatar",
+                    "olive_oil"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "قسّم العجينة كرات وافردها، وادهن نصفها بالزعتر وانثر على الباقي الموزاريلا.",
+                "timer": null,
+                "keys": [
+                    "mozzarella"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "اخبزها في فرن 230° حتى تتحمر الأطراف.",
+                "timer": 10,
+                "keys": []
+            }
+        ]
+    },
+    {
+        "slug": "halloumi-sandwich",
+        "name": "ساندويتش حلوم مشوي بالنعناع",
+        "desc": "حلوم ذهبي مع خيار وطماطم ونعناع في خبز عربي.",
+        "meals": [
+            "breakfast",
+            "dinner"
+        ],
+        "prep": 5,
+        "cook": 6,
+        "base": 4,
+        "kcal": 430,
+        "protein": 22,
+        "carbs": 38,
+        "fat": 21,
+        "emoji": "🥪",
+        "color": "#fef9c3",
+        "cuisine": "شامي",
+        "vibes": [
+            "quick"
+        ],
+        "appliances": [
+            "stove"
+        ],
+        "allergens": [
+            "dairy",
+            "gluten"
+        ],
+        "diets": [
+            "none",
+            "vegetarian",
+            "healthy",
+            "weight_loss",
+            "diabetes"
+        ],
+        "tags": [
+            "dairy"
+        ],
+        "sodium": 2655,
+        "satfat": 20.1,
+        "sugar": 1.3,
+        "ing": [
+            [
+                "halloumi",
+                450
+            ],
+            [
+                "arabic_bread",
+                5
+            ],
+            [
+                "tomato",
+                300
+            ],
+            [
+                "cucumber",
+                200
+            ],
+            [
+                "mint",
+                1
+            ],
+            [
+                "olive_oil",
+                15
+            ]
+        ],
+        "steps": [
+            {
+                "section": "prep",
+                "text": "قطّع الحلوم شرائح بسمك نصف سم، والخضار شرائح.",
+                "timer": null,
+                "keys": [
+                    "halloumi",
+                    "tomato",
+                    "cucumber"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "اشوِ الحلوم في مقلاة مدهونة بقليل من الزيت من الجهتين.",
+                "timer": 4,
+                "keys": [
+                    "halloumi",
+                    "olive_oil"
+                ]
+            },
+            {
+                "section": "serve",
+                "text": "احشُ الخبز بالحلوم والخضار وأوراق النعناع.",
+                "timer": null,
+                "keys": [
+                    "arabic_bread",
+                    "mint"
+                ]
+            }
+        ]
+    },
+    {
+        "slug": "avocado-egg-toast",
+        "name": "توست أفوكادو مع بيض مسلوق",
+        "desc": "دهون صحية وبروتين لبداية يوم نشيطة.",
+        "meals": [
+            "breakfast"
+        ],
+        "prep": 5,
+        "cook": 10,
+        "base": 4,
+        "kcal": 390,
+        "protein": 17,
+        "carbs": 30,
+        "fat": 23,
+        "emoji": "🥑",
+        "color": "#bbf7d0",
+        "cuisine": "عالمي",
+        "vibes": [
+            "quick",
+            "light"
+        ],
+        "appliances": [
+            "stove"
+        ],
+        "allergens": [
+            "eggs",
+            "gluten"
+        ],
+        "diets": [
+            "none",
+            "healthy",
+            "vegetarian",
+            "weight_loss",
+            "low_sodium",
+            "diabetes"
+        ],
+        "tags": [
+            "egg",
+            "spicy"
+        ],
+        "sodium": 655,
+        "satfat": 3.9,
+        "sugar": 3,
+        "ing": [
+            [
+                "avocado",
+                400
+            ],
+            [
+                "eggs",
+                8
+            ],
+            [
+                "toast",
+                8
+            ],
+            [
+                "lemon",
+                30
+            ],
+            [
+                "chili_flakes",
+                2
+            ],
+            [
+                "salt",
+                2
+            ]
+        ],
+        "steps": [
+            {
+                "section": "cook",
+                "text": "اسلق البيض في ماء يغلي.",
+                "timer": 9,
+                "keys": [
+                    "eggs"
+                ]
+            },
+            {
+                "section": "prep",
+                "text": "اهرس الأفوكادو مع الليمون والملح.",
+                "timer": null,
+                "keys": [
+                    "avocado",
+                    "lemon",
+                    "salt"
+                ]
+            },
+            {
+                "section": "serve",
+                "text": "حمّص التوست وادهنه بالأفوكادو وضع فوقه شرائح البيض ورشة شطة.",
+                "timer": null,
+                "keys": [
+                    "toast",
+                    "chili_flakes"
+                ]
+            }
+        ]
+    },
+    {
+        "slug": "yogurt-fruit",
+        "name": "زبادي بالفواكه والعسل والشوفان",
+        "desc": "بدون طبخ — مناسب كسناك للأطفال أيضًا.",
+        "meals": [
+            "breakfast",
+            "snack"
+        ],
+        "prep": 5,
+        "cook": 0,
+        "base": 4,
+        "kcal": 280,
+        "protein": 11,
+        "carbs": 48,
+        "fat": 6,
+        "emoji": "🍓",
+        "color": "#fce7f3",
+        "cuisine": "عالمي",
+        "vibes": [
+            "quick",
+            "light"
+        ],
+        "appliances": [],
+        "allergens": [
+            "dairy",
+            "gluten"
+        ],
+        "diets": [
+            "none",
+            "healthy",
+            "vegetarian",
+            "weight_loss",
+            "low_sodium",
+            "heart"
+        ],
+        "tags": [
+            "dairy",
+            "honey"
+        ],
+        "sodium": 132,
+        "satfat": 4.2,
+        "sugar": 8.2,
+        "ing": [
+            [
+                "yogurt",
+                800
+            ],
+            [
+                "banana",
+                300
+            ],
+            [
+                "strawberry",
+                250
+            ],
+            [
+                "honey",
+                40
+            ],
+            [
+                "oats",
+                80
+            ]
+        ],
+        "steps": [
+            {
+                "section": "prep",
+                "text": "قطّع الموز والفراولة.",
+                "timer": null,
+                "keys": [
+                    "banana",
+                    "strawberry"
+                ]
+            },
+            {
+                "section": "serve",
+                "text": "وزّع الزبادي في أكواب، وأضف الفواكه والشوفان والعسل.",
+                "timer": null,
+                "keys": [
+                    "yogurt",
+                    "oats",
+                    "honey"
+                ]
+            }
+        ]
+    },
+    {
+        "slug": "masoub",
+        "name": "معصوب بالموز والقشطة",
+        "desc": "فطور حجازي شهير: خبز مفتت مع موز مهروس وعسل وسمن.",
+        "meals": [
+            "breakfast"
+        ],
+        "prep": 5,
+        "cook": 8,
+        "base": 4,
+        "kcal": 520,
+        "protein": 9,
+        "carbs": 85,
+        "fat": 18,
+        "emoji": "🍌",
+        "color": "#fef3c7",
+        "cuisine": "حجازي",
+        "vibes": [
+            "traditional",
+            "family"
+        ],
+        "appliances": [
+            "stove"
+        ],
+        "allergens": [
+            "gluten",
+            "dairy"
+        ],
+        "diets": [
+            "none",
+            "vegetarian",
+            "weight_loss",
+            "low_sodium"
+        ],
+        "tags": [
+            "honey",
+            "dairy"
+        ],
+        "sodium": 416,
+        "satfat": 11.4,
+        "sugar": 13.6,
+        "ing": [
+            [
+                "arabic_bread",
+                5
+            ],
+            [
+                "banana",
+                600
+            ],
+            [
+                "honey",
+                60
+            ],
+            [
+                "ghee",
+                40
+            ],
+            [
+                "cooking_cream",
+                100
+            ]
+        ],
+        "steps": [
+            {
+                "section": "prep",
+                "text": "قطّع الخبز قطعًا صغيرة وحمّصه قليلًا في مقلاة جافة.",
+                "timer": 3,
+                "keys": [
+                    "arabic_bread"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "اهرس الموز وأضفه للخبز مع السمن وقلّب على نار هادئة.",
+                "timer": 4,
+                "keys": [
+                    "banana",
+                    "ghee"
+                ]
+            },
+            {
+                "section": "serve",
+                "text": "زيّنه بالقشطة والعسل وقدّمه دافئًا.",
+                "timer": null,
+                "keys": [
+                    "cooking_cream",
+                    "honey"
+                ]
+            }
+        ]
+    },
+    {
+        "slug": "banana-smoothie",
+        "name": "سموذي الموز والفراولة",
+        "desc": "مشروب مشبع خلال 5 دقائق.",
+        "meals": [
+            "breakfast",
+            "snack"
+        ],
+        "prep": 5,
+        "cook": 0,
+        "base": 4,
+        "kcal": 230,
+        "protein": 9,
+        "carbs": 40,
+        "fat": 5,
+        "emoji": "🥤",
+        "color": "#fbcfe8",
+        "cuisine": "عالمي",
+        "vibes": [
+            "quick",
+            "light"
+        ],
+        "appliances": [
+            "blender"
+        ],
+        "allergens": [
+            "dairy",
+            "gluten"
+        ],
+        "diets": [
+            "none",
+            "healthy",
+            "vegetarian",
+            "weight_loss",
+            "low_sodium",
+            "heart"
+        ],
+        "tags": [
+            "dairy",
+            "honey"
+        ],
+        "sodium": 150,
+        "satfat": 5.2,
+        "sugar": 6.2,
+        "ing": [
+            [
+                "banana",
+                400
+            ],
+            [
+                "strawberry",
+                250
+            ],
+            [
+                "milk",
+                800
+            ],
+            [
+                "yogurt",
+                200
+            ],
+            [
+                "honey",
+                30
+            ],
+            [
+                "oats",
+                40
+            ]
+        ],
+        "steps": [
+            {
+                "section": "prep",
+                "text": "ضع كل المكونات في الخلاط.",
+                "timer": null,
+                "keys": [
+                    "banana",
+                    "strawberry",
+                    "milk",
+                    "yogurt",
+                    "honey",
+                    "oats"
+                ]
+            },
+            {
+                "section": "prep",
+                "text": "اخلط حتى يصبح القوام ناعمًا.",
+                "timer": 1,
+                "keys": []
+            },
+            {
+                "section": "serve",
+                "text": "قدّمه باردًا مباشرة.",
+                "timer": null,
+                "keys": []
+            }
+        ]
+    },
+    {
+        "slug": "potato-eggs",
+        "name": "بطاطس بالبيض والكمون",
+        "desc": "أوفر عشاء في القائمة وأكثرها شعبية عند الأطفال.",
+        "meals": [
+            "breakfast",
+            "dinner"
+        ],
+        "prep": 5,
+        "cook": 15,
+        "base": 4,
+        "kcal": 450,
+        "protein": 17,
+        "carbs": 50,
+        "fat": 20,
+        "emoji": "🥔",
+        "color": "#fde68a",
+        "cuisine": "سعودي",
+        "vibes": [
+            "quick",
+            "one_pan",
+            "family"
+        ],
+        "appliances": [
+            "stove"
+        ],
+        "allergens": [
+            "eggs",
+            "gluten"
+        ],
+        "diets": [
+            "none",
+            "vegetarian",
+            "healthy",
+            "weight_loss",
+            "diabetes"
+        ],
+        "tags": [
+            "egg"
+        ],
+        "sodium": 1075,
+        "satfat": 4.9,
+        "sugar": 1,
+        "ing": [
+            [
+                "potato",
+                800
+            ],
+            [
+                "eggs",
+                8
+            ],
+            [
+                "onion",
+                150
+            ],
+            [
+                "veg_oil",
+                40
+            ],
+            [
+                "cumin",
+                3
+            ],
+            [
+                "salt",
+                4
+            ],
+            [
+                "tamees",
+                4
+            ]
+        ],
+        "steps": [
+            {
+                "section": "prep",
+                "text": "قشّر البطاطس وقطّعها مكعبات صغيرة، وقطّع البصل.",
+                "timer": null,
+                "keys": [
+                    "potato",
+                    "onion"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "حمّر البطاطس في الزيت مع التقليب حتى تنضج.",
+                "timer": 10,
+                "keys": [
+                    "potato",
+                    "veg_oil"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "أضف البصل والكمون والملح ثم البيض المخفوق وقلّب حتى ينضج.",
+                "timer": 4,
+                "keys": [
+                    "onion",
+                    "cumin",
+                    "eggs"
+                ]
+            },
+            {
+                "section": "serve",
+                "text": "قدّمها مع التميس.",
+                "timer": null,
+                "keys": [
+                    "tamees"
+                ]
+            }
+        ]
+    },
+    {
+        "slug": "chicken-kabsa",
+        "name": "كبسة دجاج",
+        "desc": "الطبق الوطني: دجاج ورز بسمتي ببهارات الكبسة واللومي، مع زبيب ولوز.",
+        "meals": [
+            "lunch"
+        ],
+        "prep": 20,
+        "cook": 60,
+        "base": 4,
+        "kcal": 720,
+        "protein": 38,
+        "carbs": 85,
+        "fat": 24,
+        "emoji": "🍗",
+        "color": "#fdba74",
+        "cuisine": "سعودي",
+        "vibes": [
+            "traditional",
+            "family",
+            "batch"
+        ],
+        "appliances": [
+            "stove"
+        ],
+        "allergens": [
+            "tree_nuts"
+        ],
+        "diets": [
+            "none",
+            "high_protein"
+        ],
+        "tags": [
+            "poultry"
+        ],
+        "sodium": 2420,
+        "satfat": 15.3,
+        "sugar": 6.3,
+        "ing": [
+            [
+                "chicken_whole",
+                1300
+            ],
+            [
+                "rice_basmati",
+                800
+            ],
+            [
+                "onion",
+                250
+            ],
+            [
+                "tomato",
+                300
+            ],
+            [
+                "tomato_paste",
+                70
+            ],
+            [
+                "garlic",
+                20
+            ],
+            [
+                "kabsa_spice",
+                15
+            ],
+            [
+                "dried_lemon",
+                10
+            ],
+            [
+                "cardamom",
+                3
+            ],
+            [
+                "carrot",
+                150
+            ],
+            [
+                "veg_oil",
+                50
+            ],
+            [
+                "stock_cubes",
+                2
+            ],
+            [
+                "salt",
+                8
+            ],
+            [
+                "raisins",
+                50
+            ],
+            [
+                "almonds",
+                40
+            ]
+        ],
+        "steps": [
+            {
+                "section": "prep",
+                "text": "اغسل الرز وانقعه في ماء.",
+                "timer": 30,
+                "keys": [
+                    "rice_basmati"
+                ]
+            },
+            {
+                "section": "prep",
+                "text": "قطّع الدجاج أرباعًا، والبصل والطماطم مكعبات، وابشر الجزر.",
+                "timer": null,
+                "keys": [
+                    "chicken_whole",
+                    "onion",
+                    "tomato",
+                    "carrot"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "حمّر البصل في الزيت حتى يذبل ثم أضف الثوم والدجاج وقلّبه.",
+                "timer": 8,
+                "keys": [
+                    "veg_oil",
+                    "onion",
+                    "garlic",
+                    "chicken_whole"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "أضف الطماطم والمعجون والبهارات واللومي والهيل والجزر ثم الماء الساخن ومكعبات المرق.",
+                "timer": 35,
+                "keys": [
+                    "tomato",
+                    "tomato_paste",
+                    "kabsa_spice",
+                    "dried_lemon",
+                    "cardamom",
+                    "stock_cubes"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "ارفع الدجاج وحمّره في الفرن أو المقلاة، وأضف الرز للمرق مع الملح.",
+                "timer": 5,
+                "keys": [
+                    "rice_basmati",
+                    "salt"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "غطِّ القدر واترك الرز على نار هادئة جدًا حتى ينضج.",
+                "timer": 25,
+                "keys": []
+            },
+            {
+                "section": "serve",
+                "text": "حمّص اللوز والزبيب وقدّم الرز في صينية والدجاج فوقه.",
+                "timer": null,
+                "keys": [
+                    "almonds",
+                    "raisins"
+                ]
+            }
+        ]
+    },
+    {
+        "slug": "lamb-kabsa",
+        "name": "كبسة لحم غنم",
+        "desc": "كبسة الجمعة والعزائم بلحم النعيمي الطري.",
+        "meals": [
+            "lunch"
+        ],
+        "prep": 20,
+        "cook": 100,
+        "base": 4,
+        "kcal": 820,
+        "protein": 42,
+        "carbs": 85,
+        "fat": 34,
+        "emoji": "🍖",
+        "color": "#fca5a5",
+        "cuisine": "سعودي",
+        "vibes": [
+            "traditional",
+            "family"
+        ],
+        "appliances": [
+            "stove"
+        ],
+        "allergens": [
+            "dairy"
+        ],
+        "diets": [
+            "none",
+            "high_protein"
+        ],
+        "tags": [
+            "meat",
+            "dairy"
+        ],
+        "sodium": 1194,
+        "satfat": 30.3,
+        "sugar": 0,
+        "ing": [
+            [
+                "lamb_meat",
+                1200
+            ],
+            [
+                "rice_basmati",
+                800
+            ],
+            [
+                "onion",
+                250
+            ],
+            [
+                "tomato",
+                300
+            ],
+            [
+                "tomato_paste",
+                70
+            ],
+            [
+                "garlic",
+                20
+            ],
+            [
+                "kabsa_spice",
+                15
+            ],
+            [
+                "dried_lemon",
+                10
+            ],
+            [
+                "cardamom",
+                3
+            ],
+            [
+                "ghee",
+                40
+            ],
+            [
+                "salt",
+                8
+            ]
+        ],
+        "steps": [
+            {
+                "section": "prep",
+                "text": "انقع الرز، وقطّع البصل والطماطم.",
+                "timer": 30,
+                "keys": [
+                    "rice_basmati",
+                    "onion",
+                    "tomato"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "حمّر البصل في السمن ثم أضف اللحم وقلّبه حتى يتغير لونه.",
+                "timer": 10,
+                "keys": [
+                    "ghee",
+                    "onion",
+                    "lamb_meat"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "أضف الثوم والطماطم والمعجون والبهارات واللومي والهيل والماء، واترك اللحم ينضج.",
+                "timer": 75,
+                "keys": [
+                    "garlic",
+                    "tomato",
+                    "tomato_paste",
+                    "kabsa_spice",
+                    "dried_lemon",
+                    "cardamom"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "ارفع اللحم، وأضف الرز للمرق مع الملح وغطّه على نار هادئة.",
+                "timer": 25,
+                "keys": [
+                    "rice_basmati",
+                    "salt"
+                ]
+            },
+            {
+                "section": "serve",
+                "text": "قدّم الرز في صينية واللحم فوقه مع سلطة ودقوس.",
+                "timer": null,
+                "keys": []
+            }
+        ]
+    },
+    {
+        "slug": "chicken-mandi",
+        "name": "مندي دجاج بالفرن",
+        "desc": "دجاج متبّل ومشوي فوق رز المندي، مع صلصة الدقوس.",
+        "meals": [
+            "lunch"
+        ],
+        "prep": 20,
+        "cook": 75,
+        "base": 4,
+        "kcal": 700,
+        "protein": 38,
+        "carbs": 82,
+        "fat": 24,
+        "emoji": "🔥",
+        "color": "#fed7aa",
+        "cuisine": "يمني سعودي",
+        "vibes": [
+            "traditional",
+            "family"
+        ],
+        "appliances": [
+            "oven",
+            "stove"
+        ],
+        "allergens": [
+            "dairy"
+        ],
+        "diets": [
+            "none",
+            "high_protein"
+        ],
+        "tags": [
+            "poultry",
+            "dairy",
+            "spicy"
+        ],
+        "sodium": 1070,
+        "satfat": 19.3,
+        "sugar": 0,
+        "ing": [
+            [
+                "chicken_whole",
+                1300
+            ],
+            [
+                "rice_basmati",
+                800
+            ],
+            [
+                "onion",
+                200
+            ],
+            [
+                "cardamom",
+                4
+            ],
+            [
+                "kabsa_spice",
+                10
+            ],
+            [
+                "turmeric",
+                3
+            ],
+            [
+                "black_pepper",
+                3
+            ],
+            [
+                "ghee",
+                40
+            ],
+            [
+                "salt",
+                8
+            ],
+            [
+                "tomato",
+                300
+            ],
+            [
+                "green_chili",
+                30
+            ],
+            [
+                "garlic",
+                10
+            ]
+        ],
+        "steps": [
+            {
+                "section": "prep",
+                "text": "تبّل الدجاج بالكركم والبهارات والملح والسمن.",
+                "timer": 30,
+                "keys": [
+                    "chicken_whole",
+                    "turmeric",
+                    "kabsa_spice",
+                    "ghee"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "اسلق الرز مع الهيل والبصل والملح حتى ينضج نصف نضج.",
+                "timer": 12,
+                "keys": [
+                    "rice_basmati",
+                    "cardamom",
+                    "onion"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "ضع الرز في صينية والدجاج فوقه على شبك، وغطّها بالقصدير واشوِها في فرن 200°.",
+                "timer": 60,
+                "keys": []
+            },
+            {
+                "section": "prep",
+                "text": "اخلط الطماطم والفلفل والثوم والملح للدقوس.",
+                "timer": null,
+                "keys": [
+                    "tomato",
+                    "green_chili",
+                    "garlic"
+                ]
+            },
+            {
+                "section": "serve",
+                "text": "اكشف الصينية آخر 10 دقائق ليتحمر الدجاج، وقدّمه مع الدقوس.",
+                "timer": 10,
+                "keys": []
+            }
+        ]
+    },
+    {
+        "slug": "chicken-biryani",
+        "name": "برياني دجاج",
+        "desc": "دجاج متبّل بالزبادي والبهارات بين طبقات رز البسمتي.",
+        "meals": [
+            "lunch"
+        ],
+        "prep": 30,
+        "cook": 50,
+        "base": 4,
+        "kcal": 690,
+        "protein": 36,
+        "carbs": 78,
+        "fat": 24,
+        "emoji": "🍛",
+        "color": "#fde047",
+        "cuisine": "هندي",
+        "vibes": [
+            "family",
+            "batch"
+        ],
+        "appliances": [
+            "stove"
+        ],
+        "allergens": [
+            "dairy"
+        ],
+        "diets": [
+            "none"
+        ],
+        "tags": [
+            "poultry",
+            "dairy",
+            "spicy"
+        ],
+        "sodium": 1089,
+        "satfat": 9.9,
+        "sugar": 0,
+        "ing": [
+            [
+                "chicken_thigh",
+                900
+            ],
+            [
+                "rice_basmati",
+                700
+            ],
+            [
+                "yogurt",
+                250
+            ],
+            [
+                "onion",
+                400
+            ],
+            [
+                "tomato",
+                250
+            ],
+            [
+                "garlic",
+                20
+            ],
+            [
+                "mixed_spice",
+                15
+            ],
+            [
+                "turmeric",
+                4
+            ],
+            [
+                "green_chili",
+                30
+            ],
+            [
+                "coriander",
+                1
+            ],
+            [
+                "mint",
+                1
+            ],
+            [
+                "veg_oil",
+                60
+            ],
+            [
+                "salt",
+                8
+            ]
+        ],
+        "steps": [
+            {
+                "section": "prep",
+                "text": "تبّل الدجاج بالزبادي والثوم والبهارات والكركم والملح.",
+                "timer": 30,
+                "keys": [
+                    "chicken_thigh",
+                    "yogurt",
+                    "garlic",
+                    "mixed_spice",
+                    "turmeric"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "اقلِ نصف البصل شرائح حتى يتحمر واتركه للتزيين.",
+                "timer": 8,
+                "keys": [
+                    "onion",
+                    "veg_oil"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "اطبخ الدجاج مع باقي البصل والطماطم والفلفل حتى يتسبك.",
+                "timer": 20,
+                "keys": [
+                    "tomato",
+                    "green_chili"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "اسلق الرز نصف سلقة، ثم رتّبه فوق الدجاج مع الكزبرة والنعناع وغطّه على نار هادئة.",
+                "timer": 20,
+                "keys": [
+                    "rice_basmati",
+                    "coriander",
+                    "mint"
+                ]
+            },
+            {
+                "section": "serve",
+                "text": "زيّنه بالبصل المقرمش وقدّمه مع الزبادي.",
+                "timer": null,
+                "keys": []
+            }
+        ]
+    },
+    {
+        "slug": "maqluba",
+        "name": "مقلوبة باذنجان ودجاج",
+        "desc": "طبقات دجاج وباذنجان وبطاطس ورز تُقلب في الصينية.",
+        "meals": [
+            "lunch"
+        ],
+        "prep": 30,
+        "cook": 50,
+        "base": 4,
+        "kcal": 760,
+        "protein": 34,
+        "carbs": 80,
+        "fat": 33,
+        "emoji": "🍆",
+        "color": "#ddd6fe",
+        "cuisine": "فلسطيني",
+        "vibes": [
+            "family",
+            "traditional"
+        ],
+        "appliances": [
+            "stove"
+        ],
+        "allergens": [
+            "tree_nuts"
+        ],
+        "diets": [
+            "none"
+        ],
+        "tags": [
+            "poultry"
+        ],
+        "sodium": 2252,
+        "satfat": 10.9,
+        "sugar": 0,
+        "ing": [
+            [
+                "chicken_thigh",
+                800
+            ],
+            [
+                "rice_basmati",
+                600
+            ],
+            [
+                "eggplant",
+                800
+            ],
+            [
+                "potato",
+                400
+            ],
+            [
+                "onion",
+                150
+            ],
+            [
+                "mixed_spice",
+                10
+            ],
+            [
+                "turmeric",
+                3
+            ],
+            [
+                "veg_oil",
+                150
+            ],
+            [
+                "stock_cubes",
+                2
+            ],
+            [
+                "salt",
+                8
+            ],
+            [
+                "almonds",
+                40
+            ]
+        ],
+        "steps": [
+            {
+                "section": "prep",
+                "text": "قطّع الباذنجان والبطاطس شرائح وانقع الرز.",
+                "timer": 20,
+                "keys": [
+                    "eggplant",
+                    "potato",
+                    "rice_basmati"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "اقلِ الباذنجان والبطاطس حتى تتحمر.",
+                "timer": 15,
+                "keys": [
+                    "veg_oil"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "اسلق الدجاج مع البصل والبهارات ومكعبات المرق.",
+                "timer": 25,
+                "keys": [
+                    "chicken_thigh",
+                    "onion",
+                    "mixed_spice",
+                    "stock_cubes"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "رتّب الدجاج ثم الخضار ثم الرز في القدر، وأضف المرق وغطّه.",
+                "timer": 25,
+                "keys": [
+                    "turmeric",
+                    "salt"
+                ]
+            },
+            {
+                "section": "serve",
+                "text": "اقلب القدر في صينية وزيّنها باللوز المحمّص.",
+                "timer": null,
+                "keys": [
+                    "almonds"
+                ]
+            }
+        ]
+    },
+    {
+        "slug": "jareesh",
+        "name": "جريش بالدجاج واللبن",
+        "desc": "طبق نجدي دافئ من القمح المجروش باللبن، مع تحميسة بصل.",
+        "meals": [
+            "lunch",
+            "dinner"
+        ],
+        "prep": 15,
+        "cook": 70,
+        "base": 4,
+        "kcal": 520,
+        "protein": 36,
+        "carbs": 58,
+        "fat": 14,
+        "emoji": "🌾",
+        "color": "#f5f5f4",
+        "cuisine": "نجدي",
+        "vibes": [
+            "traditional",
+            "comfort",
+            "batch"
+        ],
+        "appliances": [
+            "stove"
+        ],
+        "allergens": [
+            "gluten",
+            "dairy"
+        ],
+        "diets": [
+            "none",
+            "weight_loss"
+        ],
+        "tags": [
+            "poultry",
+            "dairy"
+        ],
+        "sodium": 1137,
+        "satfat": 7.8,
+        "sugar": 0,
+        "ing": [
+            [
+                "jareesh",
+                400
+            ],
+            [
+                "chicken_breast",
+                500
+            ],
+            [
+                "onion",
+                200
+            ],
+            [
+                "laban",
+                1000
+            ],
+            [
+                "garlic",
+                15
+            ],
+            [
+                "cumin",
+                4
+            ],
+            [
+                "black_pepper",
+                3
+            ],
+            [
+                "dried_lemon",
+                5
+            ],
+            [
+                "ghee",
+                30
+            ],
+            [
+                "salt",
+                8
+            ]
+        ],
+        "steps": [
+            {
+                "section": "prep",
+                "text": "اغسل الجريش وانقعه.",
+                "timer": 30,
+                "keys": [
+                    "jareesh"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "اسلق الدجاج مع اللومي والفلفل، ثم قطّعه قطعًا صغيرة.",
+                "timer": 25,
+                "keys": [
+                    "chicken_breast",
+                    "dried_lemon",
+                    "black_pepper"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "اطبخ الجريش في مرق الدجاج مع التحريك حتى ينضج ويثقل.",
+                "timer": 40,
+                "keys": []
+            },
+            {
+                "section": "cook",
+                "text": "أضف اللبن والدجاج والكمون والملح وحرّك.",
+                "timer": 5,
+                "keys": [
+                    "laban",
+                    "cumin",
+                    "salt"
+                ]
+            },
+            {
+                "section": "serve",
+                "text": "حمّر البصل والثوم في السمن وصبّه فوق الجريش.",
+                "timer": 6,
+                "keys": [
+                    "onion",
+                    "garlic",
+                    "ghee"
+                ]
+            }
+        ]
+    },
+    {
+        "slug": "marqooq",
+        "name": "مرقوق باللحم والخضار",
+        "desc": "رقائق عجين مطبوخة في مرق اللحم والخضار — أكلة الشتاء.",
+        "meals": [
+            "lunch"
+        ],
+        "prep": 30,
+        "cook": 75,
+        "base": 4,
+        "kcal": 620,
+        "protein": 32,
+        "carbs": 70,
+        "fat": 22,
+        "emoji": "🥘",
+        "color": "#fecaca",
+        "cuisine": "نجدي",
+        "vibes": [
+            "traditional",
+            "comfort",
+            "one_pan"
+        ],
+        "appliances": [
+            "stove"
+        ],
+        "allergens": [
+            "gluten"
+        ],
+        "diets": [
+            "none"
+        ],
+        "tags": [
+            "meat"
+        ],
+        "sodium": 1346,
+        "satfat": 15.3,
+        "sugar": 0,
+        "ing": [
+            [
+                "flour",
+                500
+            ],
+            [
+                "lamb_meat",
+                700
+            ],
+            [
+                "zucchini",
+                400
+            ],
+            [
+                "eggplant",
+                300
+            ],
+            [
+                "carrot",
+                200
+            ],
+            [
+                "potato",
+                300
+            ],
+            [
+                "onion",
+                200
+            ],
+            [
+                "tomato",
+                400
+            ],
+            [
+                "tomato_paste",
+                70
+            ],
+            [
+                "kabsa_spice",
+                10
+            ],
+            [
+                "veg_oil",
+                30
+            ],
+            [
+                "salt",
+                10
+            ]
+        ],
+        "steps": [
+            {
+                "section": "prep",
+                "text": "اعجن الدقيق مع الماء والملح عجينة لينة واتركها ترتاح.",
+                "timer": 20,
+                "keys": [
+                    "flour"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "حمّر البصل واللحم ثم أضف الطماطم والمعجون والبهارات والماء.",
+                "timer": 50,
+                "keys": [
+                    "onion",
+                    "lamb_meat",
+                    "tomato",
+                    "tomato_paste",
+                    "kabsa_spice",
+                    "veg_oil"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "أضف الخضار المقطعة واتركها تنضج.",
+                "timer": 15,
+                "keys": [
+                    "zucchini",
+                    "eggplant",
+                    "carrot",
+                    "potato"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "افرد العجين رقيقًا جدًا وضعه قطعًا في المرق المغلي.",
+                "timer": 10,
+                "keys": []
+            },
+            {
+                "section": "serve",
+                "text": "قدّمه ساخنًا في صحن عميق.",
+                "timer": null,
+                "keys": []
+            }
+        ]
+    },
+    {
+        "slug": "saleeg",
+        "name": "سليق دجاج طائفي",
+        "desc": "رز مطبوخ بمرق الدجاج والحليب حتى يصبح كريميًا.",
+        "meals": [
+            "lunch",
+            "dinner"
+        ],
+        "prep": 10,
+        "cook": 60,
+        "base": 4,
+        "kcal": 650,
+        "protein": 38,
+        "carbs": 70,
+        "fat": 22,
+        "emoji": "🍚",
+        "color": "#fafaf9",
+        "cuisine": "حجازي",
+        "vibes": [
+            "traditional",
+            "comfort"
+        ],
+        "appliances": [
+            "stove"
+        ],
+        "allergens": [
+            "dairy"
+        ],
+        "diets": [
+            "none",
+            "high_protein"
+        ],
+        "tags": [
+            "poultry",
+            "dairy"
+        ],
+        "sodium": 1132,
+        "satfat": 23.2,
+        "sugar": 0,
+        "ing": [
+            [
+                "rice_short",
+                600
+            ],
+            [
+                "chicken_whole",
+                1200
+            ],
+            [
+                "milk",
+                1000
+            ],
+            [
+                "cardamom",
+                4
+            ],
+            [
+                "onion",
+                100
+            ],
+            [
+                "ghee",
+                40
+            ],
+            [
+                "salt",
+                8
+            ]
+        ],
+        "steps": [
+            {
+                "section": "cook",
+                "text": "اسلق الدجاج مع البصل والهيل والملح.",
+                "timer": 35,
+                "keys": [
+                    "chicken_whole",
+                    "onion",
+                    "cardamom",
+                    "salt"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "ارفع الدجاج وأضف الرز للمرق مع التحريك المستمر.",
+                "timer": 15,
+                "keys": [
+                    "rice_short"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "أضف الحليب تدريجيًا حتى يصبح الرز كريميًا.",
+                "timer": 10,
+                "keys": [
+                    "milk"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "حمّر الدجاج في الفرن أو المقلاة بالسمن.",
+                "timer": 10,
+                "keys": [
+                    "ghee"
+                ]
+            },
+            {
+                "section": "serve",
+                "text": "قدّم السليق في صينية والدجاج فوقه.",
+                "timer": null,
+                "keys": []
+            }
+        ]
+    },
+    {
+        "slug": "madghoot",
+        "name": "مضغوط لحم بقدر الضغط",
+        "desc": "لحم ورز في قدر واحد بنصف وقت الكبسة.",
+        "meals": [
+            "lunch"
+        ],
+        "prep": 15,
+        "cook": 45,
+        "base": 4,
+        "kcal": 780,
+        "protein": 42,
+        "carbs": 80,
+        "fat": 30,
+        "emoji": "🍲",
+        "color": "#fdba74",
+        "cuisine": "سعودي",
+        "vibes": [
+            "traditional",
+            "batch",
+            "one_pan"
+        ],
+        "appliances": [
+            "pressure_cooker"
+        ],
+        "allergens": [],
+        "diets": [
+            "none",
+            "high_protein"
+        ],
+        "tags": [
+            "meat"
+        ],
+        "sodium": 1045,
+        "satfat": 25.3,
+        "sugar": 0,
+        "ing": [
+            [
+                "lamb_meat",
+                1200
+            ],
+            [
+                "rice_basmati",
+                700
+            ],
+            [
+                "onion",
+                200
+            ],
+            [
+                "tomato",
+                300
+            ],
+            [
+                "kabsa_spice",
+                12
+            ],
+            [
+                "dried_lemon",
+                8
+            ],
+            [
+                "cardamom",
+                3
+            ],
+            [
+                "veg_oil",
+                40
+            ],
+            [
+                "salt",
+                8
+            ]
+        ],
+        "steps": [
+            {
+                "section": "prep",
+                "text": "انقع الرز وقطّع البصل والطماطم.",
+                "timer": 20,
+                "keys": [
+                    "rice_basmati",
+                    "onion",
+                    "tomato"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "حمّر البصل واللحم في قدر الضغط مع البهارات.",
+                "timer": 8,
+                "keys": [
+                    "veg_oil",
+                    "lamb_meat",
+                    "kabsa_spice"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "أضف الطماطم واللومي والهيل والماء وأغلق القدر.",
+                "timer": 30,
+                "keys": [
+                    "dried_lemon",
+                    "cardamom"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "افتح القدر وأضف الرز والملح، ثم أغلقه مجددًا.",
+                "timer": 8,
+                "keys": [
+                    "salt"
+                ]
+            },
+            {
+                "section": "serve",
+                "text": "اتركه يرتاح 5 دقائق ثم قدّمه.",
+                "timer": 5,
+                "keys": []
+            }
+        ]
+    },
+    {
+        "slug": "okra-stew",
+        "name": "بامية باللحم مع رز أبيض",
+        "desc": "مرق بامية بالطماطم والثوم والكزبرة، مع رز بسمتي.",
+        "meals": [
+            "lunch"
+        ],
+        "prep": 15,
+        "cook": 60,
+        "base": 4,
+        "kcal": 610,
+        "protein": 34,
+        "carbs": 62,
+        "fat": 22,
+        "emoji": "🌿",
+        "color": "#bbf7d0",
+        "cuisine": "عربي",
+        "vibes": [
+            "comfort",
+            "family"
+        ],
+        "appliances": [
+            "stove"
+        ],
+        "allergens": [],
+        "diets": [
+            "none"
+        ],
+        "tags": [
+            "meat"
+        ],
+        "sodium": 1103,
+        "satfat": 7.2,
+        "sugar": 0,
+        "ing": [
+            [
+                "beef_cubes",
+                600
+            ],
+            [
+                "frozen_okra",
+                800
+            ],
+            [
+                "tomato",
+                400
+            ],
+            [
+                "tomato_paste",
+                70
+            ],
+            [
+                "garlic",
+                20
+            ],
+            [
+                "onion",
+                150
+            ],
+            [
+                "coriander",
+                1
+            ],
+            [
+                "rice_basmati",
+                500
+            ],
+            [
+                "veg_oil",
+                30
+            ],
+            [
+                "mixed_spice",
+                5
+            ],
+            [
+                "salt",
+                8
+            ]
+        ],
+        "steps": [
+            {
+                "section": "cook",
+                "text": "حمّر البصل واللحم ثم أضف الماء والبهارات واتركه ينضج.",
+                "timer": 40,
+                "keys": [
+                    "onion",
+                    "beef_cubes",
+                    "veg_oil",
+                    "mixed_spice"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "أضف الطماطم والمعجون والبامية.",
+                "timer": 15,
+                "keys": [
+                    "tomato",
+                    "tomato_paste",
+                    "frozen_okra"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "شوّح الثوم والكزبرة وأضفها للمرق.",
+                "timer": 2,
+                "keys": [
+                    "garlic",
+                    "coriander"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "اطبخ الرز بالماء والملح.",
+                "timer": 20,
+                "keys": [
+                    "rice_basmati",
+                    "salt"
+                ]
+            },
+            {
+                "section": "serve",
+                "text": "قدّم المرق بجانب الرز.",
+                "timer": null,
+                "keys": []
+            }
+        ]
+    },
+    {
+        "slug": "molokhia-chicken",
+        "name": "ملوخية بالدجاج",
+        "desc": "ملوخية بالطشة والكزبرة مع دجاج محمّر ورز.",
+        "meals": [
+            "lunch"
+        ],
+        "prep": 10,
+        "cook": 50,
+        "base": 4,
+        "kcal": 580,
+        "protein": 38,
+        "carbs": 55,
+        "fat": 20,
+        "emoji": "🍃",
+        "color": "#86efac",
+        "cuisine": "مصري",
+        "vibes": [
+            "comfort",
+            "family"
+        ],
+        "appliances": [
+            "stove"
+        ],
+        "allergens": [
+            "dairy"
+        ],
+        "diets": [
+            "none",
+            "high_protein",
+            "diabetes"
+        ],
+        "tags": [
+            "poultry",
+            "dairy"
+        ],
+        "sodium": 2256,
+        "satfat": 17.1,
+        "sugar": 0,
+        "ing": [
+            [
+                "frozen_molokhia",
+                800
+            ],
+            [
+                "chicken_whole",
+                1200
+            ],
+            [
+                "garlic",
+                30
+            ],
+            [
+                "coriander",
+                1
+            ],
+            [
+                "ghee",
+                30
+            ],
+            [
+                "stock_cubes",
+                2
+            ],
+            [
+                "rice_basmati",
+                500
+            ],
+            [
+                "salt",
+                8
+            ]
+        ],
+        "steps": [
+            {
+                "section": "cook",
+                "text": "اسلق الدجاج مع مكعبات المرق.",
+                "timer": 35,
+                "keys": [
+                    "chicken_whole",
+                    "stock_cubes"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "أضف الملوخية للمرق المغلي وحرّك حتى تذوب.",
+                "timer": 5,
+                "keys": [
+                    "frozen_molokhia"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "حمّر الثوم والكزبرة في السمن (الطشة) وأضفها للملوخية.",
+                "timer": 2,
+                "keys": [
+                    "garlic",
+                    "coriander",
+                    "ghee"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "اطبخ الرز، وحمّر الدجاج.",
+                "timer": 20,
+                "keys": [
+                    "rice_basmati",
+                    "salt"
+                ]
+            },
+            {
+                "section": "serve",
+                "text": "قدّم الملوخية مع الرز والدجاج.",
+                "timer": null,
+                "keys": []
+            }
+        ]
+    },
+    {
+        "slug": "white-beans-stew",
+        "name": "فاصوليا بيضاء باللحم",
+        "desc": "طبق اقتصادي ومشبع للعائلة الكبيرة.",
+        "meals": [
+            "lunch"
+        ],
+        "prep": 10,
+        "cook": 50,
+        "base": 4,
+        "kcal": 600,
+        "protein": 33,
+        "carbs": 78,
+        "fat": 16,
+        "emoji": "🫘",
+        "color": "#fecaca",
+        "cuisine": "عربي",
+        "vibes": [
+            "comfort",
+            "batch"
+        ],
+        "appliances": [
+            "stove"
+        ],
+        "allergens": [],
+        "diets": [
+            "none"
+        ],
+        "tags": [
+            "meat"
+        ],
+        "sodium": 2387,
+        "satfat": 6.3,
+        "sugar": 9,
+        "ing": [
+            [
+                "beef_cubes",
+                500
+            ],
+            [
+                "white_beans",
+                1200
+            ],
+            [
+                "tomato",
+                300
+            ],
+            [
+                "tomato_paste",
+                70
+            ],
+            [
+                "onion",
+                150
+            ],
+            [
+                "garlic",
+                15
+            ],
+            [
+                "rice_basmati",
+                500
+            ],
+            [
+                "veg_oil",
+                30
+            ],
+            [
+                "salt",
+                8
+            ]
+        ],
+        "steps": [
+            {
+                "section": "cook",
+                "text": "حمّر البصل والثوم واللحم في الزيت.",
+                "timer": 8,
+                "keys": [
+                    "onion",
+                    "garlic",
+                    "beef_cubes",
+                    "veg_oil"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "أضف الطماطم والمعجون والماء واترك اللحم ينضج.",
+                "timer": 35,
+                "keys": [
+                    "tomato",
+                    "tomato_paste"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "أضف الفاصوليا واتركها تتسبك.",
+                "timer": 10,
+                "keys": [
+                    "white_beans"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "اطبخ الرز بالماء والملح.",
+                "timer": 20,
+                "keys": [
+                    "rice_basmati",
+                    "salt"
+                ]
+            },
+            {
+                "section": "serve",
+                "text": "قدّمها مع الرز الأبيض.",
+                "timer": null,
+                "keys": []
+            }
+        ]
+    },
+    {
+        "slug": "vegetable-saloona",
+        "name": "صالونة خضار بالدجاج",
+        "desc": "مرق خليجي بالخضار واللومي، يقدّم مع الرز.",
+        "meals": [
+            "lunch"
+        ],
+        "prep": 15,
+        "cook": 40,
+        "base": 4,
+        "kcal": 590,
+        "protein": 32,
+        "carbs": 70,
+        "fat": 18,
+        "emoji": "🥕",
+        "color": "#fed7aa",
+        "cuisine": "خليجي",
+        "vibes": [
+            "traditional",
+            "comfort",
+            "one_pan"
+        ],
+        "appliances": [
+            "stove"
+        ],
+        "allergens": [],
+        "diets": [
+            "none"
+        ],
+        "tags": [
+            "poultry"
+        ],
+        "sodium": 1185,
+        "satfat": 6.6,
+        "sugar": 0,
+        "ing": [
+            [
+                "chicken_thigh",
+                700
+            ],
+            [
+                "potato",
+                500
+            ],
+            [
+                "zucchini",
+                400
+            ],
+            [
+                "carrot",
+                300
+            ],
+            [
+                "tomato",
+                400
+            ],
+            [
+                "tomato_paste",
+                70
+            ],
+            [
+                "onion",
+                150
+            ],
+            [
+                "kabsa_spice",
+                10
+            ],
+            [
+                "dried_lemon",
+                5
+            ],
+            [
+                "rice_basmati",
+                500
+            ],
+            [
+                "veg_oil",
+                30
+            ],
+            [
+                "salt",
+                8
+            ]
+        ],
+        "steps": [
+            {
+                "section": "prep",
+                "text": "قطّع الخضار مكعبات كبيرة.",
+                "timer": null,
+                "keys": [
+                    "potato",
+                    "zucchini",
+                    "carrot"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "حمّر البصل والدجاج مع البهارات.",
+                "timer": 8,
+                "keys": [
+                    "onion",
+                    "chicken_thigh",
+                    "kabsa_spice",
+                    "veg_oil"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "أضف الطماطم والمعجون واللومي والخضار وماء يغطيها.",
+                "timer": 30,
+                "keys": [
+                    "tomato",
+                    "tomato_paste",
+                    "dried_lemon"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "اطبخ الرز بالماء والملح.",
+                "timer": 20,
+                "keys": [
+                    "rice_basmati",
+                    "salt"
+                ]
+            },
+            {
+                "section": "serve",
+                "text": "قدّم الصالونة مع الرز.",
+                "timer": null,
+                "keys": []
+            }
+        ]
+    },
+    {
+        "slug": "shrimp-majboos",
+        "name": "مجبوس روبيان",
+        "desc": "رز بهارات خليجي مع الروبيان واللومي والكزبرة.",
+        "meals": [
+            "lunch"
+        ],
+        "prep": 15,
+        "cook": 40,
+        "base": 4,
+        "kcal": 620,
+        "protein": 35,
+        "carbs": 80,
+        "fat": 16,
+        "emoji": "🦐",
+        "color": "#fdba74",
+        "cuisine": "خليجي",
+        "vibes": [
+            "traditional"
+        ],
+        "appliances": [
+            "stove"
+        ],
+        "allergens": [
+            "shellfish"
+        ],
+        "diets": [
+            "none",
+            "mediterranean",
+            "heart"
+        ],
+        "tags": [
+            "seafood"
+        ],
+        "sodium": 1441,
+        "satfat": 2.2,
+        "sugar": 0,
+        "ing": [
+            [
+                "shrimp",
+                800
+            ],
+            [
+                "rice_basmati",
+                700
+            ],
+            [
+                "onion",
+                250
+            ],
+            [
+                "tomato",
+                250
+            ],
+            [
+                "garlic",
+                20
+            ],
+            [
+                "kabsa_spice",
+                12
+            ],
+            [
+                "dried_lemon",
+                10
+            ],
+            [
+                "turmeric",
+                3
+            ],
+            [
+                "coriander",
+                1
+            ],
+            [
+                "veg_oil",
+                50
+            ],
+            [
+                "salt",
+                8
+            ]
+        ],
+        "steps": [
+            {
+                "section": "prep",
+                "text": "انقع الرز، ونظّف الروبيان وتبّله بالكركم والملح.",
+                "timer": 20,
+                "keys": [
+                    "rice_basmati",
+                    "shrimp",
+                    "turmeric"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "شوّح الروبيان سريعًا وارفعه.",
+                "timer": 3,
+                "keys": [
+                    "veg_oil"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "حمّر البصل والثوم، ثم أضف الطماطم والبهارات واللومي والماء.",
+                "timer": 10,
+                "keys": [
+                    "onion",
+                    "garlic",
+                    "tomato",
+                    "kabsa_spice",
+                    "dried_lemon"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "أضف الرز وغطّه على نار هادئة، ثم أعد الروبيان فوقه آخر 5 دقائق.",
+                "timer": 25,
+                "keys": [
+                    "salt"
+                ]
+            },
+            {
+                "section": "serve",
+                "text": "زيّنه بالكزبرة.",
+                "timer": null,
+                "keys": [
+                    "coriander"
+                ]
+            }
+        ]
+    },
+    {
+        "slug": "fish-sayadiya",
+        "name": "صيادية سمك",
+        "desc": "سمك مقلي فوق رز بنكهة البصل المكرمل والكمون.",
+        "meals": [
+            "lunch"
+        ],
+        "prep": 15,
+        "cook": 45,
+        "base": 4,
+        "kcal": 610,
+        "protein": 40,
+        "carbs": 70,
+        "fat": 18,
+        "emoji": "🐟",
+        "color": "#fde68a",
+        "cuisine": "ساحلي",
+        "vibes": [
+            "traditional"
+        ],
+        "appliances": [
+            "stove"
+        ],
+        "allergens": [
+            "fish",
+            "tree_nuts"
+        ],
+        "diets": [
+            "none",
+            "mediterranean",
+            "high_protein",
+            "heart"
+        ],
+        "tags": [
+            "fish"
+        ],
+        "sodium": 940,
+        "satfat": 3.4,
+        "sugar": 0,
+        "ing": [
+            [
+                "fish_fillet",
+                900
+            ],
+            [
+                "rice_basmati",
+                600
+            ],
+            [
+                "onion",
+                400
+            ],
+            [
+                "cumin",
+                5
+            ],
+            [
+                "turmeric",
+                3
+            ],
+            [
+                "veg_oil",
+                70
+            ],
+            [
+                "lemon",
+                60
+            ],
+            [
+                "salt",
+                8
+            ],
+            [
+                "almonds",
+                30
+            ]
+        ],
+        "steps": [
+            {
+                "section": "prep",
+                "text": "تبّل السمك بالكمون والكركم والملح والليمون.",
+                "timer": 15,
+                "keys": [
+                    "fish_fillet",
+                    "cumin",
+                    "turmeric",
+                    "lemon"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "كرمل البصل شرائح في الزيت حتى يغمق لونه.",
+                "timer": 15,
+                "keys": [
+                    "onion",
+                    "veg_oil"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "أضف الماء والرز والملح للبصل وغطّه.",
+                "timer": 20,
+                "keys": [
+                    "rice_basmati",
+                    "salt"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "اقلِ أو اشوِ السمك حتى ينضج.",
+                "timer": 8,
+                "keys": []
+            },
+            {
+                "section": "serve",
+                "text": "قدّم الرز والسمك فوقه مع اللوز المحمّص.",
+                "timer": null,
+                "keys": [
+                    "almonds"
+                ]
+            }
+        ]
+    },
+    {
+        "slug": "pasta-bechamel",
+        "name": "معكرونة بالبشاميل",
+        "desc": "طبقات معكرونة ولحم مفروم وصلصة بيضاء — محبوبة الأطفال.",
+        "meals": [
+            "lunch",
+            "dinner"
+        ],
+        "prep": 20,
+        "cook": 40,
+        "base": 4,
+        "kcal": 720,
+        "protein": 34,
+        "carbs": 75,
+        "fat": 30,
+        "emoji": "🧀",
+        "color": "#fef3c7",
+        "cuisine": "مصري",
+        "vibes": [
+            "family",
+            "batch",
+            "comfort"
+        ],
+        "appliances": [
+            "stove",
+            "oven"
+        ],
+        "allergens": [
+            "gluten",
+            "dairy"
+        ],
+        "diets": [
+            "none"
+        ],
+        "tags": [
+            "meat",
+            "dairy"
+        ],
+        "sodium": 1258,
+        "satfat": 28.1,
+        "sugar": 0,
+        "ing": [
+            [
+                "pasta",
+                500
+            ],
+            [
+                "minced_beef",
+                500
+            ],
+            [
+                "milk",
+                1000
+            ],
+            [
+                "butter",
+                60
+            ],
+            [
+                "flour",
+                60
+            ],
+            [
+                "onion",
+                150
+            ],
+            [
+                "tomato_paste",
+                70
+            ],
+            [
+                "mozzarella",
+                200
+            ],
+            [
+                "black_pepper",
+                2
+            ],
+            [
+                "salt",
+                6
+            ]
+        ],
+        "steps": [
+            {
+                "section": "cook",
+                "text": "اسلق المعكرونة في ماء مملح.",
+                "timer": 9,
+                "keys": [
+                    "pasta",
+                    "salt"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "حمّر البصل واللحم المفروم مع المعجون والفلفل.",
+                "timer": 12,
+                "keys": [
+                    "onion",
+                    "minced_beef",
+                    "tomato_paste",
+                    "black_pepper"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "حضّر البشاميل: ذوّب الزبدة وحمّص الدقيق ثم أضف الحليب مع التحريك حتى يثقل.",
+                "timer": 8,
+                "keys": [
+                    "butter",
+                    "flour",
+                    "milk"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "رتّب نصف المعكرونة ثم اللحم ثم باقي المعكرونة والبشاميل والجبنة، واخبزها في فرن 200°.",
+                "timer": 25,
+                "keys": [
+                    "mozzarella"
+                ]
+            },
+            {
+                "section": "serve",
+                "text": "اتركها ترتاح 10 دقائق قبل التقطيع.",
+                "timer": 10,
+                "keys": []
+            }
+        ]
+    },
+    {
+        "slug": "chicken-alfredo",
+        "name": "معكرونة الدجاج بالكريمة والفطر",
+        "desc": "جاهزة في 30 دقيقة بطعم المطاعم.",
+        "meals": [
+            "lunch",
+            "dinner"
+        ],
+        "prep": 10,
+        "cook": 20,
+        "base": 4,
+        "kcal": 700,
+        "protein": 42,
+        "carbs": 68,
+        "fat": 28,
+        "emoji": "🍝",
+        "color": "#fef9c3",
+        "cuisine": "إيطالي",
+        "vibes": [
+            "quick",
+            "family",
+            "takeout"
+        ],
+        "appliances": [
+            "stove"
+        ],
+        "allergens": [
+            "gluten",
+            "dairy"
+        ],
+        "diets": [
+            "none",
+            "high_protein"
+        ],
+        "tags": [
+            "poultry",
+            "dairy"
+        ],
+        "sodium": 930,
+        "satfat": 35,
+        "sugar": 0,
+        "ing": [
+            [
+                "pasta",
+                500
+            ],
+            [
+                "chicken_breast",
+                600
+            ],
+            [
+                "cooking_cream",
+                500
+            ],
+            [
+                "mushrooms",
+                250
+            ],
+            [
+                "garlic",
+                15
+            ],
+            [
+                "cheese_cheddar",
+                100
+            ],
+            [
+                "butter",
+                30
+            ],
+            [
+                "black_pepper",
+                2
+            ],
+            [
+                "salt",
+                6
+            ]
+        ],
+        "steps": [
+            {
+                "section": "cook",
+                "text": "اسلق المعكرونة في ماء مملح.",
+                "timer": 9,
+                "keys": [
+                    "pasta",
+                    "salt"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "قطّع الدجاج شرائح وشوّحه في الزبدة حتى يتحمر.",
+                "timer": 7,
+                "keys": [
+                    "chicken_breast",
+                    "butter"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "أضف الثوم والفطر ثم الكريمة والجبنة والفلفل.",
+                "timer": 5,
+                "keys": [
+                    "garlic",
+                    "mushrooms",
+                    "cooking_cream",
+                    "cheese_cheddar",
+                    "black_pepper"
+                ]
+            },
+            {
+                "section": "serve",
+                "text": "اخلط المعكرونة مع الصلصة وقدّمها فورًا.",
+                "timer": null,
+                "keys": []
+            }
+        ]
+    },
+    {
+        "slug": "kofta-tray",
+        "name": "صينية كفتة بالبطاطس",
+        "desc": "أصابع كفتة بالبقدونس مع بطاطس وصلصة طماطم في الفرن.",
+        "meals": [
+            "lunch",
+            "dinner"
+        ],
+        "prep": 20,
+        "cook": 45,
+        "base": 4,
+        "kcal": 640,
+        "protein": 40,
+        "carbs": 45,
+        "fat": 32,
+        "emoji": "🧆",
+        "color": "#fecaca",
+        "cuisine": "شامي",
+        "vibes": [
+            "family",
+            "batch"
+        ],
+        "appliances": [
+            "oven"
+        ],
+        "allergens": [
+            "gluten"
+        ],
+        "diets": [
+            "none",
+            "high_protein",
+            "diabetes"
+        ],
+        "tags": [
+            "meat"
+        ],
+        "sodium": 1537,
+        "satfat": 18.1,
+        "sugar": 1.3,
+        "ing": [
+            [
+                "minced_beef",
+                1000
+            ],
+            [
+                "potato",
+                800
+            ],
+            [
+                "onion",
+                150
+            ],
+            [
+                "parsley",
+                1
+            ],
+            [
+                "tomato",
+                400
+            ],
+            [
+                "tomato_paste",
+                70
+            ],
+            [
+                "mixed_spice",
+                8
+            ],
+            [
+                "salt",
+                8
+            ],
+            [
+                "arabic_bread",
+                5
+            ]
+        ],
+        "steps": [
+            {
+                "section": "prep",
+                "text": "اخلط اللحم مع البصل المبشور والبقدونس والبهارات والملح، وشكّله أصابع.",
+                "timer": 10,
+                "keys": [
+                    "minced_beef",
+                    "onion",
+                    "parsley",
+                    "mixed_spice"
+                ]
+            },
+            {
+                "section": "prep",
+                "text": "قطّع البطاطس والطماطم شرائح.",
+                "timer": null,
+                "keys": [
+                    "potato",
+                    "tomato"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "رتّب الكفتة والبطاطس والطماطم في صينية، وصبّ المعجون المذاب بالماء.",
+                "timer": null,
+                "keys": [
+                    "tomato_paste"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "اخبزها في فرن 200° حتى تنضج البطاطس.",
+                "timer": 45,
+                "keys": []
+            },
+            {
+                "section": "serve",
+                "text": "قدّمها مع الخبز العربي.",
+                "timer": null,
+                "keys": [
+                    "arabic_bread"
+                ]
+            }
+        ]
+    },
+    {
+        "slug": "airfryer-chicken-bowl",
+        "name": "دجاج مقرمش بالقلاية الهوائية مع رز",
+        "desc": "طعم البروستد بدون زيت تقريبًا، مع صلصة زبادي وخيار.",
+        "meals": [
+            "lunch",
+            "dinner"
+        ],
+        "prep": 15,
+        "cook": 20,
+        "base": 4,
+        "kcal": 580,
+        "protein": 48,
+        "carbs": 62,
+        "fat": 12,
+        "emoji": "🍗",
+        "color": "#fde68a",
+        "cuisine": "عالمي",
+        "vibes": [
+            "quick",
+            "family",
+            "takeout"
+        ],
+        "appliances": [
+            "airfryer",
+            "stove"
+        ],
+        "allergens": [
+            "gluten",
+            "eggs",
+            "dairy"
+        ],
+        "diets": [
+            "none",
+            "high_protein",
+            "low_sodium",
+            "heart"
+        ],
+        "tags": [
+            "poultry",
+            "egg",
+            "dairy"
+        ],
+        "sodium": 810,
+        "satfat": 3,
+        "sugar": 0,
+        "ing": [
+            [
+                "chicken_breast",
+                800
+            ],
+            [
+                "flour",
+                80
+            ],
+            [
+                "eggs",
+                2
+            ],
+            [
+                "paprika",
+                5
+            ],
+            [
+                "garlic",
+                10
+            ],
+            [
+                "rice_basmati",
+                500
+            ],
+            [
+                "cucumber",
+                200
+            ],
+            [
+                "yogurt",
+                200
+            ],
+            [
+                "salt",
+                6
+            ]
+        ],
+        "steps": [
+            {
+                "section": "prep",
+                "text": "قطّع الدجاج أصابع، واغمسه في البيض ثم في الدقيق المتبّل بالبابريكا والملح.",
+                "timer": 10,
+                "keys": [
+                    "chicken_breast",
+                    "eggs",
+                    "flour",
+                    "paprika"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "اطبخ الدجاج في القلاية الهوائية على 200° مع التقليب في المنتصف.",
+                "timer": 14,
+                "keys": []
+            },
+            {
+                "section": "cook",
+                "text": "اطبخ الرز بالماء والملح.",
+                "timer": 20,
+                "keys": [
+                    "rice_basmati"
+                ]
+            },
+            {
+                "section": "prep",
+                "text": "اخلط الزبادي مع الخيار المبشور والثوم.",
+                "timer": null,
+                "keys": [
+                    "yogurt",
+                    "cucumber",
+                    "garlic"
+                ]
+            },
+            {
+                "section": "serve",
+                "text": "وزّع الرز والدجاج والصلصة في أطباق.",
+                "timer": null,
+                "keys": []
+            }
+        ]
+    },
+    {
+        "slug": "chicken-shawarma",
+        "name": "شاورما دجاج منزلية",
+        "desc": "أطيب من المطعم: دجاج متبّل مع ثومية وبطاطس.",
+        "meals": [
+            "dinner",
+            "lunch"
+        ],
+        "prep": 20,
+        "cook": 20,
+        "base": 4,
+        "kcal": 650,
+        "protein": 38,
+        "carbs": 62,
+        "fat": 27,
+        "emoji": "🌯",
+        "color": "#fde68a",
+        "cuisine": "شامي",
+        "vibes": [
+            "takeout",
+            "family"
+        ],
+        "appliances": [
+            "stove"
+        ],
+        "allergens": [
+            "gluten",
+            "dairy"
+        ],
+        "diets": [
+            "none",
+            "high_protein"
+        ],
+        "tags": [
+            "poultry",
+            "dairy"
+        ],
+        "sodium": 1942,
+        "satfat": 11.3,
+        "sugar": 2.5,
+        "ing": [
+            [
+                "chicken_thigh",
+                900
+            ],
+            [
+                "arabic_bread",
+                10
+            ],
+            [
+                "garlic",
+                30
+            ],
+            [
+                "yogurt",
+                150
+            ],
+            [
+                "lemon",
+                60
+            ],
+            [
+                "mixed_spice",
+                10
+            ],
+            [
+                "paprika",
+                5
+            ],
+            [
+                "veg_oil",
+                30
+            ],
+            [
+                "tomato",
+                200
+            ],
+            [
+                "frozen_fries",
+                500
+            ],
+            [
+                "salt",
+                6
+            ]
+        ],
+        "steps": [
+            {
+                "section": "prep",
+                "text": "تبّل الدجاج بالزبادي والليمون والبهارات والبابريكا ونصف الثوم.",
+                "timer": 20,
+                "keys": [
+                    "chicken_thigh",
+                    "yogurt",
+                    "lemon",
+                    "mixed_spice",
+                    "paprika"
+                ]
+            },
+            {
+                "section": "prep",
+                "text": "اخفق باقي الثوم مع الزيت والليمون والملح لعمل الثومية.",
+                "timer": 3,
+                "keys": [
+                    "garlic",
+                    "veg_oil"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "اشوِ الدجاج في مقلاة ساخنة ثم قطّعه شرائح رفيعة.",
+                "timer": 12,
+                "keys": []
+            },
+            {
+                "section": "cook",
+                "text": "حمّر البطاطس في الفرن أو القلاية.",
+                "timer": 18,
+                "keys": [
+                    "frozen_fries"
+                ]
+            },
+            {
+                "section": "serve",
+                "text": "لفّ الدجاج مع الثومية والطماطم والبطاطس في الخبز.",
+                "timer": null,
+                "keys": [
+                    "arabic_bread",
+                    "tomato"
+                ]
+            }
+        ]
+    },
+    {
+        "slug": "beef-burger",
+        "name": "برجر لحم بالجبنة",
+        "desc": "برجر منزلي مع شيدر وبطاطس — عشاء الخميس المثالي.",
+        "meals": [
+            "dinner"
+        ],
+        "prep": 15,
+        "cook": 20,
+        "base": 4,
+        "kcal": 760,
+        "protein": 38,
+        "carbs": 62,
+        "fat": 38,
+        "emoji": "🍔",
+        "color": "#fed7aa",
+        "cuisine": "أمريكي",
+        "vibes": [
+            "takeout",
+            "family",
+            "quick"
+        ],
+        "appliances": [
+            "stove"
+        ],
+        "allergens": [
+            "gluten",
+            "sesame",
+            "dairy",
+            "eggs"
+        ],
+        "diets": [
+            "none",
+            "high_protein"
+        ],
+        "tags": [
+            "meat",
+            "dairy"
+        ],
+        "sodium": 1723,
+        "satfat": 23.8,
+        "sugar": 6.6,
+        "ing": [
+            [
+                "minced_beef",
+                750
+            ],
+            [
+                "burger_bun",
+                4
+            ],
+            [
+                "cheese_cheddar",
+                100
+            ],
+            [
+                "lettuce",
+                1
+            ],
+            [
+                "tomato",
+                200
+            ],
+            [
+                "onion",
+                100
+            ],
+            [
+                "ketchup",
+                60
+            ],
+            [
+                "mayo",
+                60
+            ],
+            [
+                "frozen_fries",
+                600
+            ],
+            [
+                "salt",
+                5
+            ],
+            [
+                "black_pepper",
+                2
+            ]
+        ],
+        "steps": [
+            {
+                "section": "prep",
+                "text": "شكّل اللحم 4 أقراص وتبّلها بالملح والفلفل.",
+                "timer": null,
+                "keys": [
+                    "minced_beef",
+                    "salt",
+                    "black_pepper"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "حمّر البطاطس في الفرن أو القلاية.",
+                "timer": 18,
+                "keys": [
+                    "frozen_fries"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "اشوِ الأقراص في مقلاة ساخنة جدًا، وضع الجبنة آخر دقيقة.",
+                "timer": 8,
+                "keys": [
+                    "cheese_cheddar"
+                ]
+            },
+            {
+                "section": "serve",
+                "text": "حمّص الخبز وركّب البرجر مع الخس والطماطم والبصل والصوصات.",
+                "timer": null,
+                "keys": [
+                    "burger_bun",
+                    "lettuce",
+                    "tomato",
+                    "onion",
+                    "ketchup",
+                    "mayo"
+                ]
+            }
+        ]
+    },
+    {
+        "slug": "veggie-pizza",
+        "name": "بيتزا خضار منزلية",
+        "desc": "عجينة سهلة وصلصة طماطم وخضار وموزاريلا.",
+        "meals": [
+            "dinner"
+        ],
+        "prep": 80,
+        "cook": 15,
+        "base": 4,
+        "kcal": 640,
+        "protein": 26,
+        "carbs": 78,
+        "fat": 24,
+        "emoji": "🍕",
+        "color": "#fecaca",
+        "cuisine": "إيطالي",
+        "vibes": [
+            "takeout",
+            "family"
+        ],
+        "appliances": [
+            "oven"
+        ],
+        "allergens": [
+            "gluten",
+            "dairy"
+        ],
+        "diets": [
+            "none",
+            "vegetarian"
+        ],
+        "tags": [
+            "dairy"
+        ],
+        "sodium": 1341,
+        "satfat": 14.7,
+        "sugar": 2.5,
+        "ing": [
+            [
+                "flour",
+                500
+            ],
+            [
+                "yeast",
+                1
+            ],
+            [
+                "olive_oil",
+                40
+            ],
+            [
+                "canned_tomato",
+                400
+            ],
+            [
+                "mozzarella",
+                400
+            ],
+            [
+                "bell_pepper",
+                200
+            ],
+            [
+                "mushrooms",
+                250
+            ],
+            [
+                "onion",
+                100
+            ],
+            [
+                "sugar",
+                10
+            ],
+            [
+                "salt",
+                5
+            ]
+        ],
+        "steps": [
+            {
+                "section": "prep",
+                "text": "اعجن الدقيق مع الخميرة والسكر والملح والزيت والماء الدافئ.",
+                "timer": 10,
+                "keys": [
+                    "flour",
+                    "yeast",
+                    "sugar",
+                    "olive_oil"
+                ]
+            },
+            {
+                "section": "prep",
+                "text": "اترك العجينة تتخمر.",
+                "timer": 60,
+                "keys": []
+            },
+            {
+                "section": "cook",
+                "text": "افرد العجينة وادهنها بالطماطم ثم الجبنة والخضار.",
+                "timer": null,
+                "keys": [
+                    "canned_tomato",
+                    "mozzarella",
+                    "bell_pepper",
+                    "mushrooms",
+                    "onion"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "اخبزها في فرن 240° حتى تتحمر.",
+                "timer": 13,
+                "keys": []
+            }
+        ]
+    },
+    {
+        "slug": "lentil-soup",
+        "name": "شوربة عدس بالكمون",
+        "desc": "شوربة رمضان والشتاء — نباتية ورخيصة ومشبعة.",
+        "meals": [
+            "dinner",
+            "lunch"
+        ],
+        "prep": 10,
+        "cook": 30,
+        "base": 4,
+        "kcal": 360,
+        "protein": 18,
+        "carbs": 58,
+        "fat": 8,
+        "emoji": "🍲",
+        "color": "#fdba74",
+        "cuisine": "عربي",
+        "vibes": [
+            "comfort",
+            "light",
+            "one_pan",
+            "batch"
+        ],
+        "appliances": [
+            "stove"
+        ],
+        "allergens": [
+            "gluten"
+        ],
+        "diets": [
+            "none",
+            "healthy",
+            "mediterranean",
+            "vegetarian",
+            "vegan",
+            "weight_loss",
+            "heart"
+        ],
+        "tags": [],
+        "sodium": 1203,
+        "satfat": 1.6,
+        "sugar": 1.3,
+        "ing": [
+            [
+                "lentils",
+                400
+            ],
+            [
+                "onion",
+                200
+            ],
+            [
+                "carrot",
+                200
+            ],
+            [
+                "potato",
+                200
+            ],
+            [
+                "garlic",
+                15
+            ],
+            [
+                "cumin",
+                6
+            ],
+            [
+                "turmeric",
+                3
+            ],
+            [
+                "olive_oil",
+                30
+            ],
+            [
+                "lemon",
+                60
+            ],
+            [
+                "salt",
+                8
+            ],
+            [
+                "arabic_bread",
+                5
+            ]
+        ],
+        "steps": [
+            {
+                "section": "prep",
+                "text": "اغسل العدس وقطّع الخضار مكعبات.",
+                "timer": null,
+                "keys": [
+                    "lentils",
+                    "onion",
+                    "carrot",
+                    "potato"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "شوّح البصل والثوم في الزيت، ثم أضف الخضار والعدس والبهارات و1.5 لتر ماء.",
+                "timer": 25,
+                "keys": [
+                    "olive_oil",
+                    "garlic",
+                    "cumin",
+                    "turmeric"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "اهرس الشوربة بالمضرب أو الخلاط وعدّل الملح.",
+                "timer": 2,
+                "keys": [
+                    "salt"
+                ]
+            },
+            {
+                "section": "serve",
+                "text": "قدّمها مع الليمون والخبز المحمّص.",
+                "timer": null,
+                "keys": [
+                    "lemon",
+                    "arabic_bread"
+                ]
+            }
+        ]
+    },
+    {
+        "slug": "tuna-salad",
+        "name": "سلطة تونة بالذرة",
+        "desc": "عشاء بدون طبخ في 10 دقائق.",
+        "meals": [
+            "dinner",
+            "lunch"
+        ],
+        "prep": 10,
+        "cook": 0,
+        "base": 4,
+        "kcal": 360,
+        "protein": 28,
+        "carbs": 32,
+        "fat": 14,
+        "emoji": "🥗",
+        "color": "#d9f99d",
+        "cuisine": "عالمي",
+        "vibes": [
+            "quick",
+            "light"
+        ],
+        "appliances": [],
+        "allergens": [
+            "fish",
+            "gluten"
+        ],
+        "diets": [
+            "none",
+            "healthy",
+            "high_protein",
+            "mediterranean",
+            "weight_loss",
+            "heart",
+            "diabetes"
+        ],
+        "tags": [
+            "fish"
+        ],
+        "sodium": 1046,
+        "satfat": 2,
+        "sugar": 3.8,
+        "ing": [
+            [
+                "tuna_can",
+                480
+            ],
+            [
+                "corn_can",
+                340
+            ],
+            [
+                "lettuce",
+                1
+            ],
+            [
+                "cucumber",
+                300
+            ],
+            [
+                "tomato",
+                300
+            ],
+            [
+                "lemon",
+                60
+            ],
+            [
+                "olive_oil",
+                30
+            ],
+            [
+                "arabic_bread",
+                5
+            ]
+        ],
+        "steps": [
+            {
+                "section": "prep",
+                "text": "قطّع الخس والخيار والطماطم.",
+                "timer": null,
+                "keys": [
+                    "lettuce",
+                    "cucumber",
+                    "tomato"
+                ]
+            },
+            {
+                "section": "prep",
+                "text": "صفِّ التونة والذرة وأضفهما للخضار.",
+                "timer": null,
+                "keys": [
+                    "tuna_can",
+                    "corn_can"
+                ]
+            },
+            {
+                "section": "serve",
+                "text": "تبّلها بالليمون وزيت الزيتون والملح وقدّمها مع الخبز.",
+                "timer": null,
+                "keys": [
+                    "lemon",
+                    "olive_oil",
+                    "arabic_bread"
+                ]
+            }
+        ]
+    },
+    {
+        "slug": "chicken-fajita",
+        "name": "فاهيتا دجاج بالتورتيلا",
+        "desc": "دجاج وفلفل ملون في مقلاة واحدة.",
+        "meals": [
+            "dinner",
+            "lunch"
+        ],
+        "prep": 10,
+        "cook": 15,
+        "base": 4,
+        "kcal": 560,
+        "protein": 42,
+        "carbs": 50,
+        "fat": 20,
+        "emoji": "🌮",
+        "color": "#fecaca",
+        "cuisine": "مكسيكي",
+        "vibes": [
+            "quick",
+            "takeout",
+            "family",
+            "one_pan"
+        ],
+        "appliances": [
+            "stove"
+        ],
+        "allergens": [
+            "gluten",
+            "dairy"
+        ],
+        "diets": [
+            "none",
+            "high_protein",
+            "diabetes"
+        ],
+        "tags": [
+            "poultry",
+            "dairy"
+        ],
+        "sodium": 1128,
+        "satfat": 10.8,
+        "sugar": 1,
+        "ing": [
+            [
+                "chicken_breast",
+                700
+            ],
+            [
+                "bell_pepper",
+                400
+            ],
+            [
+                "onion",
+                200
+            ],
+            [
+                "tortilla",
+                8
+            ],
+            [
+                "paprika",
+                5
+            ],
+            [
+                "cumin",
+                4
+            ],
+            [
+                "garlic",
+                10
+            ],
+            [
+                "cheese_cheddar",
+                100
+            ],
+            [
+                "veg_oil",
+                30
+            ],
+            [
+                "lemon",
+                40
+            ],
+            [
+                "yogurt",
+                150
+            ]
+        ],
+        "steps": [
+            {
+                "section": "prep",
+                "text": "قطّع الدجاج والفلفل والبصل شرائح، وتبّل الدجاج بالبهارات والليمون.",
+                "timer": 5,
+                "keys": [
+                    "chicken_breast",
+                    "bell_pepper",
+                    "onion",
+                    "paprika",
+                    "cumin",
+                    "lemon"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "شوّح الدجاج على نار عالية حتى يتحمر.",
+                "timer": 6,
+                "keys": [
+                    "veg_oil"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "أضف الخضار والثوم وقلّب حتى تذبل قليلًا.",
+                "timer": 4,
+                "keys": [
+                    "garlic"
+                ]
+            },
+            {
+                "section": "serve",
+                "text": "سخّن التورتيلا وقدّمها مع الدجاج والجبنة والزبادي.",
+                "timer": null,
+                "keys": [
+                    "tortilla",
+                    "cheese_cheddar",
+                    "yogurt"
+                ]
+            }
+        ]
+    },
+    {
+        "slug": "liver-tomato",
+        "name": "كبدة غنم بالطماطم",
+        "desc": "كبدة حارة على الطريقة السعودية مع تميس.",
+        "meals": [
+            "dinner",
+            "breakfast"
+        ],
+        "prep": 10,
+        "cook": 12,
+        "base": 4,
+        "kcal": 450,
+        "protein": 34,
+        "carbs": 42,
+        "fat": 16,
+        "emoji": "🫀",
+        "color": "#fca5a5",
+        "cuisine": "سعودي",
+        "vibes": [
+            "quick",
+            "traditional",
+            "one_pan"
+        ],
+        "appliances": [
+            "stove"
+        ],
+        "allergens": [
+            "gluten"
+        ],
+        "diets": [
+            "none",
+            "high_protein",
+            "healthy",
+            "weight_loss",
+            "low_sodium",
+            "diabetes"
+        ],
+        "tags": [
+            "meat",
+            "liver",
+            "spicy"
+        ],
+        "sodium": 670,
+        "satfat": 6.6,
+        "sugar": 1,
+        "ing": [
+            [
+                "liver",
+                700
+            ],
+            [
+                "onion",
+                200
+            ],
+            [
+                "tomato",
+                300
+            ],
+            [
+                "garlic",
+                15
+            ],
+            [
+                "green_chili",
+                40
+            ],
+            [
+                "cumin",
+                4
+            ],
+            [
+                "veg_oil",
+                30
+            ],
+            [
+                "lemon",
+                40
+            ],
+            [
+                "tamees",
+                4
+            ]
+        ],
+        "steps": [
+            {
+                "section": "prep",
+                "text": "قطّع الكبدة مكعبات صغيرة، والبصل والطماطم والفلفل.",
+                "timer": null,
+                "keys": [
+                    "liver",
+                    "onion",
+                    "tomato",
+                    "green_chili"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "شوّح الكبدة في الزيت على نار عالية.",
+                "timer": 4,
+                "keys": [
+                    "veg_oil"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "أضف البصل والثوم والفلفل ثم الطماطم والكمون.",
+                "timer": 6,
+                "keys": [
+                    "garlic",
+                    "cumin"
+                ]
+            },
+            {
+                "section": "serve",
+                "text": "اعصر الليمون وقدّمها مع التميس.",
+                "timer": null,
+                "keys": [
+                    "lemon",
+                    "tamees"
+                ]
+            }
+        ]
+    },
+    {
+        "slug": "meat-samosa",
+        "name": "سمبوسة باللحم",
+        "desc": "حشوة لحم بالبقدونس في رقائق مقرمشة.",
+        "meals": [
+            "snack",
+            "dinner"
+        ],
+        "prep": 25,
+        "cook": 15,
+        "base": 4,
+        "kcal": 540,
+        "protein": 24,
+        "carbs": 40,
+        "fat": 30,
+        "emoji": "🥟",
+        "color": "#fde68a",
+        "cuisine": "سعودي",
+        "vibes": [
+            "family",
+            "traditional",
+            "batch"
+        ],
+        "appliances": [
+            "stove"
+        ],
+        "allergens": [
+            "gluten"
+        ],
+        "diets": [
+            "none",
+            "diabetes"
+        ],
+        "tags": [
+            "meat"
+        ],
+        "sodium": 1212,
+        "satfat": 17.6,
+        "sugar": 0,
+        "ing": [
+            [
+                "samosa_sheets",
+                500
+            ],
+            [
+                "minced_beef",
+                500
+            ],
+            [
+                "onion",
+                200
+            ],
+            [
+                "parsley",
+                1
+            ],
+            [
+                "mixed_spice",
+                6
+            ],
+            [
+                "veg_oil",
+                300
+            ],
+            [
+                "salt",
+                5
+            ]
+        ],
+        "steps": [
+            {
+                "section": "cook",
+                "text": "حمّر اللحم مع البصل والبهارات والملح حتى يجف.",
+                "timer": 10,
+                "keys": [
+                    "minced_beef",
+                    "onion",
+                    "mixed_spice",
+                    "salt"
+                ]
+            },
+            {
+                "section": "prep",
+                "text": "أضف البقدونس المفروم واترك الحشوة تبرد.",
+                "timer": 10,
+                "keys": [
+                    "parsley"
+                ]
+            },
+            {
+                "section": "prep",
+                "text": "لفّ الحشوة في الرقائق على شكل مثلثات.",
+                "timer": 15,
+                "keys": [
+                    "samosa_sheets"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "اقلِها في زيت ساخن أو اخبزها في الفرن حتى تتحمر.",
+                "timer": 8,
+                "keys": [
+                    "veg_oil"
+                ]
+            }
+        ]
+    },
+    {
+        "slug": "fattoush-chicken",
+        "name": "فتوش مع صدور دجاج مشوية",
+        "desc": "سلطة منعشة بالخبز المحمّص مع دجاج مشوي بالليمون.",
+        "meals": [
+            "dinner",
+            "lunch"
+        ],
+        "prep": 15,
+        "cook": 12,
+        "base": 4,
+        "kcal": 430,
+        "protein": 38,
+        "carbs": 32,
+        "fat": 17,
+        "emoji": "🥗",
+        "color": "#bbf7d0",
+        "cuisine": "شامي",
+        "vibes": [
+            "light",
+            "quick"
+        ],
+        "appliances": [
+            "stove"
+        ],
+        "allergens": [
+            "gluten"
+        ],
+        "diets": [
+            "none",
+            "healthy",
+            "high_protein",
+            "mediterranean",
+            "weight_loss",
+            "low_sodium",
+            "heart",
+            "diabetes"
+        ],
+        "tags": [
+            "poultry"
+        ],
+        "sodium": 689,
+        "satfat": 2.9,
+        "sugar": 0.5,
+        "ing": [
+            [
+                "chicken_breast",
+                600
+            ],
+            [
+                "lettuce",
+                1
+            ],
+            [
+                "tomato",
+                300
+            ],
+            [
+                "cucumber",
+                300
+            ],
+            [
+                "mint",
+                1
+            ],
+            [
+                "parsley",
+                1
+            ],
+            [
+                "arabic_bread",
+                2
+            ],
+            [
+                "lemon",
+                80
+            ],
+            [
+                "olive_oil",
+                50
+            ],
+            [
+                "green_onion",
+                1
+            ],
+            [
+                "salt",
+                4
+            ]
+        ],
+        "steps": [
+            {
+                "section": "prep",
+                "text": "تبّل الدجاج بالليمون والملح وقليل من الزيت.",
+                "timer": 10,
+                "keys": [
+                    "chicken_breast"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "اشوِ الدجاج في مقلاة شوي من الجهتين.",
+                "timer": 10,
+                "keys": []
+            },
+            {
+                "section": "cook",
+                "text": "حمّص الخبز مقطعًا مربعات حتى يقرمش.",
+                "timer": 4,
+                "keys": [
+                    "arabic_bread"
+                ]
+            },
+            {
+                "section": "prep",
+                "text": "قطّع الخضار والأعشاب وتبّلها بالليمون والزيت.",
+                "timer": null,
+                "keys": [
+                    "lettuce",
+                    "tomato",
+                    "cucumber",
+                    "mint",
+                    "parsley",
+                    "green_onion",
+                    "olive_oil",
+                    "lemon"
+                ]
+            },
+            {
+                "section": "serve",
+                "text": "قدّم السلطة مع الخبز والدجاج شرائح فوقها.",
+                "timer": null,
+                "keys": []
+            }
+        ]
+    },
+    {
+        "slug": "chicken-broccoli",
+        "name": "دجاج بالبروكلي والصويا",
+        "desc": "قليل الكربوهيدرات وعالي البروتين — مناسب للكيتو.",
+        "meals": [
+            "dinner",
+            "lunch"
+        ],
+        "prep": 10,
+        "cook": 12,
+        "base": 4,
+        "kcal": 340,
+        "protein": 46,
+        "carbs": 12,
+        "fat": 12,
+        "emoji": "🥦",
+        "color": "#bbf7d0",
+        "cuisine": "آسيوي",
+        "vibes": [
+            "quick",
+            "one_pan",
+            "light"
+        ],
+        "appliances": [
+            "stove"
+        ],
+        "allergens": [
+            "soy",
+            "gluten"
+        ],
+        "diets": [
+            "none",
+            "high_protein",
+            "healthy",
+            "keto",
+            "weight_loss",
+            "heart",
+            "diabetes"
+        ],
+        "tags": [
+            "poultry"
+        ],
+        "sodium": 996,
+        "satfat": 2,
+        "sugar": 0,
+        "ing": [
+            [
+                "chicken_breast",
+                800
+            ],
+            [
+                "broccoli",
+                500
+            ],
+            [
+                "garlic",
+                15
+            ],
+            [
+                "soy_sauce",
+                60
+            ],
+            [
+                "bell_pepper",
+                200
+            ],
+            [
+                "veg_oil",
+                30
+            ],
+            [
+                "green_onion",
+                1
+            ]
+        ],
+        "steps": [
+            {
+                "section": "prep",
+                "text": "قطّع الدجاج مكعبات والبروكلي زهرات والفلفل شرائح.",
+                "timer": null,
+                "keys": [
+                    "chicken_breast",
+                    "broccoli",
+                    "bell_pepper"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "شوّح الدجاج على نار عالية حتى يتحمر.",
+                "timer": 6,
+                "keys": [
+                    "veg_oil"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "أضف الثوم والخضار والصويا وقلّب.",
+                "timer": 4,
+                "keys": [
+                    "garlic",
+                    "soy_sauce"
+                ]
+            },
+            {
+                "section": "serve",
+                "text": "زيّنه بالبصل الأخضر.",
+                "timer": null,
+                "keys": [
+                    "green_onion"
+                ]
+            }
+        ]
+    },
+    {
+        "slug": "grilled-fish-veg",
+        "name": "سمك بالليمون والخضار في الفرن",
+        "desc": "فيليه سمك مع كوسا وفلفل في صينية واحدة.",
+        "meals": [
+            "dinner",
+            "lunch"
+        ],
+        "prep": 10,
+        "cook": 25,
+        "base": 4,
+        "kcal": 340,
+        "protein": 42,
+        "carbs": 10,
+        "fat": 15,
+        "emoji": "🐠",
+        "color": "#bae6fd",
+        "cuisine": "متوسطي",
+        "vibes": [
+            "light",
+            "one_pan"
+        ],
+        "appliances": [
+            "oven"
+        ],
+        "allergens": [
+            "fish"
+        ],
+        "diets": [
+            "none",
+            "healthy",
+            "high_protein",
+            "mediterranean",
+            "keto",
+            "weight_loss",
+            "low_sodium",
+            "heart",
+            "diabetes"
+        ],
+        "tags": [
+            "fish"
+        ],
+        "sodium": 631,
+        "satfat": 3.1,
+        "sugar": 0,
+        "ing": [
+            [
+                "fish_fillet",
+                900
+            ],
+            [
+                "zucchini",
+                400
+            ],
+            [
+                "bell_pepper",
+                200
+            ],
+            [
+                "lemon",
+                80
+            ],
+            [
+                "garlic",
+                15
+            ],
+            [
+                "olive_oil",
+                50
+            ],
+            [
+                "paprika",
+                5
+            ],
+            [
+                "cumin",
+                3
+            ],
+            [
+                "salt",
+                5
+            ]
+        ],
+        "steps": [
+            {
+                "section": "prep",
+                "text": "تبّل السمك بالثوم والليمون والبهارات والزيت.",
+                "timer": 10,
+                "keys": [
+                    "fish_fillet",
+                    "garlic",
+                    "lemon",
+                    "paprika",
+                    "cumin",
+                    "olive_oil"
+                ]
+            },
+            {
+                "section": "prep",
+                "text": "قطّع الخضار ورتبها في صينية والسمك فوقها.",
+                "timer": null,
+                "keys": [
+                    "zucchini",
+                    "bell_pepper"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "اخبزها في فرن 200°.",
+                "timer": 22,
+                "keys": []
+            },
+            {
+                "section": "serve",
+                "text": "قدّمها مع شرائح الليمون.",
+                "timer": null,
+                "keys": []
+            }
+        ]
+    },
+    {
+        "slug": "hummus-plate",
+        "name": "صحن حمص بالطحينة",
+        "desc": "حمص ناعم في الخلاط مع خضار وخبز — نباتي بالكامل.",
+        "meals": [
+            "dinner",
+            "breakfast"
+        ],
+        "prep": 10,
+        "cook": 0,
+        "base": 4,
+        "kcal": 480,
+        "protein": 17,
+        "carbs": 55,
+        "fat": 22,
+        "emoji": "🧆",
+        "color": "#fef3c7",
+        "cuisine": "شامي",
+        "vibes": [
+            "quick",
+            "light"
+        ],
+        "appliances": [
+            "blender"
+        ],
+        "allergens": [
+            "sesame",
+            "gluten"
+        ],
+        "diets": [
+            "none",
+            "mediterranean",
+            "vegetarian",
+            "vegan",
+            "weight_loss",
+            "heart",
+            "diabetes"
+        ],
+        "tags": [],
+        "sodium": 1417,
+        "satfat": 4.5,
+        "sugar": 1.3,
+        "ing": [
+            [
+                "chickpeas_can",
+                800
+            ],
+            [
+                "tahini",
+                120
+            ],
+            [
+                "lemon",
+                80
+            ],
+            [
+                "garlic",
+                10
+            ],
+            [
+                "olive_oil",
+                40
+            ],
+            [
+                "cumin",
+                3
+            ],
+            [
+                "arabic_bread",
+                5
+            ],
+            [
+                "cucumber",
+                200
+            ],
+            [
+                "tomato",
+                200
+            ],
+            [
+                "salt",
+                4
+            ]
+        ],
+        "steps": [
+            {
+                "section": "prep",
+                "text": "اخلط الحمص مع الطحينة والليمون والثوم والكمون والملح وقليل من الماء البارد.",
+                "timer": 3,
+                "keys": [
+                    "chickpeas_can",
+                    "tahini",
+                    "lemon",
+                    "garlic",
+                    "cumin"
+                ]
+            },
+            {
+                "section": "prep",
+                "text": "قطّع الخيار والطماطم.",
+                "timer": null,
+                "keys": [
+                    "cucumber",
+                    "tomato"
+                ]
+            },
+            {
+                "section": "serve",
+                "text": "افرد الحمص في صحن واسكب زيت الزيتون، وقدّمه مع الخبز والخضار.",
+                "timer": null,
+                "keys": [
+                    "olive_oil",
+                    "arabic_bread"
+                ]
+            }
+        ]
+    },
+    {
+        "slug": "spinach-mushroom-pasta",
+        "name": "سباغيتي بالسبانخ والفطر",
+        "desc": "معكرونة نباتية سريعة بالثوم وزيت الزيتون والجبنة البيضاء.",
+        "meals": [
+            "dinner",
+            "lunch"
+        ],
+        "prep": 5,
+        "cook": 15,
+        "base": 4,
+        "kcal": 520,
+        "protein": 18,
+        "carbs": 78,
+        "fat": 16,
+        "emoji": "🍝",
+        "color": "#d9f99d",
+        "cuisine": "إيطالي",
+        "vibes": [
+            "quick",
+            "light"
+        ],
+        "appliances": [
+            "stove"
+        ],
+        "allergens": [
+            "gluten",
+            "dairy"
+        ],
+        "diets": [
+            "none",
+            "mediterranean",
+            "vegetarian",
+            "weight_loss"
+        ],
+        "tags": [
+            "dairy"
+        ],
+        "sodium": 1048,
+        "satfat": 7.3,
+        "sugar": 0,
+        "ing": [
+            [
+                "spaghetti",
+                500
+            ],
+            [
+                "spinach",
+                300
+            ],
+            [
+                "mushrooms",
+                250
+            ],
+            [
+                "garlic",
+                15
+            ],
+            [
+                "olive_oil",
+                40
+            ],
+            [
+                "cheese_white",
+                150
+            ],
+            [
+                "lemon",
+                30
+            ],
+            [
+                "salt",
+                6
+            ]
+        ],
+        "steps": [
+            {
+                "section": "cook",
+                "text": "اسلق السباغيتي في ماء مملح.",
+                "timer": 9,
+                "keys": [
+                    "spaghetti",
+                    "salt"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "شوّح الثوم والفطر في زيت الزيتون ثم أضف السبانخ.",
+                "timer": 5,
+                "keys": [
+                    "garlic",
+                    "mushrooms",
+                    "olive_oil",
+                    "spinach"
+                ]
+            },
+            {
+                "section": "serve",
+                "text": "اخلط المعكرونة مع الخضار والجبنة المفتتة وعصير الليمون.",
+                "timer": null,
+                "keys": [
+                    "cheese_white",
+                    "lemon"
+                ]
+            }
+        ]
+    },
+    {
+        "slug": "zucchini-eggs",
+        "name": "مفركة كوسا بالبيض",
+        "desc": "عشاء خفيف واقتصادي من الكوسا والبيض.",
+        "meals": [
+            "dinner",
+            "breakfast"
+        ],
+        "prep": 5,
+        "cook": 15,
+        "base": 4,
+        "kcal": 320,
+        "protein": 14,
+        "carbs": 32,
+        "fat": 15,
+        "emoji": "🥒",
+        "color": "#dcfce7",
+        "cuisine": "شامي",
+        "vibes": [
+            "quick",
+            "light",
+            "one_pan"
+        ],
+        "appliances": [
+            "stove"
+        ],
+        "allergens": [
+            "eggs",
+            "gluten"
+        ],
+        "diets": [
+            "none",
+            "healthy",
+            "vegetarian",
+            "weight_loss",
+            "diabetes"
+        ],
+        "tags": [
+            "egg"
+        ],
+        "sodium": 915,
+        "satfat": 3.9,
+        "sugar": 1.3,
+        "ing": [
+            [
+                "zucchini",
+                800
+            ],
+            [
+                "eggs",
+                6
+            ],
+            [
+                "onion",
+                150
+            ],
+            [
+                "olive_oil",
+                30
+            ],
+            [
+                "salt",
+                4
+            ],
+            [
+                "black_pepper",
+                2
+            ],
+            [
+                "arabic_bread",
+                5
+            ]
+        ],
+        "steps": [
+            {
+                "section": "prep",
+                "text": "قطّع الكوسا مكعبات صغيرة والبصل ناعمًا.",
+                "timer": null,
+                "keys": [
+                    "zucchini",
+                    "onion"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "شوّح البصل ثم الكوسا في الزيت حتى تنضج.",
+                "timer": 10,
+                "keys": [
+                    "olive_oil"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "أضف البيض المخفوق مع الملح والفلفل وقلّب حتى ينضج.",
+                "timer": 3,
+                "keys": [
+                    "eggs",
+                    "salt",
+                    "black_pepper"
+                ]
+            },
+            {
+                "section": "serve",
+                "text": "قدّمها مع الخبز.",
+                "timer": null,
+                "keys": [
+                    "arabic_bread"
+                ]
+            }
+        ]
+    },
+    {
+        "slug": "halloumi-salad",
+        "name": "سلطة حلوم مشوي",
+        "desc": "حلوم ذهبي فوق سلطة خضراء بالنعناع — كيتو ونباتي.",
+        "meals": [
+            "dinner",
+            "lunch"
+        ],
+        "prep": 10,
+        "cook": 5,
+        "base": 4,
+        "kcal": 380,
+        "protein": 22,
+        "carbs": 10,
+        "fat": 28,
+        "emoji": "🧀",
+        "color": "#fef9c3",
+        "cuisine": "متوسطي",
+        "vibes": [
+            "quick",
+            "light"
+        ],
+        "appliances": [
+            "stove"
+        ],
+        "allergens": [
+            "dairy"
+        ],
+        "diets": [
+            "none",
+            "mediterranean",
+            "vegetarian",
+            "keto",
+            "healthy",
+            "diabetes"
+        ],
+        "tags": [
+            "dairy"
+        ],
+        "sodium": 2287,
+        "satfat": 20.7,
+        "sugar": 0,
+        "ing": [
+            [
+                "halloumi",
+                450
+            ],
+            [
+                "lettuce",
+                1
+            ],
+            [
+                "cucumber",
+                300
+            ],
+            [
+                "tomato",
+                200
+            ],
+            [
+                "olive_oil",
+                40
+            ],
+            [
+                "lemon",
+                40
+            ],
+            [
+                "mint",
+                1
+            ]
+        ],
+        "steps": [
+            {
+                "section": "prep",
+                "text": "قطّع الخس والخيار والطماطم والنعناع.",
+                "timer": null,
+                "keys": [
+                    "lettuce",
+                    "cucumber",
+                    "tomato",
+                    "mint"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "اشوِ شرائح الحلوم في مقلاة حتى تتحمر.",
+                "timer": 4,
+                "keys": [
+                    "halloumi"
+                ]
+            },
+            {
+                "section": "serve",
+                "text": "تبّل السلطة بالليمون والزيت وضع الحلوم فوقها.",
+                "timer": null,
+                "keys": [
+                    "olive_oil",
+                    "lemon"
+                ]
+            }
+        ]
+    },
+    {
+        "slug": "mujaddara",
+        "name": "مجدرة بالبصل المقرمش",
+        "desc": "عدس ورز مع بصل محمّر — نباتي، رخيص، ومشبع جدًا.",
+        "meals": [
+            "lunch",
+            "dinner"
+        ],
+        "prep": 10,
+        "cook": 35,
+        "base": 4,
+        "kcal": 520,
+        "protein": 18,
+        "carbs": 82,
+        "fat": 14,
+        "emoji": "🧅",
+        "color": "#e7e5e4",
+        "cuisine": "شامي",
+        "vibes": [
+            "comfort",
+            "one_pan",
+            "batch"
+        ],
+        "appliances": [
+            "stove"
+        ],
+        "allergens": [],
+        "diets": [
+            "none",
+            "mediterranean",
+            "vegetarian",
+            "vegan",
+            "weight_loss",
+            "low_sodium",
+            "heart"
+        ],
+        "tags": [],
+        "sodium": 854,
+        "satfat": 2.4,
+        "sugar": 0,
+        "ing": [
+            [
+                "lentils",
+                300
+            ],
+            [
+                "rice_basmati",
+                300
+            ],
+            [
+                "onion",
+                500
+            ],
+            [
+                "veg_oil",
+                80
+            ],
+            [
+                "cumin",
+                5
+            ],
+            [
+                "salt",
+                8
+            ],
+            [
+                "cucumber",
+                300
+            ],
+            [
+                "tomato",
+                200
+            ]
+        ],
+        "steps": [
+            {
+                "section": "cook",
+                "text": "اسلق العدس في ماء حتى ينضج نصف نضج.",
+                "timer": 12,
+                "keys": [
+                    "lentils"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "حمّر البصل شرائح في الزيت حتى يصبح بنيًا ومقرمشًا، وارفع نصفه.",
+                "timer": 15,
+                "keys": [
+                    "onion",
+                    "veg_oil"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "أضف الرز والكمون والملح للعدس مع البصل، وغطّه على نار هادئة.",
+                "timer": 20,
+                "keys": [
+                    "rice_basmati",
+                    "cumin",
+                    "salt"
+                ]
+            },
+            {
+                "section": "serve",
+                "text": "زيّنها بالبصل المقرمش وقدّمها مع سلطة خيار وطماطم.",
+                "timer": null,
+                "keys": [
+                    "cucumber",
+                    "tomato"
+                ]
+            }
+        ]
+    },
+    {
+        "slug": "musaqaa",
+        "name": "مسقعة باذنجان بالحمص",
+        "desc": "باذنجان وفلفل وحمص مطهو في صلصة طماطم بالثوم.",
+        "meals": [
+            "lunch",
+            "dinner"
+        ],
+        "prep": 15,
+        "cook": 35,
+        "base": 4,
+        "kcal": 430,
+        "protein": 12,
+        "carbs": 48,
+        "fat": 21,
+        "emoji": "🍆",
+        "color": "#ddd6fe",
+        "cuisine": "شامي",
+        "vibes": [
+            "comfort",
+            "light",
+            "one_pan"
+        ],
+        "appliances": [
+            "stove"
+        ],
+        "allergens": [
+            "gluten"
+        ],
+        "diets": [
+            "none",
+            "mediterranean",
+            "vegetarian",
+            "vegan",
+            "healthy",
+            "weight_loss",
+            "heart",
+            "diabetes"
+        ],
+        "tags": [],
+        "sodium": 1534,
+        "satfat": 3,
+        "sugar": 1.3,
+        "ing": [
+            [
+                "eggplant",
+                900
+            ],
+            [
+                "canned_tomato",
+                400
+            ],
+            [
+                "tomato",
+                300
+            ],
+            [
+                "onion",
+                150
+            ],
+            [
+                "garlic",
+                15
+            ],
+            [
+                "chickpeas_can",
+                400
+            ],
+            [
+                "bell_pepper",
+                200
+            ],
+            [
+                "olive_oil",
+                60
+            ],
+            [
+                "salt",
+                6
+            ],
+            [
+                "arabic_bread",
+                5
+            ]
+        ],
+        "steps": [
+            {
+                "section": "prep",
+                "text": "قطّع الباذنجان مكعبات كبيرة وانثر عليه الملح.",
+                "timer": 10,
+                "keys": [
+                    "eggplant",
+                    "salt"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "حمّر الباذنجان في زيت الزيتون ثم ارفعه.",
+                "timer": 10,
+                "keys": [
+                    "olive_oil"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "شوّح البصل والثوم والفلفل، ثم أضف الطماطم والحمص والباذنجان.",
+                "timer": 20,
+                "keys": [
+                    "onion",
+                    "garlic",
+                    "bell_pepper",
+                    "canned_tomato",
+                    "tomato",
+                    "chickpeas_can"
+                ]
+            },
+            {
+                "section": "serve",
+                "text": "قدّمها دافئة أو باردة مع الخبز.",
+                "timer": null,
+                "keys": [
+                    "arabic_bread"
+                ]
+            }
+        ]
+    },
+    {
+        "slug": "veg-biryani",
+        "name": "برياني خضار",
+        "desc": "رز بسمتي بالبهارات مع خضار مشكلة وبطاطس — نباتي بالكامل.",
+        "meals": [
+            "lunch"
+        ],
+        "prep": 15,
+        "cook": 35,
+        "base": 4,
+        "kcal": 520,
+        "protein": 12,
+        "carbs": 92,
+        "fat": 12,
+        "emoji": "🥕",
+        "color": "#fde047",
+        "cuisine": "هندي",
+        "vibes": [
+            "family",
+            "batch"
+        ],
+        "appliances": [
+            "stove"
+        ],
+        "allergens": [],
+        "diets": [
+            "none",
+            "vegetarian",
+            "vegan",
+            "weight_loss",
+            "heart"
+        ],
+        "tags": [],
+        "sodium": 908,
+        "satfat": 2.2,
+        "sugar": 0,
+        "ing": [
+            [
+                "rice_basmati",
+                600
+            ],
+            [
+                "frozen_veg",
+                900
+            ],
+            [
+                "potato",
+                400
+            ],
+            [
+                "onion",
+                300
+            ],
+            [
+                "tomato",
+                250
+            ],
+            [
+                "garlic",
+                15
+            ],
+            [
+                "mixed_spice",
+                12
+            ],
+            [
+                "turmeric",
+                3
+            ],
+            [
+                "veg_oil",
+                60
+            ],
+            [
+                "coriander",
+                1
+            ],
+            [
+                "mint",
+                1
+            ],
+            [
+                "salt",
+                8
+            ]
+        ],
+        "steps": [
+            {
+                "section": "prep",
+                "text": "انقع الرز وقطّع البطاطس مكعبات.",
+                "timer": 20,
+                "keys": [
+                    "rice_basmati",
+                    "potato"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "حمّر البصل ثم أضف الثوم والطماطم والبهارات والكركم.",
+                "timer": 8,
+                "keys": [
+                    "onion",
+                    "veg_oil",
+                    "garlic",
+                    "tomato",
+                    "mixed_spice",
+                    "turmeric"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "أضف البطاطس والخضار وقليل من الماء حتى تنضج نصف نضج.",
+                "timer": 10,
+                "keys": [
+                    "frozen_veg"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "أضف الرز والماء والملح، وغطّه على نار هادئة.",
+                "timer": 20,
+                "keys": [
+                    "salt"
+                ]
+            },
+            {
+                "section": "serve",
+                "text": "زيّنه بالكزبرة والنعناع.",
+                "timer": null,
+                "keys": [
+                    "coriander",
+                    "mint"
+                ]
+            }
+        ]
+    },
+    {
+        "slug": "tabbouleh",
+        "name": "تبولة مع خس",
+        "desc": "بقدونس وبرغل وطماطم بالليمون وزيت الزيتون.",
+        "meals": [
+            "dinner",
+            "lunch"
+        ],
+        "prep": 20,
+        "cook": 0,
+        "base": 4,
+        "kcal": 260,
+        "protein": 5,
+        "carbs": 30,
+        "fat": 14,
+        "emoji": "🌿",
+        "color": "#bbf7d0",
+        "cuisine": "شامي",
+        "vibes": [
+            "light",
+            "quick"
+        ],
+        "appliances": [],
+        "allergens": [
+            "gluten"
+        ],
+        "diets": [
+            "none",
+            "mediterranean",
+            "vegetarian",
+            "vegan",
+            "healthy",
+            "weight_loss",
+            "low_sodium",
+            "heart",
+            "diabetes"
+        ],
+        "tags": [],
+        "sodium": 449,
+        "satfat": 2.4,
+        "sugar": 0,
+        "ing": [
+            [
+                "bulgur",
+                80
+            ],
+            [
+                "parsley",
+                4
+            ],
+            [
+                "mint",
+                1
+            ],
+            [
+                "tomato",
+                400
+            ],
+            [
+                "onion",
+                50
+            ],
+            [
+                "lemon",
+                100
+            ],
+            [
+                "olive_oil",
+                60
+            ],
+            [
+                "lettuce",
+                1
+            ],
+            [
+                "salt",
+                4
+            ]
+        ],
+        "steps": [
+            {
+                "section": "prep",
+                "text": "انقع البرغل في عصير الليمون.",
+                "timer": 10,
+                "keys": [
+                    "bulgur",
+                    "lemon"
+                ]
+            },
+            {
+                "section": "prep",
+                "text": "افرم البقدونس والنعناع والبصل ناعمًا جدًا، وقطّع الطماطم صغيرة.",
+                "timer": null,
+                "keys": [
+                    "parsley",
+                    "mint",
+                    "onion",
+                    "tomato"
+                ]
+            },
+            {
+                "section": "serve",
+                "text": "اخلط الكل مع زيت الزيتون والملح، وقدّمها مع أوراق الخس.",
+                "timer": null,
+                "keys": [
+                    "olive_oil",
+                    "salt",
+                    "lettuce"
+                ]
+            }
+        ]
+    },
+    {
+        "slug": "falafel-wrap",
+        "name": "فلافل منزلية بالطحينة",
+        "desc": "فلافل من الحمص والأعشاب في الخبز مع الطحينة.",
+        "meals": [
+            "dinner",
+            "breakfast"
+        ],
+        "prep": 15,
+        "cook": 15,
+        "base": 4,
+        "kcal": 540,
+        "protein": 17,
+        "carbs": 62,
+        "fat": 25,
+        "emoji": "🧆",
+        "color": "#d9f99d",
+        "cuisine": "شامي",
+        "vibes": [
+            "takeout",
+            "family"
+        ],
+        "appliances": [
+            "blender",
+            "stove"
+        ],
+        "allergens": [
+            "gluten",
+            "sesame"
+        ],
+        "diets": [
+            "none",
+            "vegetarian",
+            "vegan"
+        ],
+        "tags": [],
+        "sodium": 1510,
+        "satfat": 9.9,
+        "sugar": 1.3,
+        "ing": [
+            [
+                "chickpeas_can",
+                800
+            ],
+            [
+                "parsley",
+                1
+            ],
+            [
+                "coriander",
+                1
+            ],
+            [
+                "onion",
+                100
+            ],
+            [
+                "garlic",
+                15
+            ],
+            [
+                "cumin",
+                5
+            ],
+            [
+                "flour",
+                60
+            ],
+            [
+                "veg_oil",
+                300
+            ],
+            [
+                "tahini",
+                80
+            ],
+            [
+                "lemon",
+                40
+            ],
+            [
+                "arabic_bread",
+                5
+            ],
+            [
+                "tomato",
+                200
+            ],
+            [
+                "salt",
+                5
+            ]
+        ],
+        "steps": [
+            {
+                "section": "prep",
+                "text": "صفِّ الحمص جيدًا واخلطه بالخلاط مع الأعشاب والبصل والثوم والكمون والملح.",
+                "timer": 3,
+                "keys": [
+                    "chickpeas_can",
+                    "parsley",
+                    "coriander",
+                    "onion",
+                    "garlic",
+                    "cumin"
+                ]
+            },
+            {
+                "section": "prep",
+                "text": "أضف الدقيق وشكّل أقراصًا صغيرة.",
+                "timer": 5,
+                "keys": [
+                    "flour"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "اقلِ الأقراص في زيت ساخن حتى تتحمر.",
+                "timer": 10,
+                "keys": [
+                    "veg_oil"
+                ]
+            },
+            {
+                "section": "serve",
+                "text": "اخلط الطحينة بالليمون والماء، ولفّ الفلافل في الخبز مع الطماطم.",
+                "timer": null,
+                "keys": [
+                    "tahini",
+                    "lemon",
+                    "arabic_bread",
+                    "tomato"
+                ]
+            }
+        ]
+    },
+    {
+        "slug": "tomato-pasta",
+        "name": "معكرونة بصلصة الطماطم والثوم",
+        "desc": "أرخص وجبة عائلية في القائمة — يحبها الصغار.",
+        "meals": [
+            "lunch",
+            "dinner"
+        ],
+        "prep": 5,
+        "cook": 20,
+        "base": 4,
+        "kcal": 480,
+        "protein": 15,
+        "carbs": 88,
+        "fat": 9,
+        "emoji": "🍅",
+        "color": "#fecaca",
+        "cuisine": "إيطالي",
+        "vibes": [
+            "quick",
+            "family"
+        ],
+        "appliances": [
+            "stove"
+        ],
+        "allergens": [
+            "gluten"
+        ],
+        "diets": [
+            "none",
+            "mediterranean",
+            "vegetarian",
+            "vegan",
+            "weight_loss",
+            "heart"
+        ],
+        "tags": [],
+        "sodium": 1011,
+        "satfat": 1.6,
+        "sugar": 1.3,
+        "ing": [
+            [
+                "pasta",
+                500
+            ],
+            [
+                "canned_tomato",
+                800
+            ],
+            [
+                "garlic",
+                15
+            ],
+            [
+                "onion",
+                100
+            ],
+            [
+                "olive_oil",
+                40
+            ],
+            [
+                "sugar",
+                5
+            ],
+            [
+                "salt",
+                6
+            ]
+        ],
+        "steps": [
+            {
+                "section": "cook",
+                "text": "اسلق المعكرونة في ماء مملح.",
+                "timer": 9,
+                "keys": [
+                    "pasta",
+                    "salt"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "شوّح البصل والثوم في زيت الزيتون ثم أضف الطماطم والسكر واتركها تتسبك.",
+                "timer": 15,
+                "keys": [
+                    "onion",
+                    "garlic",
+                    "olive_oil",
+                    "canned_tomato",
+                    "sugar"
+                ]
+            },
+            {
+                "section": "serve",
+                "text": "اخلط المعكرونة مع الصلصة وقدّمها.",
+                "timer": null,
+                "keys": []
+            }
+        ]
+    },
+    {
+        "slug": "veg-soup",
+        "name": "شوربة خضار بالشعيرية",
+        "desc": "شوربة دافئة وخفيفة لليالي الشتاء.",
+        "meals": [
+            "dinner"
+        ],
+        "prep": 10,
+        "cook": 25,
+        "base": 4,
+        "kcal": 280,
+        "protein": 8,
+        "carbs": 48,
+        "fat": 7,
+        "emoji": "🥣",
+        "color": "#fed7aa",
+        "cuisine": "عربي",
+        "vibes": [
+            "comfort",
+            "light",
+            "one_pan"
+        ],
+        "appliances": [
+            "stove"
+        ],
+        "allergens": [
+            "gluten"
+        ],
+        "diets": [
+            "none",
+            "vegetarian",
+            "vegan",
+            "healthy",
+            "weight_loss",
+            "heart",
+            "diabetes"
+        ],
+        "tags": [],
+        "sodium": 971,
+        "satfat": 1.4,
+        "sugar": 0,
+        "ing": [
+            [
+                "frozen_veg",
+                600
+            ],
+            [
+                "potato",
+                300
+            ],
+            [
+                "onion",
+                150
+            ],
+            [
+                "tomato_paste",
+                70
+            ],
+            [
+                "vermicelli",
+                100
+            ],
+            [
+                "olive_oil",
+                30
+            ],
+            [
+                "cumin",
+                4
+            ],
+            [
+                "salt",
+                8
+            ],
+            [
+                "lemon",
+                40
+            ]
+        ],
+        "steps": [
+            {
+                "section": "cook",
+                "text": "شوّح البصل في الزيت، ثم أضف المعجون والكمون.",
+                "timer": 4,
+                "keys": [
+                    "onion",
+                    "olive_oil",
+                    "tomato_paste",
+                    "cumin"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "أضف الخضار والبطاطس ولترًا ونصف من الماء.",
+                "timer": 15,
+                "keys": [
+                    "frozen_veg",
+                    "potato"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "أضف الشعيرية واتركها حتى تنضج.",
+                "timer": 6,
+                "keys": [
+                    "vermicelli",
+                    "salt"
+                ]
+            },
+            {
+                "section": "serve",
+                "text": "قدّمها مع الليمون.",
+                "timer": null,
+                "keys": [
+                    "lemon"
+                ]
+            }
+        ]
+    },
+    {
+        "slug": "zaatar-oil-breakfast",
+        "name": "زيت وزعتر مع خضار وزيتون",
+        "desc": "فطور نباتي سريع بدون طبخ.",
+        "meals": [
+            "breakfast"
+        ],
+        "prep": 5,
+        "cook": 0,
+        "base": 4,
+        "kcal": 380,
+        "protein": 9,
+        "carbs": 45,
+        "fat": 19,
+        "emoji": "🫒",
+        "color": "#d9f99d",
+        "cuisine": "شامي",
+        "vibes": [
+            "quick",
+            "light"
+        ],
+        "appliances": [],
+        "allergens": [
+            "sesame",
+            "gluten"
+        ],
+        "diets": [
+            "none",
+            "mediterranean",
+            "vegetarian",
+            "vegan",
+            "healthy",
+            "weight_loss",
+            "low_sodium",
+            "heart",
+            "diabetes"
+        ],
+        "tags": [],
+        "sodium": 598,
+        "satfat": 2.8,
+        "sugar": 1.3,
+        "ing": [
+            [
+                "zaatar",
+                50
+            ],
+            [
+                "olive_oil",
+                60
+            ],
+            [
+                "arabic_bread",
+                5
+            ],
+            [
+                "cucumber",
+                300
+            ],
+            [
+                "tomato",
+                300
+            ],
+            [
+                "mint",
+                1
+            ]
+        ],
+        "steps": [
+            {
+                "section": "prep",
+                "text": "قطّع الخيار والطماطم.",
+                "timer": null,
+                "keys": [
+                    "cucumber",
+                    "tomato"
+                ]
+            },
+            {
+                "section": "serve",
+                "text": "قدّم الزعتر وزيت الزيتون في صحنين مع الخبز والخضار والنعناع.",
+                "timer": null,
+                "keys": [
+                    "zaatar",
+                    "olive_oil",
+                    "arabic_bread",
+                    "mint"
+                ]
+            }
+        ]
+    },
+    {
+        "slug": "keto-eggs-spinach",
+        "name": "بيض بالسبانخ والفطر (كيتو)",
+        "desc": "فطور كيتو بدون ألبان: بيض وسبانخ وفطر بزيت الزيتون.",
+        "meals": [
+            "breakfast"
+        ],
+        "prep": 5,
+        "cook": 8,
+        "base": 4,
+        "kcal": 260,
+        "protein": 16,
+        "carbs": 5,
+        "fat": 20,
+        "emoji": "🍳",
+        "color": "#d9f99d",
+        "cuisine": "عالمي",
+        "vibes": [
+            "quick",
+            "one_pan",
+            "light"
+        ],
+        "appliances": [
+            "stove"
+        ],
+        "allergens": [
+            "eggs"
+        ],
+        "diets": [
+            "none",
+            "vegetarian",
+            "keto",
+            "healthy",
+            "weight_loss",
+            "low_sodium",
+            "diabetes"
+        ],
+        "tags": [
+            "egg"
+        ],
+        "sodium": 453,
+        "satfat": 4.4,
+        "sugar": 0,
+        "ing": [
+            [
+                "eggs",
+                8
+            ],
+            [
+                "spinach",
+                200
+            ],
+            [
+                "mushrooms",
+                250
+            ],
+            [
+                "garlic",
+                10
+            ],
+            [
+                "olive_oil",
+                30
+            ],
+            [
+                "salt",
+                3
+            ],
+            [
+                "black_pepper",
+                2
+            ]
+        ],
+        "steps": [
+            {
+                "section": "cook",
+                "text": "شوّح الفطر والثوم في زيت الزيتون حتى يتحمر.",
+                "timer": 4,
+                "keys": [
+                    "mushrooms",
+                    "garlic",
+                    "olive_oil"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "أضف السبانخ حتى تذبل، ثم اكسر البيض فوقها وغطِّ المقلاة.",
+                "timer": 5,
+                "keys": [
+                    "spinach",
+                    "eggs"
+                ]
+            },
+            {
+                "section": "serve",
+                "text": "تبّل بالملح والفلفل وقدّمه.",
+                "timer": null,
+                "keys": [
+                    "salt",
+                    "black_pepper"
+                ]
+            }
+        ]
+    },
+    {
+        "slug": "lemon-chicken-zucchini",
+        "name": "دجاج بالليمون والثوم مع كوسا (كيتو)",
+        "desc": "أفخاذ دجاج مشوية مع كوسا وفلفل في صينية واحدة.",
+        "meals": [
+            "lunch",
+            "dinner"
+        ],
+        "prep": 10,
+        "cook": 25,
+        "base": 4,
+        "kcal": 390,
+        "protein": 42,
+        "carbs": 9,
+        "fat": 20,
+        "emoji": "🍋",
+        "color": "#fef08a",
+        "cuisine": "متوسطي",
+        "vibes": [
+            "one_pan",
+            "light"
+        ],
+        "appliances": [
+            "oven"
+        ],
+        "allergens": [],
+        "diets": [
+            "none",
+            "mediterranean",
+            "keto",
+            "healthy",
+            "high_protein",
+            "weight_loss",
+            "low_sodium",
+            "diabetes"
+        ],
+        "tags": [
+            "poultry"
+        ],
+        "sodium": 828,
+        "satfat": 8.4,
+        "sugar": 0,
+        "ing": [
+            [
+                "chicken_thigh",
+                900
+            ],
+            [
+                "zucchini",
+                600
+            ],
+            [
+                "bell_pepper",
+                200
+            ],
+            [
+                "lemon",
+                80
+            ],
+            [
+                "garlic",
+                20
+            ],
+            [
+                "olive_oil",
+                40
+            ],
+            [
+                "paprika",
+                5
+            ],
+            [
+                "salt",
+                6
+            ]
+        ],
+        "steps": [
+            {
+                "section": "prep",
+                "text": "تبّل الدجاج بالليمون والثوم والبابريكا والملح والزيت.",
+                "timer": 15,
+                "keys": [
+                    "chicken_thigh",
+                    "lemon",
+                    "garlic",
+                    "paprika",
+                    "olive_oil"
+                ]
+            },
+            {
+                "section": "prep",
+                "text": "قطّع الكوسا والفلفل ورتّبها مع الدجاج في صينية.",
+                "timer": null,
+                "keys": [
+                    "zucchini",
+                    "bell_pepper"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "اشوِها في فرن 210° حتى يتحمر الدجاج.",
+                "timer": 25,
+                "keys": []
+            }
+        ]
+    },
+    {
+        "slug": "kofta-salad",
+        "name": "كفتة مشوية مع سلطة (كيتو)",
+        "desc": "أصابع كفتة بالبقدونس مع سلطة خضراء بالليمون.",
+        "meals": [
+            "dinner",
+            "lunch"
+        ],
+        "prep": 15,
+        "cook": 12,
+        "base": 4,
+        "kcal": 450,
+        "protein": 36,
+        "carbs": 10,
+        "fat": 30,
+        "emoji": "🍢",
+        "color": "#fecaca",
+        "cuisine": "شامي",
+        "vibes": [
+            "family",
+            "quick"
+        ],
+        "appliances": [
+            "stove"
+        ],
+        "allergens": [],
+        "diets": [
+            "none",
+            "high_protein",
+            "keto",
+            "healthy",
+            "low_sodium",
+            "diabetes"
+        ],
+        "tags": [
+            "meat"
+        ],
+        "sodium": 754,
+        "satfat": 14.4,
+        "sugar": 0,
+        "ing": [
+            [
+                "minced_beef",
+                750
+            ],
+            [
+                "onion",
+                100
+            ],
+            [
+                "parsley",
+                1
+            ],
+            [
+                "mixed_spice",
+                6
+            ],
+            [
+                "salt",
+                6
+            ],
+            [
+                "lettuce",
+                1
+            ],
+            [
+                "cucumber",
+                300
+            ],
+            [
+                "tomato",
+                200
+            ],
+            [
+                "lemon",
+                40
+            ],
+            [
+                "olive_oil",
+                30
+            ]
+        ],
+        "steps": [
+            {
+                "section": "prep",
+                "text": "اخلط اللحم مع البصل المبشور والبقدونس والبهارات وشكّله أصابع.",
+                "timer": 10,
+                "keys": [
+                    "minced_beef",
+                    "onion",
+                    "parsley",
+                    "mixed_spice"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "اشوِ الكفتة في مقلاة شوي من كل الجهات.",
+                "timer": 10,
+                "keys": []
+            },
+            {
+                "section": "serve",
+                "text": "قدّمها مع سلطة الخس والخيار والطماطم بالليمون والزيت.",
+                "timer": null,
+                "keys": [
+                    "lettuce",
+                    "cucumber",
+                    "tomato",
+                    "lemon",
+                    "olive_oil"
+                ]
+            }
+        ]
+    },
+    {
+        "slug": "garlic-shrimp",
+        "name": "روبيان بالثوم والليمون (كيتو)",
+        "desc": "روبيان سريع بالثوم مع كوسا سوتيه.",
+        "meals": [
+            "dinner",
+            "lunch"
+        ],
+        "prep": 10,
+        "cook": 8,
+        "base": 4,
+        "kcal": 300,
+        "protein": 36,
+        "carbs": 6,
+        "fat": 14,
+        "emoji": "🦐",
+        "color": "#fed7aa",
+        "cuisine": "متوسطي",
+        "vibes": [
+            "quick",
+            "one_pan",
+            "light"
+        ],
+        "appliances": [
+            "stove"
+        ],
+        "allergens": [
+            "shellfish"
+        ],
+        "diets": [
+            "none",
+            "mediterranean",
+            "keto",
+            "healthy",
+            "weight_loss",
+            "heart",
+            "diabetes"
+        ],
+        "tags": [
+            "seafood"
+        ],
+        "sodium": 1043,
+        "satfat": 2.1,
+        "sugar": 0,
+        "ing": [
+            [
+                "shrimp",
+                700
+            ],
+            [
+                "garlic",
+                25
+            ],
+            [
+                "olive_oil",
+                40
+            ],
+            [
+                "lemon",
+                60
+            ],
+            [
+                "parsley",
+                1
+            ],
+            [
+                "zucchini",
+                500
+            ],
+            [
+                "paprika",
+                3
+            ],
+            [
+                "salt",
+                5
+            ]
+        ],
+        "steps": [
+            {
+                "section": "cook",
+                "text": "شوّح الكوسا شرائح في نصف الزيت وارفعها.",
+                "timer": 4,
+                "keys": [
+                    "zucchini",
+                    "olive_oil"
+                ]
+            },
+            {
+                "section": "cook",
+                "text": "شوّح الثوم ثم الروبيان مع البابريكا حتى يتلون.",
+                "timer": 4,
+                "keys": [
+                    "garlic",
+                    "shrimp",
+                    "paprika"
+                ]
+            },
+            {
+                "section": "serve",
+                "text": "أضف الليمون والبقدونس وقدّمه مع الكوسا.",
+                "timer": null,
+                "keys": [
+                    "lemon",
+                    "parsley"
+                ]
+            }
+        ]
+    },
+    {
+        "slug": "dates-laban",
+        "name": "تمر مع لبن بارد",
+        "desc": "سناك العصر الأصيل.",
+        "meals": [
+            "snack"
+        ],
+        "prep": 2,
+        "cook": 0,
+        "base": 4,
+        "kcal": 260,
+        "protein": 8,
+        "carbs": 48,
+        "fat": 5,
+        "emoji": "🌴",
+        "color": "#fde68a",
+        "cuisine": "سعودي",
+        "vibes": [
+            "quick",
+            "traditional"
+        ],
+        "appliances": [],
+        "allergens": [
+            "dairy"
+        ],
+        "diets": [
+            "none",
+            "vegetarian",
+            "healthy",
+            "low_sodium",
+            "heart"
+        ],
+        "tags": [
+            "dairy"
+        ],
+        "sodium": 250,
+        "satfat": 2.5,
+        "sugar": 45,
+        "ing": [
+            [
+                "dates",
+                300
+            ],
+            [
+                "laban",
+                1000
+            ]
+        ],
+        "steps": [
+            {
+                "section": "serve",
+                "text": "قدّم التمر في صحن مع أكواب اللبن البارد.",
+                "timer": null,
+                "keys": [
+                    "dates",
+                    "laban"
+                ]
+            }
+        ]
+    },
+    {
+        "slug": "fruit-salad",
+        "name": "سلطة فواكه بالعسل",
+        "desc": "فواكه الموسم مع لمسة عسل.",
+        "meals": [
+            "snack"
+        ],
+        "prep": 10,
+        "cook": 0,
+        "base": 4,
+        "kcal": 180,
+        "protein": 2,
+        "carbs": 44,
+        "fat": 1,
+        "emoji": "🍎",
+        "color": "#fecdd3",
+        "cuisine": "عالمي",
+        "vibes": [
+            "quick",
+            "light"
+        ],
+        "appliances": [],
+        "allergens": [],
+        "diets": [
+            "none",
+            "healthy",
+            "vegetarian",
+            "weight_loss",
+            "low_sodium",
+            "heart",
+            "diabetes"
+        ],
+        "tags": [
+            "honey"
+        ],
+        "sodium": 83,
+        "satfat": 0.4,
+        "sugar": 4.1,
+        "ing": [
+            [
+                "apple",
+                400
+            ],
+            [
+                "banana",
+                400
+            ],
+            [
+                "orange",
+                600
+            ],
+            [
+                "strawberry",
+                250
+            ],
+            [
+                "honey",
+                20
+            ]
+        ],
+        "steps": [
+            {
+                "section": "prep",
+                "text": "قشّر وقطّع الفواكه مكعبات.",
+                "timer": null,
+                "keys": [
+                    "apple",
+                    "banana",
+                    "orange",
+                    "strawberry"
+                ]
+            },
+            {
+                "section": "serve",
+                "text": "اخلطها مع العسل وقدّمها باردة.",
+                "timer": null,
+                "keys": [
+                    "honey"
+                ]
+            }
+        ]
+    },
+    {
+        "slug": "luqaimat",
+        "name": "لقيمات بالعسل",
+        "desc": "كرات عجين مقرمشة مغموسة بالعسل.",
+        "meals": [
+            "snack"
+        ],
+        "prep": 70,
+        "cook": 20,
+        "base": 4,
+        "kcal": 420,
+        "protein": 6,
+        "carbs": 60,
+        "fat": 18,
+        "emoji": "🍯",
+        "color": "#fde68a",
+        "cuisine": "خليجي",
+        "vibes": [
+            "traditional",
+            "family"
+        ],
+        "appliances": [
+            "stove"
+        ],
+        "allergens": [
+            "gluten"
+        ],
+        "diets": [
+            "none",
+            "vegetarian",
+            "healthy",
+            "low_sodium"
+        ],
+        "tags": [
+            "honey"
+        ],
+        "sodium": 25,
+        "satfat": 12.6,
+        "sugar": 32.1,
+        "ing": [
+            [
+                "flour",
+                400
+            ],
+            [
+                "yeast",
+                1
+            ],
+            [
+                "sugar",
+                30
+            ],
+            [
+                "veg_oil",
+                500
+            ],
+            [
+                "honey",
+                120
+            ],
+            [
+                "cardamom",
+                2
+            ]
+        ],
+        "steps": [
+            {
+                "section": "prep",
+                "text": "اخلط الدقيق والخميرة والسكر والهيل مع ماء دافئ لعجينة سائلة.",
+                "timer": 5,
+                "keys": [
+                    "flour",
+                    "yeast",
+                    "sugar",
+                    "cardamom"
+                ]
+            },
+            {
+                "section": "prep",
+                "text": "اترك العجينة تتخمر حتى يتضاعف حجمها.",
+                "timer": 60,
+                "keys": []
+            },
+            {
+                "section": "cook",
+                "text": "اقلِ كرات صغيرة في الزيت الساخن حتى تتحمر.",
+                "timer": 15,
+                "keys": [
+                    "veg_oil"
+                ]
+            },
+            {
+                "section": "serve",
+                "text": "اسكب العسل فوقها وقدّمها ساخنة.",
+                "timer": null,
+                "keys": [
+                    "honey"
+                ]
+            }
+        ]
+    },
+    {
+        "slug": "pb-banana-toast",
+        "name": "توست بزبدة الفول السوداني والموز",
+        "desc": "سناك المدرسة المفضل.",
+        "meals": [
+            "snack",
+            "breakfast"
+        ],
+        "prep": 5,
+        "cook": 2,
+        "base": 4,
+        "kcal": 340,
+        "protein": 11,
+        "carbs": 46,
+        "fat": 14,
+        "emoji": "🥜",
+        "color": "#fde68a",
+        "cuisine": "عالمي",
+        "vibes": [
+            "quick",
+            "family"
+        ],
+        "appliances": [],
+        "allergens": [
+            "gluten",
+            "peanuts"
+        ],
+        "diets": [
+            "none",
+            "vegetarian",
+            "healthy",
+            "low_sodium",
+            "heart"
+        ],
+        "tags": [
+            "honey"
+        ],
+        "sodium": 440,
+        "satfat": 3.7,
+        "sugar": 8.9,
+        "ing": [
+            [
+                "toast",
+                8
+            ],
+            [
+                "peanut_butter",
+                120
+            ],
+            [
+                "banana",
+                400
+            ],
+            [
+                "honey",
+                20
+            ]
+        ],
+        "steps": [
+            {
+                "section": "prep",
+                "text": "ادهن التوست بزبدة الفول السوداني.",
+                "timer": null,
+                "keys": [
+                    "toast",
+                    "peanut_butter"
+                ]
+            },
+            {
+                "section": "serve",
+                "text": "ضع شرائح الموز ورشة عسل.",
+                "timer": null,
+                "keys": [
+                    "banana",
+                    "honey"
+                ]
+            }
+        ]
+    }
+]

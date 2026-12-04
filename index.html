@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#529e2a">
+    <meta name="description" content="مقاضي — خطة وجبات أسبوعية لعائلتك بميزانيتك، مع خطط صحية (نزول وزن، ضغط، كوليسترول، سكري) وقائمة مشتريات مسعّرة من متاجر السعودية.">
+    <title>مقاضي — خطة وجبات الأسبوع</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧺</text></svg>">
+    <script type="module" src="/src/main.js"></script>
+</head>
+<body class="min-h-dvh">
+<div x-data="app" x-cloak class="mx-auto w-full max-w-3xl px-4" :class="plan && !['', 'start', 'generating'].includes(route) ? 'pb-28' : 'pb-10'">
+
+<!-- ============ إشعار ============ -->
+<div x-show="toastMsg" x-transition class="fixed inset-x-0 top-4 z-50 mx-auto w-fit max-w-[90%] rounded-2xl bg-brand-900 px-5 py-3 text-sm font-medium text-white shadow-xl" x-text="toastMsg"></div>
+
+<!-- ============ شريط علوي عام ============ -->
+<template x-if="!['', 'start', 'generating', 'recipe'].includes(route)">
+    <header class="sticky top-0 z-30 -mx-4 mb-4 flex items-center justify-between bg-sand-50/90 px-4 py-3 backdrop-blur no-print">
+        <div class="w-10"><button x-show="['grocery','compare'].includes(route)" @click="go(route === 'compare' ? 'grocery' : 'plan')" class="grid size-10 place-items-center rounded-full bg-white text-lg ring-1 ring-stone-200">→</button></div>
+        <a href="#/" class="inline-flex items-center gap-1.5 text-xl font-bold"><span class="grid size-8 place-items-center rounded-xl bg-brand-500 text-base">🧺</span><span>مقا<span class="text-brand-500">ضي</span></span></a>
+        <div class="w-10"></div>
+    </header>
+</template>
+
+<!-- ======================================================= الترحيب -->
+<template x-if="route === ''">
+<div class="flex min-h-dvh flex-col">
+    <header class="flex items-center justify-between py-5">
+        <span class="inline-flex items-center gap-1.5 text-xl font-bold"><span class="grid size-8 place-items-center rounded-xl bg-brand-500 text-base">🧺</span><span>مقا<span class="text-brand-500">ضي</span></span></span>
+        <a href="#/recipes" class="text-sm text-stone-500">تصفح الوصفات</a>
+    </header>
+    <section class="relative mt-2 grid place-items-center">
+        <div class="relative size-72">
+            <div class="orbit absolute inset-0">
+                <template x-for="(e, i) in ['🍅','🥕','🫑','🍋','🥦','🌶️','🥑','🍆','🧅','🌽']" :key="i">
+                    <span class="absolute text-3xl" :style="`top: calc(50% - 1rem + ${Math.round(Math.sin(i * 36 * Math.PI / 180) * 120)}px); left: calc(50% - 1rem + ${Math.round(Math.cos(i * 36 * Math.PI / 180) * 120)}px)`" x-text="e"></span>
+                </template>
+            </div>
+            <div class="absolute inset-0 grid place-items-center">
+                <div class="floaty grid size-40 place-items-center rounded-[2.5rem] bg-white shadow-xl ring-1 ring-stone-100">
+                    <div class="text-center"><div class="text-6xl">🧺</div><div class="mt-1 text-lg font-bold">مقا<span class="text-brand-500">ضي</span></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="mt-6 text-center">
+        <h1 class="text-3xl font-bold leading-snug">كُل صح،<br><span class="text-brand-500">واصرف أقل</span></h1>
+        <p class="mx-auto mt-3 max-w-md text-stone-500">خطة وجبات أسبوعية لعائلتك حسب ميزانيتك وصحتك — نزول وزن، ضغط، كوليسترول، سكري، ورياضة — مع قائمة مقاضي مسعّرة من <strong class="text-stone-700">بنده، العثيم، كارفور، لولو، التميمي، الدانوب</strong> وحتى بقالة الحي.</p>
+    </section>
+    <section class="mx-auto mt-8 grid w-full max-w-md grid-cols-3 gap-3 text-center text-sm">
+        <div class="card p-3"><div class="text-2xl">🏪</div><div class="mt-1 font-semibold" x-text="`${stores.length} متجر`"></div><div class="text-xs text-stone-400">في 15 مدينة</div></div>
+        <div class="card p-3"><div class="text-2xl">🩺</div><div class="mt-1 font-semibold">خطط صحية</div><div class="text-xs text-stone-400">تقدر تجمعها</div></div>
+        <div class="card p-3"><div class="text-2xl">🤖</div><div class="mt-1 font-semibold">مساعد ذكي</div><div class="text-xs text-stone-400">مدعوم بـ Claude</div></div>
+    </section>
+    <div class="mx-auto mt-auto w-full max-w-md pt-10">
+        <a href="#/start" class="btn-primary w-full py-4 text-lg">ابدأ الآن — مجانًا</a>
+        <a x-show="plan" href="#/plan" class="mt-3 block text-center text-sm text-stone-500">عندك خطة؟ <span class="font-semibold text-brand-600 underline">افتح خطتي</span></a>
+        <p class="mt-6 text-center text-xs text-stone-400">بياناتك محفوظة على جهازك فقط. الأسعار تقديرية وتتجدد عروضها كل أسبوع.</p>
+    </div>
+</div>
+</template>
+
+<!-- ======================================================= الإعداد -->
+<template x-if="route === 'start'">
+<div class="flex min-h-dvh flex-col pt-3">
+    <header class="sticky top-0 z-30 -mx-4 bg-sand-50/95 px-4 pb-3 pt-2 backdrop-blur">
+        <div class="flex items-center justify-between">
+            <button @click="back()" class="grid size-10 place-items-center rounded-full bg-white text-lg ring-1 ring-stone-200">→</button>
+            <span class="inline-flex items-center gap-1.5 text-xl font-bold"><span class="grid size-8 place-items-center rounded-xl bg-brand-500 text-base">🧺</span><span>مقا<span class="text-brand-500">ضي</span></span></span>
+            <span class="w-10 text-left text-xs text-stone-400" x-text="`${step + 1}/${steps.length}`"></span>
+        </div>
+        <div class="mt-3 h-1.5 overflow-hidden rounded-full bg-stone-200"><div class="h-full rounded-full bg-brand-500 transition-all duration-500" :style="`width:${progress}%`"></div></div>
+    </header>
+
+    <main class="flex-1 py-4">
+        <!-- المدينة -->
+        <section x-show="currentStep === 'city'">
+            <h2 class="text-2xl font-bold">وين تسكن؟</h2>
+            <p class="mt-1 text-sm text-stone-500">نعرض لك المتاجر المتوفرة في مدينتك.</p>
+            <div class="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-3">
+                <template x-for="[k, name] in Object.entries(config.cities)" :key="k">
+                    <button @click="prefs.city = k" class="tile p-4 text-right" :class="prefs.city === k && 'tile-on'">
+                        <div>📍</div><div class="mt-1 font-semibold" x-text="name"></div>
+                        <div class="text-xs text-stone-400" x-text="`${stores.filter(s => s.cities.includes(k)).length} متجر`"></div>
+                    </button>
+                </template>
+            </div>
+        </section>
+
+        <!-- المتجر -->
+        <section x-show="currentStep === 'store'">
+            <h2 class="text-2xl font-bold">وين تتسوق عادة؟</h2>
+            <p class="mt-1 text-sm text-stone-500">🇸🇦 <span x-text="config.cities[prefs.city]"></span> · <button class="text-brand-600 underline" @click="step = 0">غيّر المدينة</button></p>
+            <div class="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-3">
+                <template x-for="s in cityStores" :key="s.slug">
+                    <button @click="prefs.store = s.slug" class="tile relative p-4 text-center" :class="prefs.store === s.slug && 'tile-on'">
+                        <span x-show="prefs.store === s.slug" class="absolute left-2 top-2 grid size-5 place-items-center rounded-full bg-brand-500 text-xs text-white">✓</span>
+                        <div class="mx-auto grid size-14 place-items-center rounded-2xl text-xl font-bold text-white" :style="`background:${s.color}`" x-text="s.initials"></div>
+                        <div class="mt-2 font-semibold" x-text="s.name_ar"></div>
+                        <div class="text-[11px]" :class="s.price_factor < 0.98 ? 'text-brand-600' : (s.price_factor > 1.05 ? 'text-orange-600' : 'text-stone-500')" x-text="s.price_factor < 0.98 ? '💰 اقتصادي' : (s.price_factor > 1.05 ? '✨ ممتاز' : '⚖️ متوسط')"></div>
+                    </button>
+                </template>
+            </div>
+        </section>
+
+        <!-- العائلة -->
+        <section x-show="currentStep === 'people'">
+            <h2 class="text-2xl font-bold">مين بياكل؟</h2>
+            <p class="mt-1 text-sm text-stone-500">نضبط كميات كل وجبة على حجم عائلتك.</p>
+            <div class="mt-5 space-y-3">
+                <template x-for="row in [['adults','الكبار','حصة كاملة','🧑',1],['kids','الأطفال','نصف حصة (تحت 12 سنة)','🧒',0]]" :key="row[0]">
+                    <div class="card flex items-center gap-3 p-4">
+                        <span class="grid size-11 place-items-center rounded-2xl bg-brand-50 text-xl" x-text="row[3]"></span>
+                        <div class="flex-1"><div class="font-semibold" x-text="row[1]"></div><div class="text-xs text-stone-400" x-text="row[2]"></div></div>
+                        <button @click="inc(row[0], -1, row[4])" class="grid size-10 place-items-center rounded-full bg-stone-100 text-xl">−</button>
+                        <span class="w-8 text-center text-xl font-bold" x-text="prefs[row[0]]"></span>
+                        <button @click="inc(row[0], 1, row[4])" class="grid size-10 place-items-center rounded-full bg-brand-900 text-xl text-white">+</button>
+                    </div>
+                </template>
+                <div class="flex items-center justify-between rounded-3xl bg-brand-50 p-4"><span class="text-stone-600">عدد الحصص لكل وجبة</span><span class="text-2xl font-bold text-brand-600" x-text="portions"></span></div>
+            </div>
+        </section>
+
+        <!-- الوجبات -->
+        <section x-show="currentStep === 'meals'">
+            <h2 class="text-2xl font-bold">أي وجبات نخطط لها؟</h2>
+            <div class="mt-5 space-y-3">
+                <template x-for="[k, m] in Object.entries(config.meals)" :key="k">
+                    <button @click="toggle('meals', k)" class="tile flex w-full items-center gap-3 p-3 text-right" :class="has('meals', k) && 'tile-on'">
+                        <span class="grid size-12 place-items-center rounded-2xl text-2xl" :style="`background:${m.color}`" x-text="m.emoji"></span>
+                        <div class="flex-1"><div class="font-semibold" x-text="m.label"></div><div class="text-xs text-stone-400" x-text="m.hint"></div></div>
+                        <span class="check" :class="has('meals', k) && 'check-on'">✓</span>
+                    </button>
+                </template>
+            </div>
+        </section>
+
+        <!-- الأيام -->
+        <section x-show="currentStep === 'days'">
+            <h2 class="text-2xl font-bold">أي أيام تطبخ؟</h2>
+            <p class="mt-1 text-sm text-stone-500">نخطط فقط للأيام اللي تختارها.</p>
+            <div class="mt-6 grid grid-cols-7 gap-1.5">
+                <template x-for="(d, i) in DAYS" :key="i">
+                    <button @click="toggle('days', i)" class="tile flex flex-col items-center gap-2 px-0 py-3" :class="has('days', i) && 'tile-on'">
+                        <span class="text-[11px] font-semibold sm:text-sm" x-text="d"></span><span class="check size-5 text-xs" :class="has('days', i) && 'check-on'">✓</span>
+                    </button>
+                </template>
+            </div>
+            <button @click="prefs.meal_prep = !prefs.meal_prep" class="card mt-6 flex w-full items-center gap-3 p-4 text-right">
+                <span class="grid size-11 place-items-center rounded-2xl bg-amber-100 text-xl">🍱</span>
+                <div class="flex-1"><div class="font-semibold">وضع التحضير المسبق</div><div class="text-xs text-stone-400">اطبخ الغداء والعشاء مرة وكُلها يومين.</div></div>
+                <span class="relative h-7 w-12 rounded-full transition" :class="prefs.meal_prep ? 'bg-brand-500' : 'bg-stone-300'"><span class="absolute top-1 size-5 rounded-full bg-white shadow transition-all" :class="prefs.meal_prep ? 'left-1' : 'left-6'"></span></span>
+            </button>
+        </section>
+
+        <!-- المطبخ -->
+        <section x-show="currentStep === 'kitchen'">
+            <h2 class="text-2xl font-bold">وش عندك في المطبخ؟</h2>
+            <div class="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-3">
+                <template x-for="[k, a] in Object.entries(config.appliances)" :key="k">
+                    <button @click="toggle('appliances', k)" class="tile relative p-5 text-center" :class="has('appliances', k) && 'tile-on'">
+                        <span x-show="has('appliances', k)" class="absolute left-2 top-2 rounded-full bg-brand-500 px-2 py-0.5 text-[10px] text-white">متوفر</span>
+                        <div class="text-4xl" x-text="a.emoji"></div><div class="mt-2 font-semibold" x-text="a.label"></div>
+                    </button>
+                </template>
+            </div>
+        </section>
+
+        <!-- الخطط الصحية -->
+        <section x-show="currentStep === 'health'">
+            <h2 class="text-2xl font-bold">وش الخطة اللي تناسبكم؟</h2>
+            <p class="mt-1 text-sm text-stone-500">تقدر تختار أكثر من خطة وتجمع بينها — مثلًا نزول وزن + سكري + ضغط.</p>
+            <h3 class="mt-5 text-sm font-bold text-brand-700">🩺 خطط صحية</h3>
+            <div class="mt-2 grid grid-cols-2 gap-3">
+                <template x-for="[k, d] in Object.entries(healthPlans).filter(([, d]) => d.group === 'health')" :key="k">
+                    <button @click="toggleDiet(k)" class="tile relative p-4 text-center" :class="has('diets', k) && 'tile-on'">
+                        <span x-show="has('diets', k)" class="absolute left-2 top-2 grid size-5 place-items-center rounded-full bg-brand-500 text-xs text-white">✓</span>
+                        <div class="text-3xl" x-text="d.emoji"></div><div class="mt-1 font-semibold" x-text="d.label"></div><div class="text-[11px] text-stone-400" x-text="d.hint"></div>
+                    </button>
+                </template>
+            </div>
+            <h3 class="mt-5 text-sm font-bold text-brand-700">🍽️ نمط الأكل</h3>
+            <div class="mt-2 grid grid-cols-3 gap-2">
+                <template x-for="[k, d] in Object.entries(healthPlans).filter(([, d]) => d.group === 'style')" :key="k">
+                    <button @click="toggleDiet(k)" class="tile p-3 text-center" :class="has('diets', k) && 'tile-on'">
+                        <div class="text-2xl" x-text="d.emoji"></div><div class="mt-1 text-sm font-semibold" x-text="d.label"></div>
+                    </button>
+                </template>
+            </div>
+            <p x-show="prefs.diets.length > 2" class="mt-4 rounded-2xl bg-amber-50 p-3 text-xs text-amber-800">💡 كل ما زادت الخطط قلّت الوصفات المطابقة — إذا ما لقينا وصفة تحقق الكل نختار الأقرب ونوضح لك.</p>
+            <p x-show="prefs.diets.some(d => ['diabetes','low_sodium','heart'].includes(d))" class="mt-3 text-xs text-stone-400">⚕️ الخطة إرشادية ولا تغني عن استشارة طبيبك أو أخصائي التغذية، خصوصًا إذا تستخدم أدوية.</p>
+        </section>
+
+        <!-- الهدف والرياضة -->
+        <section x-show="currentStep === 'goal'">
+            <h2 class="text-2xl font-bold">هدفك ورياضتك</h2>
+            <p class="mt-1 text-sm text-stone-500">نحسب سعراتك وبروتينك ونختار وجبات تناسب نوع تمرينك.</p>
+            <div class="mt-4 grid grid-cols-3 gap-2">
+                <template x-for="[k, g] in Object.entries(goals)" :key="k">
+                    <button @click="prefs.goal = k" class="tile p-3 text-center" :class="prefs.goal === k && 'tile-on'"><div class="text-2xl" x-text="g.emoji"></div><div class="mt-1 text-sm font-semibold" x-text="g.label"></div></button>
+                </template>
+            </div>
+            <h3 class="mt-5 text-sm font-bold text-brand-700">نوع الرياضة</h3>
+            <div class="mt-2 grid grid-cols-2 gap-2 sm:grid-cols-4">
+                <template x-for="[k, a] in Object.entries(activities)" :key="k">
+                    <button @click="prefs.activity = k" class="tile p-3 text-center" :class="prefs.activity === k && 'tile-on'">
+                        <div class="text-2xl" x-text="a.emoji"></div><div class="mt-1 text-sm font-semibold" x-text="a.label"></div><div class="text-[10px] text-stone-400" x-text="a.hint"></div>
+                    </button>
+                </template>
+            </div>
+            <h3 class="mt-5 text-sm font-bold text-brand-700">بياناتك (اختياري — للشخص الرئيسي)</h3>
+            <div class="card mt-2 grid grid-cols-2 gap-3 p-4 sm:grid-cols-4">
+                <label class="text-xs text-stone-500">الجنس
+                    <select x-model="prefs.body.sex" class="input mt-1 !py-2"><option value="m">ذكر</option><option value="f">أنثى</option></select></label>
+                <label class="text-xs text-stone-500">العمر<input type="number" min="12" max="100" x-model.number="prefs.body.age" class="input mt-1 !py-2 text-center"></label>
+                <label class="text-xs text-stone-500">الوزن (كجم)<input type="number" min="30" max="250" x-model.number="prefs.body.weight" class="input mt-1 !py-2 text-center"></label>
+                <label class="text-xs text-stone-500">الطول (سم)<input type="number" min="120" max="230" x-model.number="prefs.body.height" class="input mt-1 !py-2 text-center"></label>
+            </div>
+            <template x-if="targets">
+                <div class="mt-3 grid grid-cols-4 gap-2 text-center">
+                    <div class="rounded-2xl bg-brand-50 p-3"><div class="text-lg font-bold text-brand-700" x-text="targets.kcal"></div><div class="label-xs">سعرة/يوم</div></div>
+                    <div class="rounded-2xl bg-rose-50 p-3"><div class="text-lg font-bold text-rose-600" x-text="targets.protein + 'غ'"></div><div class="label-xs">بروتين</div></div>
+                    <div class="rounded-2xl bg-sky-50 p-3"><div class="text-lg font-bold text-sky-600" x-text="targets.water + 'ل'"></div><div class="label-xs">ماء</div></div>
+                    <div class="rounded-2xl bg-stone-100 p-3"><div class="text-lg font-bold" x-text="targets.bmi"></div><div class="label-xs">مؤشر الكتلة</div></div>
+                </div>
+            </template>
+            <p x-show="!targets" class="mt-3 text-xs text-stone-400">عبّ العمر والوزن والطول عشان نحسب لك السعرات بدقة، أو تخطَّ.</p>
+        </section>
+
+        <!-- الأسلوب -->
+        <section x-show="currentStep === 'vibes'">
+            <h2 class="text-2xl font-bold">وش الجو اللي تحبونه؟</h2>
+            <div class="mt-5 grid grid-cols-2 gap-3">
+                <template x-for="[k, v] in Object.entries(config.vibes)" :key="k">
+                    <button @click="toggle('vibes', k)" class="tile relative p-4 text-center" :class="has('vibes', k) && 'tile-on'">
+                        <span x-show="has('vibes', k)" class="absolute left-2 top-2 grid size-5 place-items-center rounded-full bg-brand-500 text-xs text-white">✓</span>
+                        <div class="text-2xl" x-text="v.emoji"></div><div class="mt-1 font-semibold" x-text="v.label"></div><div class="text-[11px] text-stone-400" x-text="v.hint"></div>
+                    </button>
+                </template>
+            </div>
+        </section>
+
+        <!-- الحساسية -->
+        <section x-show="currentStep === 'allergies'">
+            <h2 class="text-2xl font-bold">فيه حساسية من أي أكل؟</h2>
+            <div class="mt-5 grid grid-cols-2 gap-3">
+                <button @click="prefs.allergies = []" class="tile p-4 text-center" :class="!prefs.allergies.length && 'tile-on'"><div class="text-2xl">✅</div><div class="mt-1 font-semibold">لا توجد حساسية</div></button>
+                <template x-for="[k, label] in Object.entries(config.allergens)" :key="k">
+                    <button @click="toggle('allergies', k)" class="tile p-4 text-center" :class="has('allergies', k) && 'ring-2 ring-red-400 bg-red-50'">
+                        <div class="text-2xl" x-text="has('allergies', k) ? '🚫' : '⚪'"></div><div class="mt-1 font-semibold" x-text="label"></div>
+                    </button>
+                </template>
+            </div>
+        </section>
+
+        <!-- ما لا تحبونه -->
+        <section x-show="currentStep === 'dislikes'">
+            <h2 class="text-2xl font-bold">فيه أكل ما تحبونه؟</h2>
+            <input type="search" x-model="dislikeSearch" placeholder="ابحث عن أي أكل..." class="input mt-4">
+            <div class="mt-4 flex flex-wrap gap-2">
+                <template x-for="[k, d] in dislikeList()" :key="k">
+                    <button @click="toggle('dislikes', k)" class="chip" :class="has('dislikes', k) && 'chip-on'"><span x-text="d.emoji"></span><span x-text="d.label"></span></button>
+                </template>
+            </div>
+        </section>
+
+        <!-- المخزن -->
+        <section x-show="currentStep === 'pantry'">
+            <div class="flex items-end justify-between gap-2">
+                <div><h2 class="text-2xl font-bold">وش موجود عندك؟</h2><p class="mt-1 text-sm text-stone-500">ما نحسب سعره في السلة.</p></div>
+                <button @click="addStaples()" class="shrink-0 text-sm font-semibold text-brand-600">+ الأساسيات</button>
+            </div>
+            <div class="mt-4 flex gap-2 overflow-x-auto pb-1">
+                <template x-for="[k, l] in [['all','الكل'],['fresh','طازج'],['fridge','الثلاجة'],['freezer','الفريزر'],['pantry','المخزن']]" :key="k">
+                    <button @click="pantryTab = k" class="chip shrink-0" :class="pantryTab === k && 'chip-on'" x-text="l"></button>
+                </template>
+            </div>
+            <div class="mt-4 grid grid-cols-3 gap-2 sm:grid-cols-4">
+                <template x-for="p in pantryList()" :key="p.key">
+                    <button @click="toggle('pantry', p.key)" class="tile relative p-3 text-center" :class="has('pantry', p.key) && 'tile-on'">
+                        <span x-show="has('pantry', p.key)" class="absolute left-1.5 top-1.5 grid size-5 place-items-center rounded-full bg-brand-500 text-[10px] text-white">✓</span>
+                        <div class="text-3xl" x-text="p.emoji"></div><div class="mt-1 text-[11px] leading-tight" x-text="p.name"></div>
+                    </button>
+                </template>
+            </div>
+        </section>
+
+        <!-- الميزانية -->
+        <section x-show="currentStep === 'budget'">
+            <h2 class="text-2xl font-bold">ميزانيتك الأسبوعية</h2>
+            <p class="mt-1 text-sm text-stone-500" x-text="`${prefs.adults} كبار · ${prefs.kids} أطفال · ${prefs.meals.length} وجبات/يوم · ${portions} حصص/وجبة · ${stores.find(s => s.slug === prefs.store)?.name_ar ?? ''}`"></p>
+            <div class="mt-6 text-center">
+                <button @click="editBudget()" class="text-5xl font-bold tracking-tight"><span x-text="Number(prefs.budget || 0).toLocaleString('en-US')"></span> <span class="text-2xl text-stone-400">ر.س</span> <span class="text-base text-stone-300">✎</span></button>
+                <p class="mt-1 text-xs text-stone-400">في الأسبوع · اضغط على المبلغ لكتابة أي رقم</p>
+            </div>
+            <input type="range" class="mt-5 w-full accent-brand-500" :min="config.budget.min" :max="sliderMax" :step="config.budget.step" x-model.number="prefs.budget" @input="budgetTouched = true">
+            <div x-show="loadingEstimate" class="card mt-5 animate-pulse p-5 text-center text-sm text-stone-400">نحسب تكلفة أسبوعك من أسعار المتجر…</div>
+            <template x-if="estimate && !loadingEstimate">
+                <div>
+                    <div class="mt-5 flex gap-3 rounded-3xl p-4" :class="budgetStatus.tone"><span class="text-2xl" x-text="budgetStatus.icon"></span><div><div class="font-semibold" x-text="budgetStatus.title"></div><p class="text-sm text-stone-600" x-text="budgetStatus.text"></p></div></div>
+                    <div class="mt-4 grid grid-cols-3 gap-3 text-center">
+                        <div class="card p-3"><div class="text-lg font-bold" x-text="sar(estimate.need)"></div><div class="label-xs">احتياج الأسبوع</div></div>
+                        <div class="card p-3"><div class="text-lg font-bold" x-text="sar((Math.min(prefs.budget, estimate.need) / estimate.servings).toFixed(2))"></div><div class="label-xs">تكلفة الحصة</div></div>
+                        <div class="card p-3"><div class="text-lg font-bold" x-text="estimate.servings"></div><div class="label-xs">حصة بالأسبوع</div></div>
+                    </div>
+                    <button @click="prefs.budget = Math.ceil(estimate.min / 10) * 10; budgetTouched = true" class="mt-3 w-full text-center text-sm text-brand-600 underline">اقترح لي أوفر ميزانية ممكنة (<span x-text="sar(estimate.min)"></span>)</button>
+                </div>
+            </template>
+        </section>
+    </main>
+
+    <footer class="sticky bottom-0 -mx-4 bg-gradient-to-t from-sand-50 via-sand-50 to-transparent px-4 pb-6 pt-6">
+        <button @click="next()" :disabled="!canNext()" class="btn-primary w-full py-4 text-lg"
+                x-text="currentStep === 'budget' ? 'جهّز خطتي ✨' : (currentStep === 'pantry' && !prefs.pantry.length ? 'تخطَّ الآن' : (currentStep === 'goal' && !targets ? 'تخطَّ' : 'التالي'))"></button>
+    </footer>
+</div>
+</template>
+
+<!-- ======================================================= التجهيز -->
+<template x-if="route === 'generating'">
+<div class="flex min-h-dvh flex-col items-center justify-center py-10" x-data="{ done: 0, steps: ['نتصفح عروض هذا الأسبوع…', 'نطابق خططكم الصحية…', 'نختار وصفاتكم…', 'نحسب تكلفة السلة…', 'نتأكد من الميزانية…'] }"
+     x-init="let t = setInterval(() => { done++; if (done >= steps.length) clearInterval(t) }, 800)">
+    <div class="relative size-60">
+        <div class="orbit absolute inset-0">
+            <template x-for="(e, i) in ['🥑','🌽','🫑','🥕','🌶️','🍅','🥦','🍋']" :key="i">
+                <span class="absolute text-2xl" :style="`top: calc(50% - .8rem + ${Math.round(Math.sin(i * 45 * Math.PI / 180) * 95)}px); left: calc(50% - .8rem + ${Math.round(Math.cos(i * 45 * Math.PI / 180) * 95)}px)`" x-text="e"></span>
+            </template>
+        </div>
+        <div class="absolute inset-0 grid place-items-center"><div class="floaty text-6xl">🧺</div></div>
+    </div>
+    <p class="mt-4 font-semibold" x-text="steps[Math.min(done, steps.length - 1)]"></p>
+    <ul class="mt-6 w-full max-w-sm space-y-3">
+        <template x-for="(s, i) in steps" :key="i">
+            <li class="flex items-center gap-3 border-b border-stone-100 pb-3 text-sm" :class="i > done ? 'text-stone-300' : 'text-stone-600'">
+                <span class="grid size-5 place-items-center rounded-full text-[10px]" :class="i < done ? 'bg-brand-500 text-white' : (i === done ? 'border-2 border-brand-500 border-t-transparent animate-spin' : 'ring-1 ring-stone-300')" x-text="i < done ? '✓' : ''"></span>
+                <span x-text="s"></span>
+            </li>
+        </template>
+    </ul>
+</div>
+</template>
+
+<!-- ======================================================= الخطة -->
+<template x-if="route === 'plan' && plan">
+<div>
+    <h1 class="text-2xl font-bold" x-text="plan.status === 'confirmed' ? 'خطة أسبوعك 🎉' : 'أسبوعك جاهز! 🎉'"></h1>
+    <p class="text-sm text-stone-500" x-text="`${store?.name_ar} · ${portions} حصص لكل وجبة · ${plan.slots.length} وجبة`"></p>
+
+    <div x-show="prefs.diets.length || prefs.activity !== 'none'" class="mt-3 flex flex-wrap gap-1.5">
+        <template x-for="d in prefs.diets" :key="d"><span class="rounded-full bg-brand-50 px-2.5 py-1 text-xs font-semibold text-brand-700" x-text="healthPlans[d].emoji + ' ' + healthPlans[d].label"></span></template>
+        <span x-show="prefs.activity !== 'none'" class="rounded-full bg-sky-50 px-2.5 py-1 text-xs font-semibold text-sky-700" x-text="activities[prefs.activity].emoji + ' ' + activities[prefs.activity].label"></span>
+    </div>
+
+    <div class="mt-4 grid grid-cols-5 gap-3">
+        <div class="card col-span-3 p-4">
+            <div class="label-xs" x-text="plan.budget ? 'المصروف من ' + sar(plan.budget) : 'تكلفة السلة'"></div>
+            <div class="mt-1 text-3xl font-bold"><span x-text="sar(grocery.total, false)"></span> <span class="text-base text-stone-400">ر.س</span></div>
+            <div class="mt-2 h-1.5 overflow-hidden rounded-full bg-stone-100"><div class="h-full rounded-full" :class="grocery.total > plan.budget ? 'bg-orange-500' : 'bg-brand-500'" :style="`width:${Math.min(100, grocery.total / (plan.budget || grocery.total) * 100)}%`"></div></div>
+            <div class="mt-2 flex flex-wrap gap-1.5">
+                <span x-show="plan.budget && grocery.total <= plan.budget" class="rounded-full bg-brand-50 px-2.5 py-0.5 text-xs font-semibold text-brand-700" x-text="'🍃 وفّرت ' + sar(plan.budget - grocery.total)"></span>
+                <span x-show="plan.budget && grocery.total > plan.budget" class="rounded-full bg-orange-50 px-2.5 py-0.5 text-xs font-semibold text-orange-700" x-text="'أعلى بـ ' + sar(grocery.total - plan.budget)"></span>
+                <span x-show="grocery.savings > 0" class="rounded-full bg-amber-50 px-2.5 py-0.5 text-xs font-semibold text-amber-700" x-text="'🏷️ عروض ' + sar(grocery.savings)"></span>
+            </div>
+        </div>
+        <a href="#/grocery" class="card col-span-2 flex flex-col justify-between p-4">
+            <span class="grid size-10 place-items-center rounded-2xl bg-brand-50 text-xl">🛒</span>
+            <div><div class="font-semibold">قائمة المشتريات</div><div class="text-xs text-stone-400" x-text="planStats.items + ' صنف ←'"></div></div>
+        </a>
+    </div>
+
+    <div class="mt-3 grid grid-cols-4 gap-2 text-center">
+        <div class="rounded-2xl bg-white/70 p-2.5 ring-1 ring-stone-200/60"><div class="font-bold" x-text="sar(planStats.perServing.toFixed(2))"></div><div class="label-xs">للحصة</div></div>
+        <div class="rounded-2xl bg-white/70 p-2.5 ring-1 ring-stone-200/60"><div class="font-bold" :class="prefs.calories && Math.abs(planStats.myKcal - prefs.calories) > 400 && 'text-orange-600'" x-text="(prefs.calories ? planStats.myKcal : planStats.kcal).toLocaleString('en-US')"></div><div class="label-xs" x-text="prefs.calories ? 'سعراتك/يوم · الهدف ' + prefs.calories : 'سعرة/يوم للفرد'"></div></div>
+        <div class="rounded-2xl bg-white/70 p-2.5 ring-1 ring-stone-200/60"><div class="font-bold" x-text="(prefs.calories ? planStats.myProtein : planStats.protein) + 'غ'"></div><div class="label-xs" x-text="prefs.protein ? 'بروتين · هدفك ' + prefs.protein : 'بروتين/يوم'"></div></div>
+        <div class="rounded-2xl bg-white/70 p-2.5 ring-1 ring-stone-200/60"><div class="font-bold" :class="prefs.diets.includes('low_sodium') && planStats.sodium > 2300 && 'text-orange-600'" x-text="planStats.sodium.toLocaleString('en-US')"></div><div class="label-xs">صوديوم ملغ/يوم</div></div>
+    </div>
+
+    <div x-show="prefs.calories && planStats.mult !== 1" class="mt-4 flex gap-3 rounded-3xl bg-sky-50 p-4 text-sm">
+        <span class="text-xl">🎯</span>
+        <p>عشان توصل لهدفك (<span x-text="prefs.calories"></span> سعرة) خلّينا <strong>حصتك ×<span x-text="planStats.mult"></span></strong> من كل وجبة، والكميات محسوبة في قائمة المشتريات.
+            <span x-show="prefs.protein && planStats.myProtein < prefs.protein * 0.8">للبروتين: أضف سناك مثل زبادي، لبن، بيض مسلوق أو تونة.</span></p>
+    </div>
+
+    <div x-show="missingMeals.length || (plan.relaxed ?? []).length" class="mt-4 flex gap-3 rounded-3xl bg-amber-50 p-4 text-sm">
+        <span class="text-xl">💡</span>
+        <p><span x-show="missingMeals.length">ما لقينا وصفات <strong x-text="missingMeals.map(m => config.meals[m].label).join(' و')"></strong> تناسب كل شروطكم. </span>
+           <span x-show="(plan.relaxed ?? []).length">بعض الوجبات (<span x-text="(plan.relaxed ?? []).map(m => config.meals[m].label).join('، ')"></span>) هي الأقرب لخططكم المجمّعة لأن ما فيه وصفة تحقق الكل. </span>
+           <a href="#/start" class="font-semibold text-brand-700 underline">عدّل الخطط</a></p>
+    </div>
+
+    <!-- نصائح المدرب -->
+    <div x-show="myTips.length" class="card mt-4 p-4" x-data="{ open: false }">
+        <button @click="open = !open" class="flex w-full items-center justify-between"><span class="font-semibold">🧑‍⚕️ نصائح لخطتك</span><span class="text-xs text-brand-600" x-text="open ? 'إخفاء' : 'عرض ' + myTips.length"></span></button>
+        <ul x-show="open" class="mt-3 space-y-2 text-sm text-stone-600">
+            <template x-for="(t, i) in myTips" :key="i"><li class="flex gap-2"><span x-text="healthPlans[t.k]?.emoji ?? activities[t.k]?.emoji"></span><span x-text="t.t"></span></li></template>
+        </ul>
+        <a href="#/coach" class="mt-3 block rounded-2xl bg-brand-50 p-3 text-center text-sm font-semibold text-brand-700">🤖 اسأل المساعد الذكي عن خطتك</a>
+    </div>
+
+    <div class="-mx-4 mt-5 flex gap-2 overflow-x-auto px-4 pb-1">
+        <button @click="dayFilter = 'all'" class="chip shrink-0" :class="dayFilter === 'all' && 'chip-on'">كل الأسبوع</button>
+        <template x-for="d in planDays" :key="d.day"><button @click="dayFilter = d.day" class="chip shrink-0" :class="dayFilter === d.day && 'chip-on'" x-text="DAYS[d.day]"></button></template>
+    </div>
+
+    <div class="mt-4 space-y-5">
+        <template x-for="d in planDays" :key="d.day">
+            <section x-show="dayFilter === 'all' || dayFilter === d.day">
+                <h2 class="mb-2 text-sm font-bold text-stone-500" x-text="DAYS[d.day]"></h2>
+                <div class="card divide-y divide-stone-100">
+                    <template x-for="s in d.items" :key="s.i + s.recipe">
+                        <div class="flex items-center gap-3 p-3" :class="s.cooked && 'opacity-60'">
+                            <a :href="recipeLink(s.recipe, s.i)" class="grid size-14 shrink-0 place-items-center rounded-2xl text-3xl" :style="`background:${bySlug[s.recipe].color}`" x-text="bySlug[s.recipe].emoji"></a>
+                            <a :href="recipeLink(s.recipe, s.i)" class="min-w-0 flex-1">
+                                <div class="label-xs"><span x-text="DAYS[s.day] + ' · ' + config.meals[s.meal].label"></span><span x-show="s.leftover" class="text-amber-600"> · 🍱 من طبخة أمس</span><span x-show="s.cooked" class="text-brand-600"> · ✓ مطبوخة</span></div>
+                                <div class="truncate font-semibold" x-text="bySlug[s.recipe].name"></div>
+                                <div class="text-xs text-stone-400" x-text="`${bySlug[s.recipe].prep + bySlug[s.recipe].cook} دقيقة · ${bySlug[s.recipe].kcal} سعرة · ${bySlug[s.recipe].protein}غ بروتين`"></div>
+                            </a>
+                            <button @click="swap(s.i)" class="flex flex-col items-center rounded-xl px-2 py-1 text-stone-500 hover:bg-stone-50"><span class="text-lg">⇄</span><span class="text-[10px]">استبدال</span></button>
+                        </div>
+                    </template>
+                </div>
+            </section>
+        </template>
+    </div>
+
+    <div class="mt-6 space-y-3">
+        <button x-show="plan.status !== 'confirmed'" @click="confirmPlan()" class="btn-primary w-full py-4 text-lg">يبدو رائعًا 👌</button>
+        <button @click="regenerate()" class="btn-ghost w-full">🔄 خطة جديدة بالكامل</button>
+    </div>
+</div>
+</template>
+
+<!-- ======================================================= المشتريات -->
+<template x-if="route === 'grocery' && plan">
+<div>
+    <div class="flex items-end justify-between gap-3">
+        <div><h1 class="text-2xl font-bold">قائمة المشتريات</h1><p class="text-sm text-stone-500" x-text="`${planStats.items} صنف · ${store?.name_ar} · ${sar(grocery.total)}`"></p></div>
+        <button onclick="window.print()" class="no-print rounded-xl bg-white px-3 py-2 text-sm ring-1 ring-stone-200">🖨️ طباعة</button>
+    </div>
+    <div class="no-print mt-4 grid grid-cols-2 gap-3">
+        <a :href="whatsappList" target="_blank" rel="noopener" class="btn-dark text-sm">💬 أرسلها واتساب</a>
+        <a href="#/compare" class="btn-ghost text-sm">⚖️ قارن المتاجر</a>
+    </div>
+    <div class="card no-print mt-4 p-4">
+        <div class="flex items-center justify-between text-sm"><span>اشتريت <strong x-text="boughtCount"></strong> من <span x-text="planStats.items"></span></span><span x-show="grocery.savings > 0" class="text-amber-700" x-text="'🏷️ وفّرت ' + sar(grocery.savings)"></span></div>
+        <div class="mt-2 h-1.5 overflow-hidden rounded-full bg-stone-100"><div class="h-full rounded-full bg-brand-500 transition-all" :style="`width:${boughtCount / Math.max(1, planStats.items) * 100}%`"></div></div>
+        <div class="mt-3 flex gap-2">
+            <template x-for="[k, l] in [['all','الكل'],['todo','المتبقي'],['offers','العروض فقط']]" :key="k"><button @click="groceryFilter = k" class="chip !py-1 text-xs" :class="groceryFilter === k && 'chip-on'" x-text="l"></button></template>
+        </div>
+    </div>
+    <div class="mt-5 space-y-5">
+        <template x-for="g in groceryGroups" :key="g.cat.slug">
+            <section>
+                <div class="mb-2 flex items-center justify-between"><h2 class="text-xs font-bold text-brand-700" x-text="g.cat.emoji + ' ' + g.cat.name"></h2><span class="text-xs text-stone-400" x-text="g.items.length + ' أصناف'"></span></div>
+                <div class="card divide-y divide-stone-100">
+                    <template x-for="i in g.items" :key="i.key">
+                        <div class="flex items-center gap-3 p-3">
+                            <template x-if="i.inPantry"><span class="check !bg-stone-300 !ring-stone-300">🏠</span></template>
+                            <template x-if="!i.inPantry"><button @click="toggleCheck(i.key)" class="check" :class="plan.checked.includes(i.key) && 'check-on'">✓</button></template>
+                            <span class="text-3xl" x-text="i.product.emoji"></span>
+                            <div class="min-w-0 flex-1" :class="plan.checked.includes(i.key) && 'line-through opacity-50'">
+                                <div class="font-semibold" x-text="i.product.name"></div>
+                                <div class="text-xs text-stone-400" x-text="`${i.packs} × ${i.product.label} · تحتاج ${fmtQty(i.qty, i.product.unit, i.key)}`"></div>
+                                <div class="truncate text-[11px] text-stone-400" x-text="'لـ: ' + i.usedIn.slice(0, 3).join('، ')"></div>
+                            </div>
+                            <div class="text-left">
+                                <span x-show="i.inPantry" class="rounded-full bg-stone-100 px-2 py-0.5 text-[11px] text-stone-500">موجود عندك</span>
+                                <template x-if="!i.inPantry"><div>
+                                    <div class="font-bold" x-text="sar(i.line, false)"></div>
+                                    <div x-show="i.onOffer" class="text-[11px] text-stone-400 line-through" x-text="sar(i.regular, false)"></div>
+                                    <span x-show="i.onOffer" class="rounded-full bg-amber-100 px-1.5 text-[10px] font-semibold text-amber-800">عرض</span>
+                                    <div x-show="!i.inStock" class="text-[10px] text-red-500">غير متوفر هنا</div>
+                                </div></template>
+                            </div>
+                        </div>
+                    </template>
+                </div>
+            </section>
+        </template>
+    </div>
+    <div class="card mt-6 p-4">
+        <div class="flex justify-between text-sm text-stone-500"><span>قبل الخصومات</span><span x-text="sar(grocery.regular)"></span></div>
+        <div class="mt-1 flex justify-between text-sm text-amber-700"><span>عروض الأسبوع</span><span x-text="'− ' + sar(grocery.savings)"></span></div>
+        <div class="mt-2 flex justify-between border-t border-stone-100 pt-2 text-lg font-bold"><span>الإجمالي التقديري</span><span x-text="sar(grocery.total)"></span></div>
+        <p class="mt-2 text-[11px] text-stone-400">الأسعار تقديرية ومحسوبة بعدد العبوات الكاملة، وقد تختلف قليلًا حسب الفرع.</p>
+    </div>
+</div>
+</template>
+
+<!-- ======================================================= مقارنة المتاجر -->
+<template x-if="route === 'compare' && plan">
+<div x-data="{ rows: comparison }">
+    <h1 class="text-2xl font-bold">نفس السلة… كم سعرها؟</h1>
+    <p class="text-sm text-stone-500" x-text="'قارنا قائمتك هذا الأسبوع في كل متاجر ' + config.cities[prefs.city]"></p>
+    <div class="mt-5 space-y-3">
+        <template x-for="(row, n) in rows" :key="row.store.slug">
+            <div class="card flex items-center gap-3 p-4" :class="row.store.slug === plan.store && 'ring-2 ring-brand-500'">
+                <span class="w-5 text-center text-sm font-bold text-stone-400" x-text="n + 1"></span>
+                <span class="grid size-12 shrink-0 place-items-center rounded-2xl text-lg font-bold text-white" :style="`background:${row.store.color}`" x-text="row.store.initials"></span>
+                <div class="min-w-0 flex-1">
+                    <div class="font-semibold"><span x-text="row.store.name_ar"></span> <span x-show="n === 0" class="rounded-full bg-brand-100 px-2 text-[11px] text-brand-700">الأرخص</span></div>
+                    <div class="text-xs text-stone-400"><span x-show="row.savings > 0" x-text="'🏷️ عروض ' + sar(row.savings)"></span> <span x-show="row.missing" class="text-red-500" x-text="row.missing + ' أصناف غير متوفرة'"></span></div>
+                </div>
+                <div class="text-left">
+                    <div class="font-bold" x-text="sar(row.total)"></div>
+                    <template x-if="row.store.slug === plan.store"><div class="text-[11px] text-brand-600">متجرك الحالي</div></template>
+                    <template x-if="row.store.slug !== plan.store"><div>
+                        <div class="text-[11px]" :class="row.total < grocery.total ? 'text-brand-600' : 'text-stone-400'" x-text="row.total < grocery.total ? 'توفّر ' + sar(grocery.total - row.total) : '+' + sar(row.total - grocery.total)"></div>
+                        <button @click="changeStore(row.store.slug)" class="mt-1 text-[11px] font-semibold text-brand-600 underline">انقل سلتي هنا</button>
+                    </div></template>
+                </div>
+            </div>
+        </template>
+    </div>
+</div>
+</template>
+
+<!-- ======================================================= الوصفات -->
+<template x-if="route === 'recipes'">
+<div>
+    <div class="flex items-center justify-between"><h1 class="text-2xl font-bold">الوصفات</h1><a x-show="plan" href="#/favorites" class="chip text-sm">❤️ المفضلة <span x-text="favorites.length"></span></a></div>
+    <input type="search" x-model="recipeQ" placeholder="ابحث: كبسة، شوربة، دجاج…" class="input mt-3">
+    <div class="-mx-4 mt-3 flex gap-2 overflow-x-auto px-4 pb-1">
+        <template x-for="[k, m] in Object.entries(config.meals)" :key="k"><button @click="recipeMeal = recipeMeal === k ? '' : k" class="chip shrink-0" :class="recipeMeal === k && 'chip-on'" x-text="m.emoji + ' ' + m.label"></button></template>
+    </div>
+    <div class="-mx-4 mt-2 flex gap-2 overflow-x-auto px-4 pb-1">
+        <template x-for="[k, d] in Object.entries(healthPlans)" :key="k"><button @click="recipeDiet = recipeDiet === k ? '' : k" class="chip shrink-0 text-xs" :class="recipeDiet === k && 'chip-on'" x-text="d.emoji + ' ' + d.label"></button></template>
+    </div>
+    <p class="mt-4 text-sm text-stone-400" x-text="filteredRecipes.length + ' وصفة'"></p>
+    <div class="mt-2 grid grid-cols-2 gap-3 sm:grid-cols-3">
+        <template x-for="r in filteredRecipes" :key="r.slug">
+            <a :href="recipeLink(r.slug)" class="card overflow-hidden">
+                <div class="relative grid h-28 place-items-center text-5xl" :style="`background:${r.color}`">
+                    <span x-text="r.emoji"></span>
+                    <span x-show="isFav(r.slug)" class="absolute left-2 top-2 text-sm">❤️</span>
+                    <span x-show="plan" class="absolute bottom-2 right-2 rounded-full bg-white/90 px-2 py-0.5 text-[11px] font-semibold" x-text="plan ? sar(costPerServing(r).toFixed(2)) + '/حصة' : ''"></span>
+                </div>
+                <div class="p-3">
+                    <div class="line-clamp-2 text-sm font-semibold leading-snug" x-text="r.name"></div>
+                    <div class="mt-1 text-[11px] text-stone-400" x-text="`${r.prep + r.cook} د · ${r.kcal} سعرة · ${r.cuisine}`"></div>
+                </div>
+            </a>
+        </template>
+    </div>
+</div>
+</template>
+
+<!-- ======================================================= الوصفة -->
+<template x-if="route === 'recipe' && r">
+<div x-data="{ item: currentItem(), addOpen: false }">
+    <div class="relative -mx-4 grid h-64 place-items-center text-[7rem] sm:mx-0 sm:mt-4 sm:rounded-3xl" :style="`background: radial-gradient(circle at 30% 30%, #fff8, transparent 60%), ${r.color}`">
+        <span class="floaty" x-text="r.emoji"></span>
+        <button @click="history.length > 1 ? history.back() : go('recipes')" class="absolute right-4 top-4 grid size-10 place-items-center rounded-full bg-white/90 text-lg shadow">→</button>
+        <button @click="toggleFav(r.slug)" class="absolute left-4 top-4 grid size-10 place-items-center rounded-full bg-white/90 text-lg shadow" x-text="isFav(r.slug) ? '❤️' : '🤍'"></button>
+    </div>
+    <div class="card relative -mt-8 p-5">
+        <div class="label-xs" x-text="r.cuisine + ' · ' + r.meals.map(m => config.meals[m].label).join(' / ')"></div>
+        <h1 class="mt-1 text-2xl font-bold" x-text="r.name"></h1>
+        <p class="mt-1 text-sm text-stone-500" x-text="r.desc"></p>
+        <div class="mt-4 grid grid-cols-4 gap-2 text-center text-xs text-stone-600">
+            <button @click="toggleFav(r.slug)" class="flex flex-col items-center gap-1 rounded-2xl py-2 hover:bg-stone-50"><span class="text-xl" x-text="isFav(r.slug) ? '🔖' : '📑'"></span><span x-text="isFav(r.slug) ? 'محفوظة' : 'حفظ'"></span></button>
+            <button x-show="plan" @click="addOpen = !addOpen" class="flex flex-col items-center gap-1 rounded-2xl py-2 hover:bg-stone-50"><span class="text-xl">📅</span>للخطة</button>
+            <a x-show="plan" href="#/grocery" class="flex flex-col items-center gap-1 rounded-2xl py-2 hover:bg-stone-50"><span class="text-xl">🛒</span>المشتريات</a>
+            <a x-show="!plan" href="#/start" class="col-span-2 flex flex-col items-center gap-1 rounded-2xl py-2 hover:bg-stone-50"><span class="text-xl">✨</span>ابدأ خطتك</a>
+            <a :href="'https://wa.me/?text=' + encodeURIComponent('🍽️ ' + r.name + '\n' + location.href)" target="_blank" rel="noopener" class="flex flex-col items-center gap-1 rounded-2xl py-2 hover:bg-stone-50"><span class="text-xl">📤</span>مشاركة</a>
+        </div>
+        <template x-if="plan">
+            <div x-show="addOpen" class="mt-3 flex gap-2 rounded-2xl bg-stone-50 p-3" x-data="{ target: '' }">
+                <select x-model="target" class="input flex-1 !py-2 text-sm">
+                    <option value="">اختر الوجبة اللي تبي تستبدلها</option>
+                    <template x-for="(s, i) in plan.slots" :key="i"><option x-show="!s.leftover && r.meals.includes(s.meal)" :value="i" x-text="`${DAYS[s.day]} · ${config.meals[s.meal].label} — بدل ${bySlug[s.recipe].name}`"></option></template>
+                </select>
+                <button @click="target !== '' && addToPlan(r.slug, target)" class="btn-primary !py-2 text-sm">أضف</button>
+            </div>
+        </template>
+    </div>
+
+    <div class="card mt-3 p-5">
+        <div class="flex items-center justify-between"><span class="label-xs">القيم الغذائية · للحصة</span><span class="font-bold"><span x-text="r.kcal"></span> <span class="text-xs font-normal text-stone-400">سعرة</span></span></div>
+        <div class="mt-3 flex h-2 gap-1 overflow-hidden rounded-full" x-data="{ t: r.protein * 4 + r.carbs * 4 + r.fat * 9 }">
+            <div class="rounded-full bg-rose-400" :style="`width:${r.protein * 400 / t}%`"></div><div class="rounded-full bg-teal-400" :style="`width:${r.carbs * 400 / t}%`"></div><div class="rounded-full bg-amber-400" :style="`width:${r.fat * 900 / t}%`"></div>
+        </div>
+        <div class="mt-2 flex justify-between text-xs text-stone-500">
+            <span><span class="text-rose-500">●</span> <span x-text="r.protein"></span>غ بروتين</span><span><span class="text-teal-500">●</span> <span x-text="r.carbs"></span>غ كربوهيدرات</span><span><span class="text-amber-500">●</span> <span x-text="r.fat"></span>غ دهون</span>
+        </div>
+        <div class="mt-3 grid grid-cols-3 gap-2 text-center text-xs">
+            <div class="rounded-xl bg-stone-50 p-2"><div class="font-bold" :class="r.sodium > 900 && 'text-orange-600'" x-text="r.sodium + ' ملغ'"></div><div class="text-stone-400">صوديوم</div></div>
+            <div class="rounded-xl bg-stone-50 p-2"><div class="font-bold" :class="r.satfat > 6 && 'text-orange-600'" x-text="r.satfat + 'غ'"></div><div class="text-stone-400">دهون مشبعة</div></div>
+            <div class="rounded-xl bg-stone-50 p-2"><div class="font-bold" :class="r.sugar > 6 && 'text-orange-600'" x-text="r.sugar + 'غ'"></div><div class="text-stone-400">سكر مضاف</div></div>
+        </div>
+        <div class="mt-4 border-t border-stone-100 pt-3 text-sm text-stone-600">
+            <div>التحضير: <span x-text="r.prep"></span> دقيقة | الطبخ: <span x-text="r.cook"></span> دقيقة</div>
+            <div class="mt-2 flex flex-wrap gap-1">
+                <template x-for="a in r.appliances" :key="a"><span class="rounded-full bg-stone-100 px-2 py-0.5 text-[11px]" x-text="config.appliances[a].emoji + ' ' + config.appliances[a].label"></span></template>
+                <template x-for="h in healthBadges(r)" :key="h.label"><span class="rounded-full bg-brand-50 px-2 py-0.5 text-[11px] text-brand-700" x-text="'✓ ' + h.label"></span></template>
+                <template x-for="a in r.allergens" :key="a"><span class="rounded-full bg-red-50 px-2 py-0.5 text-[11px] text-red-600" x-text="'يحتوي ' + config.allergens[a]"></span></template>
+            </div>
+            <p x-show="prefs.diets.includes('low_sodium')" class="mt-2 rounded-xl bg-sky-50 p-2 text-xs text-sky-800">🫀 لخطة الضغط: استخدم نصف كمية الملح وعوّضها بالليمون والأعشاب.</p>
+        </div>
+        <template x-if="item">
+            <div class="mt-4 flex items-center justify-between border-t border-stone-100 pt-3">
+                <button @click="markCooked(item.i, !plan.slots[item.i].cooked)" class="flex items-center gap-2 text-sm"><span class="check" :class="plan.slots[item.i].cooked && 'check-on'">✓</span><span x-text="plan.slots[item.i].cooked ? 'تم الطبخ' : 'علّمها كمطبوخة'"></span></button>
+                <div class="flex gap-0.5 text-lg" dir="ltr"><template x-for="n in 5"><button @click="markCooked(item.i, true, n)" :class="n <= plan.slots[item.i].rating ? '' : 'grayscale opacity-30'">⭐</button></template></div>
+            </div>
+        </template>
+    </div>
+
+    <div class="mt-3 grid grid-cols-2 border-b border-stone-200 text-center font-semibold">
+        <button @click="tab = 'ingredients'" class="pb-3" :class="tab === 'ingredients' ? 'border-b-2 border-brand-500' : 'text-stone-400'">المكونات</button>
+        <button @click="tab = 'steps'" class="pb-3" :class="tab === 'steps' ? 'border-b-2 border-brand-500' : 'text-stone-400'">طريقة التحضير</button>
+    </div>
+    <section x-show="tab === 'ingredients'" class="mt-4">
+        <div class="flex items-center justify-between">
+            <div class="flex items-center gap-2 rounded-full bg-white p-1 ring-1 ring-stone-200">
+                <button @click="servings = Math.max(1, servings - 1)" class="grid size-8 place-items-center rounded-full bg-stone-100">−</button>
+                <span class="min-w-16 text-center text-sm"><strong x-text="servings"></strong> حصص</span>
+                <button @click="servings++" class="grid size-8 place-items-center rounded-full bg-brand-500 text-white">+</button>
+            </div>
+            <div x-show="plan" class="text-sm text-stone-500">التكلفة ≈ <strong class="text-stone-800" x-text="sar(recipeCost.toFixed(2))"></strong></div>
+        </div>
+        <ul class="card mt-3 divide-y divide-stone-100">
+            <template x-for="[k, q] in r.ing" :key="k">
+                <li class="flex items-center gap-3 p-3">
+                    <span class="text-2xl" x-text="products[k].emoji"></span>
+                    <div class="flex-1"><span class="font-semibold" x-text="fmtQty(q * servings / r.base, products[k].unit, k)"></span> <span x-text="products[k].name"></span>
+                        <span x-show="prefs.pantry.includes(k)" class="mr-1 rounded-full bg-stone-100 px-1.5 text-[10px] text-stone-500">عندك</span></div>
+                    <span x-show="plan && !prefs.pantry.includes(k)" class="text-xs text-stone-400" x-text="sar(ingCost(k, q * servings / r.base).toFixed(2))"></span>
+                </li>
+            </template>
+        </ul>
+    </section>
+    <section x-show="tab === 'steps'" class="mt-4 space-y-5">
+        <template x-for="[sec, list] in stepsBySection(r)" :key="sec">
+            <div>
+                <span class="rounded-full bg-brand-50 px-3 py-1 text-xs font-bold text-brand-700" x-text="sectionName(sec)"></span>
+                <ol class="mt-3 space-y-4">
+                    <template x-for="s in list" :key="s.n">
+                        <li class="flex gap-3">
+                            <span class="grid size-7 shrink-0 place-items-center rounded-full text-xs font-bold ring-1 ring-stone-300" x-text="s.n"></span>
+                            <div class="flex-1">
+                                <p class="leading-relaxed" x-text="s.text"></p>
+                                <div class="mt-2 flex flex-wrap gap-1.5">
+                                    <template x-for="k in s.keys" :key="k"><span class="rounded-full bg-stone-100 px-2 py-0.5 text-[11px]" x-text="products[k].emoji + ' ' + products[k].name"></span></template>
+                                    <button x-show="s.timer" @click="startTimer(r.slug + s.n, s.timer)" class="rounded-full px-2.5 py-0.5 text-[11px] font-semibold"
+                                            :class="timers[r.slug + s.n]?.h ? 'bg-brand-500 text-white animate-pulse' : 'bg-amber-100 text-amber-800'" x-text="'⏱ ' + timerLabel(r.slug + s.n, s.timer)"></button>
+                                </div>
+                            </div>
+                        </li>
+                    </template>
+                </ol>
+            </div>
+        </template>
+    </section>
+</div>
+</template>
+
+<!-- ======================================================= المفضلة -->
+<template x-if="route === 'favorites'">
+<div>
+    <h1 class="text-2xl font-bold">وصفاتكم المفضلة ❤️</h1>
+    <div class="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3">
+        <template x-for="slug in favorites" :key="slug">
+            <a :href="recipeLink(slug)" class="card overflow-hidden"><div class="grid h-28 place-items-center text-5xl" :style="`background:${bySlug[slug].color}`" x-text="bySlug[slug].emoji"></div><div class="p-3 text-sm font-semibold" x-text="bySlug[slug].name"></div></a>
+        </template>
+    </div>
+    <div x-show="!favorites.length" class="py-16 text-center text-stone-400"><div class="text-5xl">🤍</div><p class="mt-2">احفظ الوصفات اللي تحبونها لتظهر هنا.</p><a href="#/recipes" class="btn-ghost mt-4">تصفح الوصفات</a></div>
+</div>
+</template>
+
+<!-- ======================================================= المساعد الذكي -->
+<template x-if="route === 'coach'">
+<div>
+    <h1 class="text-2xl font-bold">🤖 مساعد مقاضي الذكي</h1>
+    <p class="text-sm text-stone-500">يعرف خطتك وأهدافك الصحية ورياضتك — اسأله أي شي عن الأكل والتوفير.</p>
+
+    <div class="mt-4 space-y-3">
+        <div x-show="!chat.length" class="card p-4 text-sm text-stone-600">
+            أهلًا! 👋 أقدر أشرح لك خطتك، أقترح بدائل أقل ملح أو سكر، أقول لك وش تاكل قبل وبعد التمرين، أو كيف توفّر أكثر في المقاضي.
+        </div>
+        <template x-for="(m, i) in chat" :key="i">
+            <div class="flex" :class="m.role === 'user' ? 'justify-start' : 'justify-end'">
+                <div class="max-w-[85%] rounded-3xl px-4 py-3 text-sm leading-relaxed" :class="m.role === 'user' ? 'bg-brand-500 text-white rounded-tr-md' : 'card rounded-tl-md'">
+                    <template x-if="m.role === 'user'"><span x-text="m.content"></span></template>
+                    <template x-if="m.role !== 'user'"><span x-html="md(m.content)"></span></template>
+                </div>
+            </div>
+        </template>
+        <div x-show="chatBusy" class="flex justify-end"><div class="card animate-pulse rounded-3xl px-4 py-3 text-sm text-stone-400">يفكّر…</div></div>
+        <p x-show="chatError" class="rounded-2xl bg-red-50 p-3 text-sm text-red-700" x-text="chatError"></p>
+    </div>
+
+    <div class="-mx-4 mt-4 flex gap-2 overflow-x-auto px-4 pb-1">
+        <template x-for="q in ['اشرح لي خطتي هذا الأسبوع', 'وش آكل قبل وبعد التمرين؟', 'اقترح بدائل أقل ملح', 'كيف أوفر أكثر في المقاضي؟', 'وجبات خفيفة مناسبة للسكري', 'كم لازم أنزل بالأسبوع بشكل صحي؟']" :key="q">
+            <button @click="ask(q)" class="chip shrink-0 text-xs" x-text="q"></button>
+        </template>
+    </div>
+    <form @submit.prevent="ask()" class="sticky bottom-20 mt-3 flex gap-2">
+        <input x-model="chatInput" placeholder="اكتب سؤالك…" class="input">
+        <button class="btn-primary !px-4" :disabled="chatBusy">إرسال</button>
+    </form>
+    <button x-show="chat.length" @click="clearChat()" class="mt-2 text-xs text-stone-400 underline">مسح المحادثة</button>
+
+    <details class="card mt-6 p-4" :open="!ai.key">
+        <summary class="cursor-pointer font-semibold">⚙️ إعداد المساعد</summary>
+        <p class="mt-2 text-xs text-stone-500">المساعد يعمل بـ Claude من Anthropic. أنشئ مفتاح API من <a href="https://console.anthropic.com" target="_blank" rel="noopener" class="text-brand-600 underline">console.anthropic.com</a> والصقه هنا. يُحفظ على جهازك فقط ويُرسل مباشرة إلى Anthropic.</p>
+        <input type="password" x-model="ai.key" placeholder="sk-ant-..." class="input mt-3 font-mono text-sm" dir="ltr">
+        <select x-model="ai.model" class="input mt-2 text-sm">
+            <option value="claude-haiku-5-5">Claude Haiku — سريع واقتصادي</option>
+            <option value="claude-sonnet-5-5">Claude Sonnet — أذكى وأدق</option>
+        </select>
+        <button @click="saveAi()" class="btn-dark mt-3 w-full text-sm">حفظ</button>
+    </details>
+    <p class="mt-4 text-center text-[11px] text-stone-400">⚕️ المساعد للإرشاد العام ولا يغني عن الطبيب، خصوصًا مع أمراض مزمنة أو أدوية.</p>
+</div>
+</template>
+
+<!-- ======================================================= الإعدادات -->
+<template x-if="route === 'settings' && plan">
+<div>
+    <h1 class="text-2xl font-bold">العائلة والإعدادات 🏠</h1>
+    <div class="card mt-4 p-5 text-center">
+        <div class="label-xs">شارك الخطة مع زوجتك/زوجك — يفتحون الرابط ويشوفون نفس الخطة والقائمة</div>
+        <div class="mt-3 grid grid-cols-2 gap-2">
+            <a :href="'https://wa.me/?text=' + encodeURIComponent('خطة وجبات عائلتنا هذا الأسبوع 🧺\n' + shareLink)" target="_blank" rel="noopener" class="btn-dark text-sm">💬 واتساب</a>
+            <button @click="copyShare()" class="btn-ghost text-sm">🔗 نسخ الرابط</button>
+        </div>
+    </div>
+    <div class="card mt-4 space-y-3 p-5">
+        <label class="block text-sm text-stone-500">الميزانية الأسبوعية (ر.س)
+            <input type="number" min="0" step="10" x-model.number="plan.budget" @change="prefs.budget = plan.budget; persist(); toast('تم حفظ الميزانية')" class="input mt-1"></label>
+    </div>
+    <div class="card mt-4 divide-y divide-stone-100 text-sm">
+        <template x-for="[k, v] in [
+            ['المدينة', config.cities[prefs.city]], ['المتجر', store?.name_ar],
+            ['العائلة', `${prefs.adults} كبار · ${prefs.kids} أطفال (${portions} حصص/وجبة)`],
+            ['الوجبات', prefs.meals.map(m => config.meals[m].label).join('، ')],
+            ['الأيام', prefs.days.length + ' أيام' + (prefs.meal_prep ? ' · تحضير مسبق' : '')],
+            ['الخطط', prefs.diets.map(d => healthPlans[d].label).join(' + ') || 'بدون'],
+            ['الهدف والرياضة', goals[prefs.goal].label + ' · ' + activities[prefs.activity].label],
+            ['السعرات/البروتين', prefs.calories ? prefs.calories + ' سعرة · ' + prefs.protein + 'غ' : '-'],
+            ['الحساسية', prefs.allergies.map(a => config.allergens[a]).join('، ') || 'لا يوجد'],
+            ['لا نحب', prefs.dislikes.map(d => config.dislikes[d].label).join('، ') || '-'],
+        ]" :key="k">
+            <div class="flex justify-between gap-4 p-4"><span class="text-stone-500" x-text="k"></span><span class="text-left font-medium" x-text="v"></span></div>
+        </template>
+    </div>
+    <a href="#/start" class="btn-ghost mt-3 w-full">✏️ تعديل التفضيلات وإعادة التخطيط</a>
+    <a href="#/coach" class="btn-ghost mt-3 w-full">🤖 المساعد الذكي</a>
+    <button @click="reset()" class="mt-8 block w-full text-center text-sm text-red-500 underline">حذف بياناتي من هذا الجهاز</button>
+</div>
+</template>
+
+<!-- ============ شريط التنقل السفلي ============ -->
+<template x-if="plan && !['', 'start', 'generating'].includes(route)">
+<nav class="fixed inset-x-0 bottom-0 z-40 border-t border-stone-200 bg-white/90 pb-[env(safe-area-inset-bottom)] backdrop-blur">
+    <div class="mx-auto grid max-w-3xl grid-cols-5">
+        <template x-for="[r2, label, icon] in [['plan','خطتي','📅'],['grocery','المشتريات','🛒'],['recipes','الوصفات','📖'],['coach','المساعد','🤖'],['settings','العائلة','⚙️']]" :key="r2">
+            <a :href="'#/' + r2" class="flex flex-col items-center gap-0.5 py-2.5 text-[11px]" :class="(route === r2 || (r2 === 'grocery' && route === 'compare') || (r2 === 'recipes' && route === 'recipe')) ? 'text-brand-600 font-semibold' : 'text-stone-500'">
+                <span class="text-xl" x-text="icon"></span><span x-text="label"></span>
+            </a>
+        </template>
+    </div>
+</nav>
+</template>
+</div>
+</body>
+</html>
